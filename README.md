@@ -1,3 +1,22 @@
 # NYC Food
 
-The front door to the NYC food family, one page per neighborhood. Built in the first pull request.
+The front door to the owner's NYC food sites: one page per neighborhood, showing what every
+site of the family says about it, side by side. Live at <https://kejjeh.github.io/nyc-food/>.
+
+- [NYC Eats](https://kejjeh.github.io/nyc-eats/): the wide guide
+- [Award roster](https://kejjeh.github.io/nyc-restaurants/) and [Restaurant Week](https://kejjeh.github.io/nyc-restaurants/restaurant-week.html)
+- [Cuisine rankings](https://kejjeh.github.io/omakase/)
+- [NYC Deals](https://kejjeh.github.io/nyc-deals/)
+
+Nothing here is scored again and nothing calls Google: the build reads the JSON the sites
+already publish and regroups it by neighborhood (`docs/adr/0001-regroup-published-json.md`).
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python -m hub build                      # reads kejjeh.github.io, writes docs/
+python -m hub build --local ..           # reads sibling checkouts ../<repo>/docs/ instead
+python -m http.server -d docs 8000
+```
+
+Personal, non-commercial tool.

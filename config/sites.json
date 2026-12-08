@@ -1,0 +1,17 @@
+{
+  "_doc": "The family's sites, as the hub's front page lists them. Hand-maintained. A site with `needs` is listed only once that index has been published (hub/sources.py EXTRAS).",
+  "sites": [
+    {"name": "NYC Eats", "url": "https://kejjeh.github.io/nyc-eats/",
+     "blurb": "The wide guide: about 9,600 sit-down restaurants across the Bronx, Manhattan, Brooklyn and Queens, rated 4.2 and up."},
+    {"name": "Award roster", "url": "https://kejjeh.github.io/nyc-restaurants/",
+     "blurb": "Every Michelin, James Beard and New York Times pick in the city, with a standing for each."},
+    {"name": "Restaurant Week", "url": "https://kejjeh.github.io/nyc-restaurants/restaurant-week.html",
+     "blurb": "The prix-fixe value dashboard for each Restaurant Week season."},
+    {"name": "Cuisine rankings", "url": "https://kejjeh.github.io/omakase/",
+     "blurb": "Omakase, Italian and more, ranked on Google, Yelp and the Infatuation together, with a value score."},
+    {"name": "NYC Deals", "url": "https://kejjeh.github.io/nyc-deals/",
+     "blurb": "Fixed-price menus cheap enough to count as deals, each linked to the restaurant's own menu."},
+    {"name": "Health grades", "url": "https://kejjeh.github.io/nyc-health-grades/", "needs": "grade",
+     "blurb": "The city's restaurant inspection grades, matched to the places on every other site."}
+  ]
+}

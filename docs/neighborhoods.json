@@ -1,0 +1,1970 @@
+{
+ "_doc": "Every neighborhood page: NTA 2020 code, name, borough, slug and per-site totals. Generated.",
+ "as_of": {
+  "NYC Eats": "2026-11-10T08:08:32Z",
+  "Award roster": "2026-12-06T04:14:03+00:00",
+  "NYC Deals": "2026-12-06T04:11:27+00:00",
+  "Place index": "2026-12-06T04:11:27+00:00"
+ },
+ "neighborhoods": [
+  {
+   "code": "BX1104",
+   "name": "Allerton",
+   "borough": "Bronx",
+   "slug": "allerton",
+   "totals": {
+    "eats": 19
+   }
+  },
+  {
+   "code": "BX0702",
+   "name": "Bedford Park",
+   "borough": "Bronx",
+   "slug": "bedford-park",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "BX0603",
+   "name": "Belmont",
+   "borough": "Bronx",
+   "slug": "belmont",
+   "totals": {
+    "roster": 4,
+    "italian": 10,
+    "eats": 61
+   }
+  },
+  {
+   "code": "BX2791",
+   "name": "Bronx Park",
+   "borough": "Bronx",
+   "slug": "bronx-park",
+   "totals": {
+    "eats": 1
+   }
+  },
+  {
+   "code": "BX0903",
+   "name": "Castle Hill-Unionport",
+   "borough": "Bronx",
+   "slug": "castle-hill-unionport",
+   "totals": {
+    "eats": 24
+   }
+  },
+  {
+   "code": "BX0302",
+   "name": "Claremont Village-Claremont (East)",
+   "borough": "Bronx",
+   "slug": "claremont-village-claremont-east",
+   "totals": {
+    "eats": 6
+   }
+  },
+  {
+   "code": "BX1004",
+   "name": "Co-op City",
+   "borough": "Bronx",
+   "slug": "co-op-city",
+   "totals": {
+    "eats": 10
+   }
+  },
+  {
+   "code": "BX0401",
+   "name": "Concourse-Concourse Village",
+   "borough": "Bronx",
+   "slug": "concourse-concourse-village",
+   "totals": {
+    "eats": 42
+   }
+  },
+  {
+   "code": "BX0303",
+   "name": "Crotona Park East",
+   "borough": "Bronx",
+   "slug": "crotona-park-east",
+   "totals": {
+    "eats": 9
+   }
+  },
+  {
+   "code": "BX1202",
+   "name": "Eastchester-Edenwald-Baychester",
+   "borough": "Bronx",
+   "slug": "eastchester-edenwald-baychester",
+   "totals": {
+    "eats": 20
+   }
+  },
+  {
+   "code": "BX0503",
+   "name": "Fordham Heights",
+   "borough": "Bronx",
+   "slug": "fordham-heights",
+   "totals": {
+    "roster": 1,
+    "eats": 25
+   }
+  },
+  {
+   "code": "BX0402",
+   "name": "Highbridge",
+   "borough": "Bronx",
+   "slug": "highbridge",
+   "totals": {
+    "eats": 5
+   }
+  },
+  {
+   "code": "BX0201",
+   "name": "Hunts Point",
+   "borough": "Bronx",
+   "slug": "hunts-point",
+   "totals": {
+    "eats": 19
+   }
+  },
+  {
+   "code": "BX0801",
+   "name": "Kingsbridge Heights-Van Cortlandt Village",
+   "borough": "Bronx",
+   "slug": "kingsbridge-heights-van-cortlandt-village",
+   "totals": {
+    "eats": 10
+   }
+  },
+  {
+   "code": "BX0802",
+   "name": "Kingsbridge-Marble Hill",
+   "borough": "Bronx",
+   "slug": "kingsbridge-marble-hill",
+   "totals": {
+    "eats": 34
+   }
+  },
+  {
+   "code": "BX0202",
+   "name": "Longwood",
+   "borough": "Bronx",
+   "slug": "longwood",
+   "totals": {
+    "roster": 1,
+    "eats": 28
+   }
+  },
+  {
+   "code": "BX0102",
+   "name": "Melrose",
+   "borough": "Bronx",
+   "slug": "melrose",
+   "totals": {
+    "roster": 1,
+    "eats": 31
+   }
+  },
+  {
+   "code": "BX1102",
+   "name": "Morris Park",
+   "borough": "Bronx",
+   "slug": "morris-park",
+   "totals": {
+    "roster": 1,
+    "italian": 3,
+    "eats": 32
+   }
+  },
+  {
+   "code": "BX0301",
+   "name": "Morrisania",
+   "borough": "Bronx",
+   "slug": "morrisania",
+   "totals": {
+    "eats": 18
+   }
+  },
+  {
+   "code": "BX0101",
+   "name": "Mott Haven-Port Morris",
+   "borough": "Bronx",
+   "slug": "mott-haven-port-morris",
+   "totals": {
+    "roster": 2,
+    "eats": 42
+   }
+  },
+  {
+   "code": "BX0403",
+   "name": "Mount Eden-Claremont (West)",
+   "borough": "Bronx",
+   "slug": "mount-eden-claremont-west",
+   "totals": {
+    "eats": 12
+   }
+  },
+  {
+   "code": "BX0502",
+   "name": "Mount Hope",
+   "borough": "Bronx",
+   "slug": "mount-hope",
+   "totals": {
+    "eats": 14
+   }
+  },
+  {
+   "code": "BX0703",
+   "name": "Norwood",
+   "borough": "Bronx",
+   "slug": "norwood",
+   "totals": {
+    "eats": 29
+   }
+  },
+  {
+   "code": "BX0904",
+   "name": "Parkchester",
+   "borough": "Bronx",
+   "slug": "parkchester",
+   "totals": {
+    "roster": 1,
+    "eats": 15
+   }
+  },
+  {
+   "code": "BX1003",
+   "name": "Pelham Bay-Country Club-City Island",
+   "borough": "Bronx",
+   "slug": "pelham-bay-country-club-city-island",
+   "totals": {
+    "italian": 1,
+    "eats": 48
+   }
+  },
+  {
+   "code": "BX1103",
+   "name": "Pelham Gardens",
+   "borough": "Bronx",
+   "slug": "pelham-gardens",
+   "totals": {
+    "roster": 1,
+    "italian": 1,
+    "eats": 16
+   }
+  },
+  {
+   "code": "BX1101",
+   "name": "Pelham Parkway-Van Nest",
+   "borough": "Bronx",
+   "slug": "pelham-parkway-van-nest",
+   "totals": {
+    "roster": 1,
+    "eats": 26
+   }
+  },
+  {
+   "code": "BX0803",
+   "name": "Riverdale-Spuyten Duyvil",
+   "borough": "Bronx",
+   "slug": "riverdale-spuyten-duyvil",
+   "totals": {
+    "roster": 1,
+    "italian": 1,
+    "eats": 35
+   }
+  },
+  {
+   "code": "BX0901",
+   "name": "Soundview-Bruckner-Bronx River",
+   "borough": "Bronx",
+   "slug": "soundview-bruckner-bronx-river",
+   "totals": {
+    "eats": 32
+   }
+  },
+  {
+   "code": "BX0902",
+   "name": "Soundview-Clason Point",
+   "borough": "Bronx",
+   "slug": "soundview-clason-point",
+   "totals": {
+    "eats": 13
+   }
+  },
+  {
+   "code": "BX1002",
+   "name": "Throgs Neck-Schuylerville",
+   "borough": "Bronx",
+   "slug": "throgs-neck-schuylerville",
+   "totals": {
+    "italian": 1,
+    "eats": 43
+   }
+  },
+  {
+   "code": "BX0602",
+   "name": "Tremont",
+   "borough": "Bronx",
+   "slug": "tremont",
+   "totals": {
+    "eats": 18
+   }
+  },
+  {
+   "code": "BX0701",
+   "name": "University Heights (North)-Fordham",
+   "borough": "Bronx",
+   "slug": "university-heights-north-fordham",
+   "totals": {
+    "eats": 12
+   }
+  },
+  {
+   "code": "BX0501",
+   "name": "University Heights (South)-Morris Heights",
+   "borough": "Bronx",
+   "slug": "university-heights-south-morris-heights",
+   "totals": {
+    "eats": 20
+   }
+  },
+  {
+   "code": "BX1203",
+   "name": "Wakefield-Woodlawn",
+   "borough": "Bronx",
+   "slug": "wakefield-woodlawn",
+   "totals": {
+    "eats": 26
+   }
+  },
+  {
+   "code": "BX0601",
+   "name": "West Farms",
+   "borough": "Bronx",
+   "slug": "west-farms",
+   "totals": {
+    "eats": 3
+   }
+  },
+  {
+   "code": "BX1001",
+   "name": "Westchester Square",
+   "borough": "Bronx",
+   "slug": "westchester-square",
+   "totals": {
+    "eats": 24
+   }
+  },
+  {
+   "code": "BX1201",
+   "name": "Williamsbridge-Olinville",
+   "borough": "Bronx",
+   "slug": "williamsbridge-olinville",
+   "totals": {
+    "roster": 1,
+    "eats": 14
+   }
+  },
+  {
+   "code": "BX0491",
+   "name": "Yankee Stadium-Macombs Dam Park",
+   "borough": "Bronx",
+   "slug": "yankee-stadium-macombs-dam-park",
+   "totals": {
+    "eats": 2
+   }
+  },
+  {
+   "code": "BK5691",
+   "name": "Barren Island-Floyd Bennett Field",
+   "borough": "Brooklyn",
+   "slug": "barren-island-floyd-bennett-field",
+   "totals": {
+    "eats": 1
+   }
+  },
+  {
+   "code": "BK1102",
+   "name": "Bath Beach",
+   "borough": "Brooklyn",
+   "slug": "bath-beach",
+   "totals": {
+    "eats": 21
+   }
+  },
+  {
+   "code": "BK1001",
+   "name": "Bay Ridge",
+   "borough": "Brooklyn",
+   "slug": "bay-ridge",
+   "totals": {
+    "roster": 5,
+    "omakase": 1,
+    "italian": 4,
+    "eats": 141
+   }
+  },
+  {
+   "code": "BK0302",
+   "name": "Bedford-Stuyvesant (East)",
+   "borough": "Brooklyn",
+   "slug": "bedford-stuyvesant-east",
+   "totals": {
+    "italian": 1,
+    "eats": 65
+   }
+  },
+  {
+   "code": "BK0301",
+   "name": "Bedford-Stuyvesant (West)",
+   "borough": "Brooklyn",
+   "slug": "bedford-stuyvesant-west",
+   "totals": {
+    "roster": 8,
+    "eats": 87
+   }
+  },
+  {
+   "code": "BK1101",
+   "name": "Bensonhurst",
+   "borough": "Brooklyn",
+   "slug": "bensonhurst",
+   "totals": {
+    "roster": 1,
+    "italian": 3,
+    "eats": 72
+   }
+  },
+  {
+   "code": "BK1202",
+   "name": "Borough Park",
+   "borough": "Brooklyn",
+   "slug": "borough-park",
+   "totals": {
+    "eats": 44
+   }
+  },
+  {
+   "code": "BK1303",
+   "name": "Brighton Beach",
+   "borough": "Brooklyn",
+   "slug": "brighton-beach",
+   "totals": {
+    "roster": 1,
+    "eats": 36
+   }
+  },
+  {
+   "code": "BK0201",
+   "name": "Brooklyn Heights",
+   "borough": "Brooklyn",
+   "slug": "brooklyn-heights",
+   "totals": {
+    "roster": 6,
+    "italian": 2,
+    "eats": 48
+   }
+  },
+  {
+   "code": "BK0261",
+   "name": "Brooklyn Navy Yard",
+   "borough": "Brooklyn",
+   "slug": "brooklyn-navy-yard",
+   "totals": {
+    "roster": 1,
+    "eats": 2
+   }
+  },
+  {
+   "code": "BK1602",
+   "name": "Brownsville",
+   "borough": "Brooklyn",
+   "slug": "brownsville",
+   "totals": {
+    "eats": 12
+   }
+  },
+  {
+   "code": "BK0402",
+   "name": "Bushwick (East)",
+   "borough": "Brooklyn",
+   "slug": "bushwick-east",
+   "totals": {
+    "eats": 32
+   }
+  },
+  {
+   "code": "BK0401",
+   "name": "Bushwick (West)",
+   "borough": "Brooklyn",
+   "slug": "bushwick-west",
+   "totals": {
+    "roster": 3,
+    "eats": 110
+   }
+  },
+  {
+   "code": "BK1803",
+   "name": "Canarsie",
+   "borough": "Brooklyn",
+   "slug": "canarsie",
+   "totals": {
+    "eats": 15
+   }
+  },
+  {
+   "code": "BK0601",
+   "name": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+   "borough": "Brooklyn",
+   "slug": "carroll-gardens-cobble-hill-gowanus-red-hook",
+   "totals": {
+    "roster": 21,
+    "italian": 9,
+    "eats": 114
+   }
+  },
+  {
+   "code": "BK0204",
+   "name": "Clinton Hill",
+   "borough": "Brooklyn",
+   "slug": "clinton-hill",
+   "totals": {
+    "roster": 7,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 44
+   }
+  },
+  {
+   "code": "BK1302",
+   "name": "Coney Island-Sea Gate",
+   "borough": "Brooklyn",
+   "slug": "coney-island-sea-gate",
+   "totals": {
+    "roster": 3,
+    "italian": 1,
+    "eats": 18
+   }
+  },
+  {
+   "code": "BK0802",
+   "name": "Crown Heights (North)",
+   "borough": "Brooklyn",
+   "slug": "crown-heights-north",
+   "totals": {
+    "roster": 4,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 66
+   }
+  },
+  {
+   "code": "BK0901",
+   "name": "Crown Heights (South)",
+   "borough": "Brooklyn",
+   "slug": "crown-heights-south",
+   "totals": {
+    "roster": 1,
+    "eats": 30
+   }
+  },
+  {
+   "code": "BK0501",
+   "name": "Cypress Hills",
+   "borough": "Brooklyn",
+   "slug": "cypress-hills",
+   "totals": {
+    "eats": 23
+   }
+  },
+  {
+   "code": "BK0202",
+   "name": "Downtown Brooklyn-DUMBO-Boerum Hill",
+   "borough": "Brooklyn",
+   "slug": "downtown-brooklyn-dumbo-boerum-hill",
+   "totals": {
+    "roster": 12,
+    "omakase": 2,
+    "italian": 4,
+    "eats": 120
+   }
+  },
+  {
+   "code": "BK1002",
+   "name": "Dyker Heights",
+   "borough": "Brooklyn",
+   "slug": "dyker-heights",
+   "totals": {
+    "roster": 1,
+    "eats": 36
+   }
+  },
+  {
+   "code": "BK1701",
+   "name": "East Flatbush-Erasmus",
+   "borough": "Brooklyn",
+   "slug": "east-flatbush-erasmus",
+   "totals": {
+    "eats": 18
+   }
+  },
+  {
+   "code": "BK1702",
+   "name": "East Flatbush-Farragut",
+   "borough": "Brooklyn",
+   "slug": "east-flatbush-farragut",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "BK1704",
+   "name": "East Flatbush-Remsen Village",
+   "borough": "Brooklyn",
+   "slug": "east-flatbush-remsen-village",
+   "totals": {
+    "eats": 6
+   }
+  },
+  {
+   "code": "BK1703",
+   "name": "East Flatbush-Rugby",
+   "borough": "Brooklyn",
+   "slug": "east-flatbush-rugby",
+   "totals": {
+    "eats": 21
+   }
+  },
+  {
+   "code": "BK0502",
+   "name": "East New York (North)",
+   "borough": "Brooklyn",
+   "slug": "east-new-york-north",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "BK0505",
+   "name": "East New York-City Line",
+   "borough": "Brooklyn",
+   "slug": "east-new-york-city-line",
+   "totals": {
+    "eats": 13
+   }
+  },
+  {
+   "code": "BK0503",
+   "name": "East New York-New Lots",
+   "borough": "Brooklyn",
+   "slug": "east-new-york-new-lots",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "BK0104",
+   "name": "East Williamsburg",
+   "borough": "Brooklyn",
+   "slug": "east-williamsburg",
+   "totals": {
+    "roster": 8,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 111
+   }
+  },
+  {
+   "code": "BK1401",
+   "name": "Flatbush",
+   "borough": "Brooklyn",
+   "slug": "flatbush",
+   "totals": {
+    "eats": 45
+   }
+  },
+  {
+   "code": "BK1402",
+   "name": "Flatbush (West)-Ditmas Park-Parkville",
+   "borough": "Brooklyn",
+   "slug": "flatbush-west-ditmas-park-parkville",
+   "totals": {
+    "eats": 51
+   }
+  },
+  {
+   "code": "BK1801",
+   "name": "Flatlands",
+   "borough": "Brooklyn",
+   "slug": "flatlands",
+   "totals": {
+    "eats": 25
+   }
+  },
+  {
+   "code": "BK0203",
+   "name": "Fort Greene",
+   "borough": "Brooklyn",
+   "slug": "fort-greene",
+   "totals": {
+    "roster": 10,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 52
+   }
+  },
+  {
+   "code": "BK1501",
+   "name": "Gravesend (East)-Homecrest",
+   "borough": "Brooklyn",
+   "slug": "gravesend-east-homecrest",
+   "totals": {
+    "eats": 70
+   }
+  },
+  {
+   "code": "BK1301",
+   "name": "Gravesend (South)",
+   "borough": "Brooklyn",
+   "slug": "gravesend-south",
+   "totals": {
+    "eats": 6
+   }
+  },
+  {
+   "code": "BK1103",
+   "name": "Gravesend (West)",
+   "borough": "Brooklyn",
+   "slug": "gravesend-west",
+   "totals": {
+    "italian": 1,
+    "eats": 40
+   }
+  },
+  {
+   "code": "BK0101",
+   "name": "Greenpoint",
+   "borough": "Brooklyn",
+   "slug": "greenpoint",
+   "totals": {
+    "roster": 11,
+    "omakase": 1,
+    "eats": 101
+   }
+  },
+  {
+   "code": "BK1203",
+   "name": "Kensington",
+   "borough": "Brooklyn",
+   "slug": "kensington",
+   "totals": {
+    "eats": 24
+   }
+  },
+  {
+   "code": "BK1502",
+   "name": "Madison",
+   "borough": "Brooklyn",
+   "slug": "madison",
+   "totals": {
+    "italian": 1,
+    "eats": 36
+   }
+  },
+  {
+   "code": "BK1204",
+   "name": "Mapleton-Midwood (West)",
+   "borough": "Brooklyn",
+   "slug": "mapleton-midwood-west",
+   "totals": {
+    "eats": 13
+   }
+  },
+  {
+   "code": "BK1802",
+   "name": "Marine Park-Mill Basin-Bergen Beach",
+   "borough": "Brooklyn",
+   "slug": "marine-park-mill-basin-bergen-beach",
+   "totals": {
+    "eats": 28
+   }
+  },
+  {
+   "code": "BK1403",
+   "name": "Midwood",
+   "borough": "Brooklyn",
+   "slug": "midwood",
+   "totals": {
+    "roster": 1,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 43
+   }
+  },
+  {
+   "code": "BK1601",
+   "name": "Ocean Hill",
+   "borough": "Brooklyn",
+   "slug": "ocean-hill",
+   "totals": {
+    "roster": 1,
+    "eats": 7
+   }
+  },
+  {
+   "code": "BK0602",
+   "name": "Park Slope",
+   "borough": "Brooklyn",
+   "slug": "park-slope",
+   "totals": {
+    "roster": 13,
+    "omakase": 7,
+    "italian": 1,
+    "eats": 144
+   }
+  },
+  {
+   "code": "BK0801",
+   "name": "Prospect Heights",
+   "borough": "Brooklyn",
+   "slug": "prospect-heights",
+   "totals": {
+    "roster": 5,
+    "omakase": 1,
+    "eats": 49
+   }
+  },
+  {
+   "code": "BK0902",
+   "name": "Prospect Lefferts Gardens-Wingate",
+   "borough": "Brooklyn",
+   "slug": "prospect-lefferts-gardens-wingate",
+   "totals": {
+    "roster": 2,
+    "eats": 25
+   }
+  },
+  {
+   "code": "BK5591",
+   "name": "Prospect Park",
+   "borough": "Brooklyn",
+   "slug": "prospect-park",
+   "totals": {
+    "eats": 2
+   }
+  },
+  {
+   "code": "BK1503",
+   "name": "Sheepshead Bay-Manhattan Beach-Gerritsen Beach",
+   "borough": "Brooklyn",
+   "slug": "sheepshead-bay-manhattan-beach-gerritsen-beach",
+   "totals": {
+    "roster": 1,
+    "omakase": 2,
+    "italian": 1,
+    "eats": 73
+   }
+  },
+  {
+   "code": "BK0103",
+   "name": "South Williamsburg",
+   "borough": "Brooklyn",
+   "slug": "south-williamsburg",
+   "totals": {
+    "eats": 11
+   }
+  },
+  {
+   "code": "BK0504",
+   "name": "Spring Creek-Starrett City",
+   "borough": "Brooklyn",
+   "slug": "spring-creek-starrett-city",
+   "totals": {
+    "eats": 6
+   }
+  },
+  {
+   "code": "BK0703",
+   "name": "Sunset Park (Central)",
+   "borough": "Brooklyn",
+   "slug": "sunset-park-central",
+   "totals": {
+    "roster": 1,
+    "omakase": 1,
+    "eats": 37
+   }
+  },
+  {
+   "code": "BK1201",
+   "name": "Sunset Park (East)-Borough Park (West)",
+   "borough": "Brooklyn",
+   "slug": "sunset-park-east-borough-park-west",
+   "totals": {
+    "eats": 22
+   }
+  },
+  {
+   "code": "BK0702",
+   "name": "Sunset Park (West)",
+   "borough": "Brooklyn",
+   "slug": "sunset-park-west",
+   "totals": {
+    "roster": 1,
+    "omakase": 1,
+    "eats": 66
+   }
+  },
+  {
+   "code": "BK0102",
+   "name": "Williamsburg",
+   "borough": "Brooklyn",
+   "slug": "williamsburg",
+   "totals": {
+    "roster": 34,
+    "omakase": 8,
+    "italian": 7,
+    "eats": 213
+   }
+  },
+  {
+   "code": "BK0701",
+   "name": "Windsor Terrace-South Slope",
+   "borough": "Brooklyn",
+   "slug": "windsor-terrace-south-slope",
+   "totals": {
+    "roster": 1,
+    "eats": 35
+   }
+  },
+  {
+   "code": "MN6491",
+   "name": "Central Park",
+   "borough": "Manhattan",
+   "slug": "central-park",
+   "totals": {
+    "roster": 2,
+    "eats": 3
+   }
+  },
+  {
+   "code": "MN0401",
+   "name": "Chelsea-Hudson Yards",
+   "borough": "Manhattan",
+   "slug": "chelsea-hudson-yards",
+   "totals": {
+    "roster": 45,
+    "omakase": 3,
+    "italian": 2,
+    "eats": 219
+   }
+  },
+  {
+   "code": "MN0301",
+   "name": "Chinatown-Two Bridges",
+   "borough": "Manhattan",
+   "slug": "chinatown-two-bridges",
+   "totals": {
+    "roster": 25,
+    "omakase": 5,
+    "italian": 1,
+    "eats": 115
+   }
+  },
+  {
+   "code": "MN1102",
+   "name": "East Harlem (North)",
+   "borough": "Manhattan",
+   "slug": "east-harlem-north",
+   "totals": {
+    "roster": 2,
+    "italian": 2,
+    "eats": 66
+   }
+  },
+  {
+   "code": "MN1101",
+   "name": "East Harlem (South)",
+   "borough": "Manhattan",
+   "slug": "east-harlem-south",
+   "totals": {
+    "roster": 2,
+    "eats": 29
+   }
+  },
+  {
+   "code": "MN0604",
+   "name": "East Midtown-Turtle Bay",
+   "borough": "Manhattan",
+   "slug": "east-midtown-turtle-bay",
+   "totals": {
+    "roster": 45,
+    "omakase": 5,
+    "italian": 1,
+    "eats": 202
+   }
+  },
+  {
+   "code": "MN0303",
+   "name": "East Village",
+   "borough": "Manhattan",
+   "slug": "east-village",
+   "totals": {
+    "roster": 65,
+    "omakase": 16,
+    "italian": 4,
+    "eats": 262
+   }
+  },
+  {
+   "code": "MN0101",
+   "name": "Financial District-Battery Park City",
+   "borough": "Manhattan",
+   "slug": "financial-district-battery-park-city",
+   "totals": {
+    "roster": 32,
+    "omakase": 1,
+    "italian": 1,
+    "eats": 161
+   }
+  },
+  {
+   "code": "MN0602",
+   "name": "Gramercy",
+   "borough": "Manhattan",
+   "slug": "gramercy",
+   "totals": {
+    "roster": 23,
+    "omakase": 2,
+    "italian": 2,
+    "eats": 75
+   }
+  },
+  {
+   "code": "MN0202",
+   "name": "Greenwich Village",
+   "borough": "Manhattan",
+   "slug": "greenwich-village",
+   "totals": {
+    "roster": 33,
+    "omakase": 7,
+    "italian": 8,
+    "eats": 157
+   }
+  },
+  {
+   "code": "MN0903",
+   "name": "Hamilton Heights-Sugar Hill",
+   "borough": "Manhattan",
+   "slug": "hamilton-heights-sugar-hill",
+   "totals": {
+    "roster": 4,
+    "eats": 40
+   }
+  },
+  {
+   "code": "MN1002",
+   "name": "Harlem (North)",
+   "borough": "Manhattan",
+   "slug": "harlem-north",
+   "totals": {
+    "roster": 2,
+    "eats": 38
+   }
+  },
+  {
+   "code": "MN1001",
+   "name": "Harlem (South)",
+   "borough": "Manhattan",
+   "slug": "harlem-south",
+   "totals": {
+    "roster": 7,
+    "italian": 1,
+    "eats": 58
+   }
+  },
+  {
+   "code": "MN0402",
+   "name": "Hell's Kitchen",
+   "borough": "Manhattan",
+   "slug": "hell-s-kitchen",
+   "totals": {
+    "roster": 49,
+    "omakase": 7,
+    "italian": 1,
+    "eats": 228
+   }
+  },
+  {
+   "code": "MN1203",
+   "name": "Inwood",
+   "borough": "Manhattan",
+   "slug": "inwood",
+   "totals": {
+    "eats": 57
+   }
+  },
+  {
+   "code": "MN0302",
+   "name": "Lower East Side",
+   "borough": "Manhattan",
+   "slug": "lower-east-side",
+   "totals": {
+    "roster": 32,
+    "omakase": 10,
+    "italian": 2,
+    "eats": 137
+   }
+  },
+  {
+   "code": "MN0902",
+   "name": "Manhattanville-West Harlem",
+   "borough": "Manhattan",
+   "slug": "manhattanville-west-harlem",
+   "totals": {
+    "roster": 1,
+    "eats": 11
+   }
+  },
+  {
+   "code": "MN0501",
+   "name": "Midtown South-Flatiron-Union Square",
+   "borough": "Manhattan",
+   "slug": "midtown-south-flatiron-union-square",
+   "totals": {
+    "roster": 91,
+    "omakase": 7,
+    "italian": 3,
+    "eats": 321
+   }
+  },
+  {
+   "code": "MN0502",
+   "name": "Midtown-Times Square",
+   "borough": "Manhattan",
+   "slug": "midtown-times-square",
+   "totals": {
+    "roster": 154,
+    "omakase": 12,
+    "italian": 5,
+    "eats": 489
+   }
+  },
+  {
+   "code": "MN0901",
+   "name": "Morningside Heights",
+   "borough": "Manhattan",
+   "slug": "morningside-heights",
+   "totals": {
+    "roster": 2,
+    "eats": 38
+   }
+  },
+  {
+   "code": "MN0603",
+   "name": "Murray Hill-Kips Bay",
+   "borough": "Manhattan",
+   "slug": "murray-hill-kips-bay",
+   "totals": {
+    "roster": 16,
+    "omakase": 4,
+    "eats": 110
+   }
+  },
+  {
+   "code": "MN0201",
+   "name": "SoHo-Little Italy-Hudson Square",
+   "borough": "Manhattan",
+   "slug": "soho-little-italy-hudson-square",
+   "totals": {
+    "roster": 40,
+    "omakase": 9,
+    "italian": 9,
+    "eats": 212
+   }
+  },
+  {
+   "code": "MN0601",
+   "name": "Stuyvesant Town-Peter Cooper Village",
+   "borough": "Manhattan",
+   "slug": "stuyvesant-town-peter-cooper-village",
+   "totals": {
+    "roster": 1,
+    "eats": 3
+   }
+  },
+  {
+   "code": "MN0102",
+   "name": "Tribeca-Civic Center",
+   "borough": "Manhattan",
+   "slug": "tribeca-civic-center",
+   "totals": {
+    "roster": 33,
+    "omakase": 3,
+    "italian": 1,
+    "eats": 105
+   }
+  },
+  {
+   "code": "MN0802",
+   "name": "Upper East Side-Carnegie Hill",
+   "borough": "Manhattan",
+   "slug": "upper-east-side-carnegie-hill",
+   "totals": {
+    "roster": 25,
+    "omakase": 5,
+    "italian": 1,
+    "eats": 129
+   }
+  },
+  {
+   "code": "MN0801",
+   "name": "Upper East Side-Lenox Hill-Roosevelt Island",
+   "borough": "Manhattan",
+   "slug": "upper-east-side-lenox-hill-roosevelt-island",
+   "totals": {
+    "roster": 17,
+    "omakase": 6,
+    "eats": 132
+   }
+  },
+  {
+   "code": "MN0803",
+   "name": "Upper East Side-Yorkville",
+   "borough": "Manhattan",
+   "slug": "upper-east-side-yorkville",
+   "totals": {
+    "roster": 10,
+    "omakase": 2,
+    "italian": 3,
+    "eats": 64
+   }
+  },
+  {
+   "code": "MN0702",
+   "name": "Upper West Side (Central)",
+   "borough": "Manhattan",
+   "slug": "upper-west-side-central",
+   "totals": {
+    "roster": 33,
+    "omakase": 1,
+    "italian": 2,
+    "eats": 153
+   }
+  },
+  {
+   "code": "MN0701",
+   "name": "Upper West Side-Lincoln Square",
+   "borough": "Manhattan",
+   "slug": "upper-west-side-lincoln-square",
+   "totals": {
+    "roster": 13,
+    "omakase": 5,
+    "italian": 3,
+    "eats": 84
+   }
+  },
+  {
+   "code": "MN0703",
+   "name": "Upper West Side-Manhattan Valley",
+   "borough": "Manhattan",
+   "slug": "upper-west-side-manhattan-valley",
+   "totals": {
+    "roster": 2,
+    "eats": 66
+   }
+  },
+  {
+   "code": "MN1202",
+   "name": "Washington Heights (North)",
+   "borough": "Manhattan",
+   "slug": "washington-heights-north",
+   "totals": {
+    "roster": 2,
+    "eats": 59
+   }
+  },
+  {
+   "code": "MN1201",
+   "name": "Washington Heights (South)",
+   "borough": "Manhattan",
+   "slug": "washington-heights-south",
+   "totals": {
+    "eats": 21
+   }
+  },
+  {
+   "code": "MN0203",
+   "name": "West Village",
+   "borough": "Manhattan",
+   "slug": "west-village",
+   "totals": {
+    "roster": 55,
+    "omakase": 10,
+    "italian": 12,
+    "eats": 210
+   }
+  },
+  {
+   "code": "QN1191",
+   "name": "Alley Pond Park",
+   "borough": "Queens",
+   "slug": "alley-pond-park",
+   "totals": {
+    "eats": 1
+   }
+  },
+  {
+   "code": "QN0103",
+   "name": "Astoria (Central)",
+   "borough": "Queens",
+   "slug": "astoria-central",
+   "totals": {
+    "roster": 4,
+    "italian": 7,
+    "eats": 124
+   }
+  },
+  {
+   "code": "QN0104",
+   "name": "Astoria (East)-Woodside (North)",
+   "borough": "Queens",
+   "slug": "astoria-east-woodside-north",
+   "totals": {
+    "roster": 4,
+    "eats": 94
+   }
+  },
+  {
+   "code": "QN0101",
+   "name": "Astoria (North)-Ditmars-Steinway",
+   "borough": "Queens",
+   "slug": "astoria-north-ditmars-steinway",
+   "totals": {
+    "roster": 3,
+    "italian": 3,
+    "eats": 57
+   }
+  },
+  {
+   "code": "QN1101",
+   "name": "Auburndale",
+   "borough": "Queens",
+   "slug": "auburndale",
+   "totals": {
+    "eats": 25
+   }
+  },
+  {
+   "code": "QN1203",
+   "name": "Baisley Park",
+   "borough": "Queens",
+   "slug": "baisley-park",
+   "totals": {
+    "roster": 1,
+    "eats": 14
+   }
+  },
+  {
+   "code": "QN0703",
+   "name": "Bay Terrace-Clearview",
+   "borough": "Queens",
+   "slug": "bay-terrace-clearview",
+   "totals": {
+    "roster": 2,
+    "italian": 1,
+    "eats": 20
+   }
+  },
+  {
+   "code": "QN1102",
+   "name": "Bayside",
+   "borough": "Queens",
+   "slug": "bayside",
+   "totals": {
+    "roster": 2,
+    "eats": 43
+   }
+  },
+  {
+   "code": "QN1302",
+   "name": "Bellerose",
+   "borough": "Queens",
+   "slug": "bellerose",
+   "totals": {
+    "eats": 19
+   }
+  },
+  {
+   "code": "QN1403",
+   "name": "Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",
+   "borough": "Queens",
+   "slug": "breezy-point-belle-harbor-rockaway-park-broad-channel",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN1304",
+   "name": "Cambria Heights",
+   "borough": "Queens",
+   "slug": "cambria-heights",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "QN0701",
+   "name": "College Point",
+   "borough": "Queens",
+   "slug": "college-point",
+   "totals": {
+    "eats": 27
+   }
+  },
+  {
+   "code": "QN0402",
+   "name": "Corona",
+   "borough": "Queens",
+   "slug": "corona",
+   "totals": {
+    "italian": 1,
+    "eats": 44
+   }
+  },
+  {
+   "code": "QN1103",
+   "name": "Douglaston-Little Neck",
+   "borough": "Queens",
+   "slug": "douglaston-little-neck",
+   "totals": {
+    "roster": 1,
+    "italian": 1,
+    "eats": 31
+   }
+  },
+  {
+   "code": "QN0302",
+   "name": "East Elmhurst",
+   "borough": "Queens",
+   "slug": "east-elmhurst",
+   "totals": {
+    "eats": 21
+   }
+  },
+  {
+   "code": "QN0705",
+   "name": "East Flushing",
+   "borough": "Queens",
+   "slug": "east-flushing",
+   "totals": {
+    "roster": 1,
+    "eats": 16
+   }
+  },
+  {
+   "code": "QN0401",
+   "name": "Elmhurst",
+   "borough": "Queens",
+   "slug": "elmhurst",
+   "totals": {
+    "roster": 6,
+    "omakase": 1,
+    "eats": 108
+   }
+  },
+  {
+   "code": "QN1401",
+   "name": "Far Rockaway-Bayswater",
+   "borough": "Queens",
+   "slug": "far-rockaway-bayswater",
+   "totals": {
+    "eats": 7
+   }
+  },
+  {
+   "code": "QN8191",
+   "name": "Flushing Meadows-Corona Park",
+   "borough": "Queens",
+   "slug": "flushing-meadows-corona-park",
+   "totals": {
+    "eats": 3
+   }
+  },
+  {
+   "code": "QN0707",
+   "name": "Flushing-Willets Point",
+   "borough": "Queens",
+   "slug": "flushing-willets-point",
+   "totals": {
+    "roster": 6,
+    "omakase": 6,
+    "eats": 111
+   }
+  },
+  {
+   "code": "QN0602",
+   "name": "Forest Hills",
+   "borough": "Queens",
+   "slug": "forest-hills",
+   "totals": {
+    "roster": 3,
+    "italian": 1,
+    "eats": 87
+   }
+  },
+  {
+   "code": "QN0803",
+   "name": "Fresh Meadows-Utopia",
+   "borough": "Queens",
+   "slug": "fresh-meadows-utopia",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN1301",
+   "name": "Glen Oaks-Floral Park-New Hyde Park",
+   "borough": "Queens",
+   "slug": "glen-oaks-floral-park-new-hyde-park",
+   "totals": {
+    "roster": 1,
+    "eats": 20
+   }
+  },
+  {
+   "code": "QN0503",
+   "name": "Glendale",
+   "borough": "Queens",
+   "slug": "glendale",
+   "totals": {
+    "eats": 24
+   }
+  },
+  {
+   "code": "QN1206",
+   "name": "Hollis",
+   "borough": "Queens",
+   "slug": "hollis",
+   "totals": {
+    "eats": 7
+   }
+  },
+  {
+   "code": "QN1003",
+   "name": "Howard Beach-Lindenwood",
+   "borough": "Queens",
+   "slug": "howard-beach-lindenwood",
+   "totals": {
+    "italian": 4,
+    "eats": 23
+   }
+  },
+  {
+   "code": "QN0301",
+   "name": "Jackson Heights",
+   "borough": "Queens",
+   "slug": "jackson-heights",
+   "totals": {
+    "roster": 7,
+    "eats": 123
+   }
+  },
+  {
+   "code": "QN1201",
+   "name": "Jamaica",
+   "borough": "Queens",
+   "slug": "jamaica",
+   "totals": {
+    "eats": 52
+   }
+  },
+  {
+   "code": "QN0804",
+   "name": "Jamaica Estates-Holliswood",
+   "borough": "Queens",
+   "slug": "jamaica-estates-holliswood",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "QN0805",
+   "name": "Jamaica Hills-Briarwood",
+   "borough": "Queens",
+   "slug": "jamaica-hills-briarwood",
+   "totals": {
+    "eats": 16
+   }
+  },
+  {
+   "code": "QN8381",
+   "name": "John F. Kennedy International Airport",
+   "borough": "Queens",
+   "slug": "john-f-kennedy-international-airport",
+   "totals": {
+    "eats": 3
+   }
+  },
+  {
+   "code": "QN0901",
+   "name": "Kew Gardens",
+   "borough": "Queens",
+   "slug": "kew-gardens",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN0801",
+   "name": "Kew Gardens Hills",
+   "borough": "Queens",
+   "slug": "kew-gardens-hills",
+   "totals": {
+    "eats": 26
+   }
+  },
+  {
+   "code": "QN1305",
+   "name": "Laurelton",
+   "borough": "Queens",
+   "slug": "laurelton",
+   "totals": {
+    "eats": 12
+   }
+  },
+  {
+   "code": "QN0201",
+   "name": "Long Island City-Hunters Point",
+   "borough": "Queens",
+   "slug": "long-island-city-hunters-point",
+   "totals": {
+    "roster": 13,
+    "omakase": 6,
+    "italian": 2,
+    "eats": 98
+   }
+  },
+  {
+   "code": "QN0501",
+   "name": "Maspeth",
+   "borough": "Queens",
+   "slug": "maspeth",
+   "totals": {
+    "roster": 1,
+    "eats": 47
+   }
+  },
+  {
+   "code": "QN0504",
+   "name": "Middle Village",
+   "borough": "Queens",
+   "slug": "middle-village",
+   "totals": {
+    "italian": 1,
+    "eats": 22
+   }
+  },
+  {
+   "code": "QN0704",
+   "name": "Murray Hill-Broadway Flushing",
+   "borough": "Queens",
+   "slug": "murray-hill-broadway-flushing",
+   "totals": {
+    "roster": 2,
+    "eats": 72
+   }
+  },
+  {
+   "code": "QN0303",
+   "name": "North Corona",
+   "borough": "Queens",
+   "slug": "north-corona",
+   "totals": {
+    "roster": 1,
+    "eats": 33
+   }
+  },
+  {
+   "code": "QN1104",
+   "name": "Oakland Gardens-Hollis Hills",
+   "borough": "Queens",
+   "slug": "oakland-gardens-hollis-hills",
+   "totals": {
+    "eats": 18
+   }
+  },
+  {
+   "code": "QN0102",
+   "name": "Old Astoria-Hallets Point",
+   "borough": "Queens",
+   "slug": "old-astoria-hallets-point",
+   "totals": {
+    "roster": 1,
+    "italian": 1,
+    "eats": 19
+   }
+  },
+  {
+   "code": "QN1002",
+   "name": "Ozone Park",
+   "borough": "Queens",
+   "slug": "ozone-park",
+   "totals": {
+    "eats": 14
+   }
+  },
+  {
+   "code": "QN0904",
+   "name": "Ozone Park (North)",
+   "borough": "Queens",
+   "slug": "ozone-park-north",
+   "totals": {
+    "eats": 18
+   }
+  },
+  {
+   "code": "QN0802",
+   "name": "Pomonok-Electchester-Hillcrest",
+   "borough": "Queens",
+   "slug": "pomonok-electchester-hillcrest",
+   "totals": {
+    "eats": 13
+   }
+  },
+  {
+   "code": "QN1303",
+   "name": "Queens Village",
+   "borough": "Queens",
+   "slug": "queens-village",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN0706",
+   "name": "Queensboro Hill",
+   "borough": "Queens",
+   "slug": "queensboro-hill",
+   "totals": {
+    "eats": 10
+   }
+  },
+  {
+   "code": "QN0105",
+   "name": "Queensbridge-Ravenswood-Dutch Kills",
+   "borough": "Queens",
+   "slug": "queensbridge-ravenswood-dutch-kills",
+   "totals": {
+    "roster": 1,
+    "eats": 31
+   }
+  },
+  {
+   "code": "QN0601",
+   "name": "Rego Park",
+   "borough": "Queens",
+   "slug": "rego-park",
+   "totals": {
+    "eats": 29
+   }
+  },
+  {
+   "code": "QN0902",
+   "name": "Richmond Hill",
+   "borough": "Queens",
+   "slug": "richmond-hill",
+   "totals": {
+    "roster": 1,
+    "eats": 29
+   }
+  },
+  {
+   "code": "QN0502",
+   "name": "Ridgewood",
+   "borough": "Queens",
+   "slug": "ridgewood",
+   "totals": {
+    "roster": 4,
+    "eats": 100
+   }
+  },
+  {
+   "code": "QN1402",
+   "name": "Rockaway Beach-Arverne-Edgemere",
+   "borough": "Queens",
+   "slug": "rockaway-beach-arverne-edgemere",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN1307",
+   "name": "Rosedale",
+   "borough": "Queens",
+   "slug": "rosedale",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "QN1202",
+   "name": "South Jamaica",
+   "borough": "Queens",
+   "slug": "south-jamaica",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "QN1001",
+   "name": "South Ozone Park",
+   "borough": "Queens",
+   "slug": "south-ozone-park",
+   "totals": {
+    "roster": 1,
+    "italian": 1,
+    "eats": 47
+   }
+  },
+  {
+   "code": "QN0903",
+   "name": "South Richmond Hill",
+   "borough": "Queens",
+   "slug": "south-richmond-hill",
+   "totals": {
+    "eats": 17
+   }
+  },
+  {
+   "code": "QN1204",
+   "name": "Springfield Gardens (North)-Rochdale Village",
+   "borough": "Queens",
+   "slug": "springfield-gardens-north-rochdale-village",
+   "totals": {
+    "eats": 6
+   }
+  },
+  {
+   "code": "QN1306",
+   "name": "Springfield Gardens (South)-Brookville",
+   "borough": "Queens",
+   "slug": "springfield-gardens-south-brookville",
+   "totals": {
+    "eats": 3
+   }
+  },
+  {
+   "code": "QN1205",
+   "name": "St. Albans",
+   "borough": "Queens",
+   "slug": "st-albans",
+   "totals": {
+    "eats": 20
+   }
+  },
+  {
+   "code": "QN0202",
+   "name": "Sunnyside",
+   "borough": "Queens",
+   "slug": "sunnyside",
+   "totals": {
+    "roster": 2,
+    "omakase": 1,
+    "eats": 62
+   }
+  },
+  {
+   "code": "QN0161",
+   "name": "Sunnyside Yards (North)",
+   "borough": "Queens",
+   "slug": "sunnyside-yards-north",
+   "totals": {
+    "eats": 8
+   }
+  },
+  {
+   "code": "QN0261",
+   "name": "Sunnyside Yards (South)",
+   "borough": "Queens",
+   "slug": "sunnyside-yards-south",
+   "totals": {
+    "eats": 1
+   }
+  },
+  {
+   "code": "QN0702",
+   "name": "Whitestone-Beechhurst",
+   "borough": "Queens",
+   "slug": "whitestone-beechhurst",
+   "totals": {
+    "eats": 27
+   }
+  },
+  {
+   "code": "QN0905",
+   "name": "Woodhaven",
+   "borough": "Queens",
+   "slug": "woodhaven",
+   "totals": {
+    "roster": 1,
+    "eats": 14
+   }
+  },
+  {
+   "code": "QN0203",
+   "name": "Woodside",
+   "borough": "Queens",
+   "slug": "woodside",
+   "totals": {
+    "roster": 2,
+    "eats": 59
+   }
+  },
+  {
+   "code": "SI0202",
+   "name": "New Dorp-Midland Beach",
+   "borough": "Staten Island",
+   "slug": "new-dorp-midland-beach",
+   "totals": {
+    "roster": 1
+   }
+  },
+  {
+   "code": "SI0204",
+   "name": "New Springville-Willowbrook-Bulls Head-Travis",
+   "borough": "Staten Island",
+   "slug": "new-springville-willowbrook-bulls-head-travis",
+   "totals": {
+    "roster": 1
+   }
+  },
+  {
+   "code": "SI0103",
+   "name": "Rosebank-Shore Acres-Park Hill",
+   "borough": "Staten Island",
+   "slug": "rosebank-shore-acres-park-hill",
+   "totals": {
+    "roster": 1
+   }
+  },
+  {
+   "code": "SI0101",
+   "name": "St. George-New Brighton",
+   "borough": "Staten Island",
+   "slug": "st-george-new-brighton",
+   "totals": {
+    "roster": 2
+   }
+  },
+  {
+   "code": "SI0102",
+   "name": "Tompkinsville-Stapleton-Clifton-Fox Hills",
+   "borough": "Staten Island",
+   "slug": "tompkinsville-stapleton-clifton-fox-hills",
+   "totals": {
+    "roster": 4
+   }
+  }
+ ]
+}
