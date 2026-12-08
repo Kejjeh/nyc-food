@@ -3,8 +3,8 @@
 "as_of": {
 "NYC Eats": "2026-11-10T08:08:32Z",
 "Award roster": "2026-12-06T04:14:03+00:00",
-"NYC Deals": "2026-12-06T04:11:27+00:00",
-"Place index": "2026-12-06T04:11:27+00:00"
+"NYC Deals": "2026-12-08T03:01:59+00:00",
+"Place index": "2026-12-08T03:01:59+00:00"
 },
 "site": {
 "name": "NYC Food by neighborhood",
@@ -1047,6 +1047,10 @@
 "label": "More in Gravesend (West)",
 "hood": "gravesend-west"
 },
+"ChIJ0Zz-CmtZwokRvBvghTHjlsk": {
+"label": "More in Murray Hill-Kips Bay",
+"hood": "murray-hill-kips-bay"
+},
 "ChIJ0_ZHCiRZwokRUydW_tjoTs4": {
 "label": "More in West Village",
 "hood": "west-village"
@@ -1727,6 +1731,10 @@
 "label": "More in Downtown Brooklyn-DUMBO-Boerum Hill",
 "hood": "downtown-brooklyn-dumbo-boerum-hill"
 },
+"ChIJ1dH0EipFwokRdriUtzRbz6I": {
+"label": "More in Borough Park",
+"hood": "borough-park"
+},
 "ChIJ1dHUXlVZwokRK2FLxL901ys": {
 "label": "More in East Williamsburg",
 "hood": "east-williamsburg"
@@ -2178,6 +2186,10 @@
 "ChIJ2VTg3DthwokRqrd2-6njO48": {
 "label": "More in Jamaica",
 "hood": "jamaica"
+},
+"ChIJ2VXY1XhbwokRomMvLmlzrNc": {
+"label": "More in Crown Heights (South)",
+"hood": "crown-heights-south"
 },
 "ChIJ2VgEpCBewokRtyUPS3_1YJo": {
 "label": "More in Forest Hills",
@@ -2770,6 +2782,10 @@
 "ChIJ39p8pu9ZwokRrVZUR4REV00": {
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
 "hood": "upper-east-side-lenox-hill-roosevelt-island"
+},
+"ChIJ39pFXPhEwokR7UqNEf0Vec4": {
+"label": "More in Gravesend (East)-Homecrest",
+"hood": "gravesend-east-homecrest"
 },
 "ChIJ3Qb-DiRZwokRkEghX9l8a_Y": {
 "label": "More in Hell's Kitchen",
@@ -3755,6 +3771,10 @@
 "label": "More in Midtown South-Flatiron-Union Square",
 "hood": "midtown-south-flatiron-union-square"
 },
+"ChIJ4cLyzxJewokRa8O2Sjc0Les": {
+"label": "More in Glendale",
+"hood": "glendale"
+},
 "ChIJ4cPGDQBZwokR2W2kq6dzbLw": {
 "label": "More in Long Island City-Hunters Point",
 "hood": "long-island-city-hunters-point"
@@ -4050,6 +4070,10 @@
 "ChIJ58jJFHpZwokRP2DYxpLVvO0": {
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
 "hood": "upper-east-side-lenox-hill-roosevelt-island"
+},
+"ChIJ58vUWgBZwokRga4RI8rgLzk": {
+"label": "More in Midtown South-Flatiron-Union Square",
+"hood": "midtown-south-flatiron-union-square"
 },
 "ChIJ59E2L9FFwokR7MIkks03yWI": {
 "label": "More in Mapleton-Midwood (West)",
@@ -4415,6 +4439,10 @@
 "label": "More in SoHo-Little Italy-Hudson Square",
 "hood": "soho-little-italy-hudson-square"
 },
+"ChIJ5zEtJi1dwokRgwK-G48HmM8": {
+"label": "More in East Flatbush-Remsen Village",
+"hood": "east-flatbush-remsen-village"
+},
 "ChIJ5zKcj0j1wokROcSfvHOv1PM": {
 "label": "More in Concourse-Concourse Village",
 "hood": "concourse-concourse-village"
@@ -4646,6 +4674,10 @@
 "ChIJ69Pj9gdZwokRrhgOYaO0oHM": {
 "label": "More in Greenpoint",
 "hood": "greenpoint"
+},
+"ChIJ69hU-WNEwokR0PJNMjgucbw": {
+"label": "More in Sheepshead Bay-Manhattan Beach-Gerritsen Beach",
+"hood": "sheepshead-bay-manhattan-beach-gerritsen-beach"
 },
 "ChIJ6QWEJgBfwokRv2QIpA-N-Ys": {
 "label": "More in Elmhurst",
@@ -7251,6 +7283,10 @@
 "label": "More in East Village",
 "hood": "east-village"
 },
+"ChIJAU8dFZZZwokRCjj6ZXJNJL0": {
+"label": "More in Hell's Kitchen",
+"hood": "hell-s-kitchen"
+},
 "ChIJAUDNC4tYwokR1Zt6h4fzJNM": {
 "label": "More in Upper West Side-Lincoln Square",
 "hood": "upper-west-side-lincoln-square"
@@ -7422,6 +7458,10 @@
 "ChIJAc5QaKuLwokRRHMad-cYgfc": {
 "label": "More in Whitestone-Beechhurst",
 "hood": "whitestone-beechhurst"
+},
+"ChIJAc9IDW5ZwokR18hDD6ev_j0": {
+"label": "More in Upper West Side (Central)",
+"hood": "upper-west-side-central"
 },
 "ChIJAcD4cRlZwokRq4OO7Y8Vee0": {
 "label": "More in Greenpoint",
@@ -8955,6 +8995,10 @@
 "label": "More in Rockaway Beach-Arverne-Edgemere",
 "hood": "rockaway-beach-arverne-edgemere"
 },
+"ChIJD4EjOURFwokRLu9hiNJaUwA": {
+"label": "More in Dyker Heights",
+"hood": "dyker-heights"
+},
 "ChIJD4Pkzo1bwokRT8tURQ6KU68": {
 "label": "More in Bedford-Stuyvesant (West)",
 "hood": "bedford-stuyvesant-west"
@@ -9463,6 +9507,10 @@
 "label": "More in Kew Gardens",
 "hood": "kew-gardens"
 },
+"ChIJE3KpGkdEwokR6BpozLmrGAk": {
+"label": "More in Brighton Beach",
+"hood": "brighton-beach"
+},
 "ChIJE3SO9C5ZwokRrA04gkUVIyQ": {
 "label": "More in East Midtown-Turtle Bay",
 "hood": "east-midtown-turtle-bay"
@@ -9502,6 +9550,10 @@
 "ChIJE5h5cQZZwokR-Gi2BfLvPvg": {
 "label": "More in Murray Hill-Kips Bay",
 "hood": "murray-hill-kips-bay"
+},
+"ChIJE6t5DyD0wokRCyrcugFA_8g": {
+"label": "More in Washington Heights (South)",
+"hood": "washington-heights-south"
 },
 "ChIJE7UN4S9fwokRKmBcKLN6Eqc": {
 "label": "More in Astoria (Central)",
@@ -9691,6 +9743,10 @@
 "label": "More in Midtown South-Flatiron-Union Square",
 "hood": "midtown-south-flatiron-union-square"
 },
+"ChIJEWqQDLJZwokR8K5wVBL9n6g": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
+},
 "ChIJEWvzTLxfwokRbvOLHqsF3bw": {
 "label": "More in North Corona",
 "hood": "north-corona"
@@ -9794,6 +9850,10 @@
 "ChIJEbIVyepfwokREDsGxn1KaYQ": {
 "label": "More in Sunnyside Yards (North)",
 "hood": "sunnyside-yards-north"
+},
+"ChIJEbIj9oBfwokRMJgUbLfr-MA": {
+"label": "More in Rego Park",
+"hood": "rego-park"
 },
 "ChIJEbhMBq5EwokRuVbxoRHHJjM": {
 "label": "More in Midwood",
@@ -9994,6 +10054,10 @@
 "ChIJF-lxAgBZwokR6LboySOdOs4": {
 "label": "More in Long Island City-Hunters Point",
 "hood": "long-island-city-hunters-point"
+},
+"ChIJF-oq_C9ZwokRj8Kcv-_aq3A": {
+"label": "More in East Village",
+"hood": "east-village"
 },
 "ChIJF-q1njRZwokRz6OwLHsIFfY": {
 "label": "More in Midtown-Times Square",
@@ -11234,6 +11298,10 @@
 "ChIJHRD78PX0wokRNgRGurhf4jg": {
 "label": "More in Crotona Park East",
 "hood": "crotona-park-east"
+},
+"ChIJHRUJ92ZFwokRxweGBVGr83Y": {
+"label": "More in Dyker Heights",
+"hood": "dyker-heights"
 },
 "ChIJHRZbKQtbwokRMno-DKCw0Ow": {
 "label": "More in Sunset Park (West)",
@@ -14035,6 +14103,10 @@
 "label": "More in West Village",
 "hood": "west-village"
 },
+"ChIJLzK-sbJawokRsqw0CUYHm8Y": {
+"label": "More in Sunset Park (West)",
+"hood": "sunset-park-west"
+},
 "ChIJM--f3uRYwokR6KcCDi-0zrI": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
@@ -14275,6 +14347,10 @@
 "label": "More in SoHo-Little Italy-Hudson Square",
 "hood": "soho-little-italy-hudson-square"
 },
+"ChIJM9j-gVRYwokRYAgXthaEImg": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
+},
 "ChIJM9ptHoVYwokR0YGtnfl_69s": {
 "label": "More in Upper West Side (Central)",
 "hood": "upper-west-side-central"
@@ -14342,6 +14418,10 @@
 "ChIJMRzjDuVbwokRXPeo4rKGGjQ": {
 "label": "More in Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
 "hood": "carroll-gardens-cobble-hill-gowanus-red-hook"
+},
+"ChIJMS2KqeVZwokRhw8iy2uJS3U": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
 },
 "ChIJMS6bmjv2wokRgIfSoY9u1gw": {
 "label": "More in Morningside Heights",
@@ -15211,6 +15291,10 @@
 "label": "More in Astoria (Central)",
 "hood": "astoria-central"
 },
+"ChIJNeSPzsFEwokRLwNoI8esHPQ": {
+"label": "More in Midwood",
+"hood": "midwood"
+},
 "ChIJNe_8fqtz5okR_V-vTEVkjqs": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
@@ -15886,6 +15970,10 @@
 "ChIJP00QLTZhwokRhnz6J3_ruZo": {
 "label": "More in Flushing-Willets Point",
 "hood": "flushing-willets-point"
+},
+"ChIJP0BOIfhZwokRPMCPwJ17RrU": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
 },
 "ChIJP0EuaQBZwokRwp_CTTmZqLc": {
 "label": "More in Long Island City-Hunters Point",
@@ -16683,6 +16771,10 @@
 "label": "More in SoHo-Little Italy-Hudson Square",
 "hood": "soho-little-italy-hudson-square"
 },
+"ChIJQStAF2RFwokRPuJ9qelqPQ8": {
+"label": "More in Borough Park",
+"hood": "borough-park"
+},
 "ChIJQT7u80BZwokR5MLuGvTsBiY": {
 "label": "More in West Village",
 "hood": "west-village"
@@ -16742,6 +16834,10 @@
 "ChIJQWGURZX3wokRcnyCyy6W9bY": {
 "label": "More in Upper West Side-Manhattan Valley",
 "hood": "upper-west-side-manhattan-valley"
+},
+"ChIJQWHndhVfwokRAjU0yO4N9Xc": {
+"label": "More in Astoria (East)-Woodside (North)",
+"hood": "astoria-east-woodside-north"
 },
 "ChIJQWcLsv9YwokR9Bi1QCZCCDc": {
 "label": "More in Midtown-Times Square",
@@ -17506,6 +17602,10 @@
 "ChIJRaJSShn0wokRY0TgYHYfpEY": {
 "label": "More in Washington Heights (North)",
 "hood": "washington-heights-north"
+},
+"ChIJRaR_7tX3wokRiGfP3j1K9cs": {
+"label": "More in East Harlem (North)",
+"hood": "east-harlem-north"
 },
 "ChIJRax9fBBZwokRnjjyNwxNczM": {
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
@@ -18491,6 +18591,10 @@
 "label": "More in Midtown South-Flatiron-Union Square",
 "hood": "midtown-south-flatiron-union-square"
 },
+"ChIJTRQQkFlfwokRn-dljIaYti4": {
+"label": "More in Forest Hills",
+"hood": "forest-hills"
+},
 "ChIJTS22o85ZwokRP5I3H1W_GUU": {
 "label": "More in East Midtown-Turtle Bay",
 "hood": "east-midtown-turtle-bay"
@@ -18783,6 +18887,10 @@
 "label": "More in Jackson Heights",
 "hood": "jackson-heights"
 },
+"ChIJTfuBbx5bwokRQ20HeUMlKM0": {
+"label": "More in Windsor Terrace-South Slope",
+"hood": "windsor-terrace-south-slope"
+},
 "ChIJTwH7JrNZwokRbyg6mhXQSOo": {
 "label": "More in West Village",
 "hood": "west-village"
@@ -19036,6 +19144,10 @@
 "hood": "park-slope"
 },
 "ChIJU8qCNQBZwokRmTled9GyN4Q": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
+},
+"ChIJU8tkECxZwokRv7giYdmwWSM": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
 },
@@ -20483,6 +20595,10 @@
 "label": "More in Downtown Brooklyn-DUMBO-Boerum Hill",
 "hood": "downtown-brooklyn-dumbo-boerum-hill"
 },
+"ChIJWSTUrQ5cwokRq8QDWX6Hq2A": {
+"label": "More in Bedford-Stuyvesant (East)",
+"hood": "bedford-stuyvesant-east"
+},
 "ChIJWTBuvcVjwokRKEs9H2So6tQ": {
 "label": "More in Bellerose",
 "hood": "bellerose"
@@ -21107,6 +21223,10 @@
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
 },
+"ChIJXWy__zlfwokRCsBLHuhJ554": {
+"label": "More in Astoria (Central)",
+"hood": "astoria-central"
+},
 "ChIJXX9hUQxZwokRXlD5SzkLYz0": {
 "label": "More in East Village",
 "hood": "east-village"
@@ -21431,6 +21551,10 @@
 "label": "More in Norwood",
 "hood": "norwood"
 },
+"ChIJY4a69zxfwokRMcLoRlzUNRE": {
+"label": "More in Astoria (East)-Woodside (North)",
+"hood": "astoria-east-woodside-north"
+},
 "ChIJY4egG7_zwokRzfCjNkCrQAI": {
 "label": "More in Riverdale-Spuyten Duyvil",
 "hood": "riverdale-spuyten-duyvil"
@@ -21690,6 +21814,10 @@
 "ChIJYXEosLFbwokRZO204ZitA1Q": {
 "label": "More in Bedford-Stuyvesant (West)",
 "hood": "bedford-stuyvesant-west"
+},
+"ChIJYXhTPpxfwokRuSz9HXkQis8": {
+"label": "More in Maspeth",
+"hood": "maspeth"
 },
 "ChIJYY61-rJbwokRMydDW_1Vs4A": {
 "label": "More in Clinton Hill",
@@ -23007,6 +23135,10 @@
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
 },
+"ChIJ__-z2zRbwokR5izPAT5RiDE": {
+"label": "More in Flatbush (West)-Ditmas Park-Parkville",
+"hood": "flatbush-west-ditmas-park-parkville"
+},
 "ChIJ__-z7kBZwokRezHqB39zBLI": {
 "label": "More in Greenpoint",
 "hood": "greenpoint"
@@ -23955,6 +24087,10 @@
 "label": "More in Jamaica",
 "hood": "jamaica"
 },
+"ChIJb3VXVc_1wokR0DTovjQ-JIM": {
+"label": "More in Mott Haven-Port Morris",
+"hood": "mott-haven-port-morris"
+},
 "ChIJb4L6iW9fwokRBNijeuQzAIk": {
 "label": "More in Elmhurst",
 "hood": "elmhurst"
@@ -24515,6 +24651,10 @@
 "label": "More in Upper West Side-Lincoln Square",
 "hood": "upper-west-side-lincoln-square"
 },
+"ChIJc7y7EYRhwokRPrAKE2ZIjn0": {
+"label": "More in Kew Gardens Hills",
+"hood": "kew-gardens-hills"
+},
 "ChIJc8SvHAD1wokR20yIn3TU4IA": {
 "label": "More in Fordham Heights",
 "hood": "fordham-heights"
@@ -24754,6 +24894,10 @@
 "ChIJcb2dkFxhwokR8NeilsNH-Kc": {
 "label": "More in Queensboro Hill",
 "hood": "queensboro-hill"
+},
+"ChIJcb4X5EhpwokR-zwZ_Tbb2mM": {
+"label": "More in Rockaway Beach-Arverne-Edgemere",
+"hood": "rockaway-beach-arverne-edgemere"
 },
 "ChIJcbFFteRZwokR1oVEs064myU": {
 "label": "More in Upper East Side-Yorkville",
@@ -25835,6 +25979,10 @@
 "label": "More in Inwood",
 "hood": "inwood"
 },
+"ChIJeVx9irpZwokRyeeh-Y43keU": {
+"label": "More in Chelsea-Hudson Yards",
+"hood": "chelsea-hudson-yards"
+},
 "ChIJeW3PnbJbwokR9zIF4hKcWdM": {
 "label": "More in Downtown Brooklyn-DUMBO-Boerum Hill",
 "hood": "downtown-brooklyn-dumbo-boerum-hill"
@@ -25898,6 +26046,10 @@
 "ChIJeZ3ZZnxZwokR8A5ebMhtxKQ": {
 "label": "More in Gramercy",
 "hood": "gramercy"
+},
+"ChIJeZuvw-hZwokR5xSoQ09Y0ho": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
 },
 "ChIJe_3RIudZwokRkDzISzp48DM": {
 "label": "More in Hell's Kitchen",
@@ -26523,6 +26675,10 @@
 "label": "More in Douglaston-Little Neck",
 "hood": "douglaston-little-neck"
 },
+"ChIJfY5Uq03zwokRzvjTwP4NdMk": {
+"label": "More in Pelham Gardens",
+"hood": "pelham-gardens"
+},
 "ChIJfYQncQBbwokR36qibWvQRTA": {
 "label": "More in Fort Greene",
 "hood": "fort-greene"
@@ -26598,6 +26754,10 @@
 "ChIJfbMdAOhbwokRAFMM9nVXAW8": {
 "label": "More in Crown Heights (North)",
 "hood": "crown-heights-north"
+},
+"ChIJfbVPxgVdwokRUPSHy26HlQ4": {
+"label": "More in Bushwick (East)",
+"hood": "bushwick-east"
 },
 "ChIJfbej4ephwokRUQlaiJQjX-Y": {
 "label": "More in Flushing-Willets Point",
@@ -27254,6 +27414,10 @@
 "ChIJgwSy2dlZwokRSN-Bo7tgqYo": {
 "label": "More in Upper East Side-Carnegie Hill",
 "hood": "upper-east-side-carnegie-hill"
+},
+"ChIJgwVZDcZEwokR6ynFoZpuo3g": {
+"label": "More in Midwood",
+"hood": "midwood"
 },
 "ChIJgx-LUDlZwokRN6_WQwx4WEc": {
 "label": "More in Chelsea-Hudson Yards",
@@ -29195,6 +29359,10 @@
 "label": "More in Midtown South-Flatiron-Union Square",
 "hood": "midtown-south-flatiron-union-square"
 },
+"ChIJk3RuPgBfwokR6cV3Gu7iE1E": {
+"label": "More in Woodside",
+"hood": "woodside"
+},
 "ChIJk4eUizxfwokRWeoBzleVXgU": {
 "label": "More in Astoria (East)-Woodside (North)",
 "hood": "astoria-east-woodside-north"
@@ -29946,6 +30114,10 @@
 "ChIJl8AeLzFbwokRI6uJvFzfnGI": {
 "label": "More in Flatbush (West)-Ditmas Park-Parkville",
 "hood": "flatbush-west-ditmas-park-parkville"
+},
+"ChIJl8ONWnJbwokR4S-9rIdgp6Y": {
+"label": "More in Flatbush",
+"hood": "flatbush"
 },
 "ChIJl8faj5NZwokRubB8kvrZMk4": {
 "label": "More in West Village",
@@ -30790,6 +30962,10 @@
 "ChIJmb3BYx7zwokRv1BxU0nROGI": {
 "label": "More in Allerton",
 "hood": "allerton"
+},
+"ChIJmb7MSulYwokR7nq1BSYExfU": {
+"label": "More in Upper East Side-Carnegie Hill",
+"hood": "upper-east-side-carnegie-hill"
 },
 "ChIJmbCzHABdwokRW2xNxSH4auA": {
 "label": "More in Canarsie",
@@ -31674,6 +31850,10 @@
 "ChIJo5Bb-SdawokRQxbV68CsySE": {
 "label": "More in Chinatown-Two Bridges",
 "hood": "chinatown-two-bridges"
+},
+"ChIJo5NiO35bwokR73lUmJ4Z5TI": {
+"label": "More in Crown Heights (South)",
+"hood": "crown-heights-south"
 },
 "ChIJo5VONCn3wokR2ZAPbwu6n6A": {
 "label": "More in Washington Heights (South)",
@@ -33067,6 +33247,10 @@
 "label": "More in Madison",
 "hood": "madison"
 },
+"ChIJq71XdEFZwokRmp3_QxaQixI": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
+},
 "ChIJq75Ur-tZwokRo7I_F_PhlcU": {
 "label": "More in Tribeca-Civic Center",
 "hood": "tribeca-civic-center"
@@ -33350,6 +33534,10 @@
 "ChIJqZ5ObvlYwokRhm9I3a2de8I": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
+},
+"ChIJqZHDiDdewokRcygQwHlzrsI": {
+"label": "More in Rego Park",
+"hood": "rego-park"
 },
 "ChIJqZIo0MZYwokR91Ny6mmqVLQ": {
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
@@ -34810,6 +34998,10 @@
 "ChIJt1mGQb9ZwokRS2PgQB4hvts": {
 "label": "More in Chelsea-Hudson Yards",
 "hood": "chelsea-hudson-yards"
+},
+"ChIJt23orLxgwokRBw-h9xiR5QA": {
+"label": "More in Kew Gardens",
+"hood": "kew-gardens"
 },
 "ChIJt25F6MlfwokRaDUwXJSLT1k": {
 "label": "More in Astoria (East)-Woodside (North)",
@@ -36419,6 +36611,10 @@
 "label": "More in Richmond Hill",
 "hood": "richmond-hill"
 },
+"ChIJvdJxMnlZwokRtH25G7vpgpg": {
+"label": "More in Upper West Side (Central)",
+"hood": "upper-west-side-central"
+},
 "ChIJvdUj2a5bwokRTQXpiCY-yeU": {
 "label": "More in Prospect Heights",
 "hood": "prospect-heights"
@@ -36594,6 +36790,10 @@
 "ChIJw1fUka5bwokRCj8l0DgopDY": {
 "label": "More in Park Slope",
 "hood": "park-slope"
+},
+"ChIJw1tqJgtZwokRqQLff0JEDQU": {
+"label": "More in Stuyvesant Town-Peter Cooper Village",
+"hood": "stuyvesant-town-peter-cooper-village"
 },
 "ChIJw1u8XmlbwokRq8_uoYyOEsQ": {
 "label": "More in East Flatbush-Erasmus",
@@ -37591,6 +37791,10 @@
 "label": "More in Astoria (Central)",
 "hood": "astoria-central"
 },
+"ChIJxakiAQBZwokRNfR_SIfy7-U": {
+"label": "More in Hell's Kitchen",
+"hood": "hell-s-kitchen"
+},
 "ChIJxb2ZTw_1wokRDT5oBPHa_wc": {
 "label": "More in Pelham Parkway-Van Nest",
 "hood": "pelham-parkway-van-nest"
@@ -37682,6 +37886,10 @@
 "ChIJxwZIH75ZwokR_A9YYNU38os": {
 "label": "More in West Village",
 "hood": "west-village"
+},
+"ChIJxwasBPhYwokRBtqwfxiHwd0": {
+"label": "More in Midtown-Times Square",
+"hood": "midtown-times-square"
 },
 "ChIJxwoiopRZwokRttz8Wb0-BLU": {
 "label": "More in West Village",
@@ -38355,6 +38563,10 @@
 "label": "More in Soundview-Bruckner-Bronx River",
 "hood": "soundview-bruckner-bronx-river"
 },
+"ChIJz-k_eCFbwokROiYtloGJ3wo": {
+"label": "More in Chinatown-Two Bridges",
+"hood": "chinatown-two-bridges"
+},
 "ChIJz0Bt0ldZwokR698-eT0Dh88": {
 "label": "More in Williamsburg",
 "hood": "williamsburg"
@@ -38599,6 +38811,10 @@
 "label": "More in Hell's Kitchen",
 "hood": "hell-s-kitchen"
 },
+"ChIJzQo92mGKwokRKkozpRqTV-g": {
+"label": "More in Bay Terrace-Clearview",
+"hood": "bay-terrace-clearview"
+},
 "ChIJzR4rRNhZwokRUtG7ziNvvPE": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
@@ -38818,6 +39034,10 @@
 "ChIJzaUdIOpbwokRgrVeM4cBDOI": {
 "label": "More in Chinatown-Two Bridges",
 "hood": "chinatown-two-bridges"
+},
+"ChIJzadFOs1EwokRp54uprxaKuU": {
+"label": "More in Kensington",
+"hood": "kensington"
 },
 "ChIJzae3_LlbwokR6ts6PCZ3agM": {
 "label": "More in Fort Greene",

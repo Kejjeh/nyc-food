@@ -3,8 +3,8 @@
  "as_of": {
   "NYC Eats": "2026-11-10T08:08:32Z",
   "Award roster": "2026-12-06T04:14:03+00:00",
-  "NYC Deals": "2026-12-06T04:11:27+00:00",
-  "Place index": "2026-12-06T04:11:27+00:00"
+  "NYC Deals": "2026-12-08T03:01:59+00:00",
+  "Place index": "2026-12-08T03:01:59+00:00"
  },
  "neighborhoods": [
   {
@@ -13,6 +13,7 @@
    "borough": "Bronx",
    "slug": "allerton",
    "totals": {
+    "pizza": 6,
     "eats": 19
    }
   },
@@ -22,6 +23,7 @@
    "borough": "Bronx",
    "slug": "bedford-park",
    "totals": {
+    "pizza": 4,
     "eats": 17
    }
   },
@@ -33,6 +35,7 @@
    "totals": {
     "roster": 4,
     "italian": 10,
+    "pizza": 9,
     "eats": 61
    }
   },
@@ -51,6 +54,7 @@
    "borough": "Bronx",
    "slug": "castle-hill-unionport",
    "totals": {
+    "pizza": 3,
     "eats": 24
    }
   },
@@ -69,6 +73,8 @@
    "borough": "Bronx",
    "slug": "co-op-city",
    "totals": {
+    "pizza": 1,
+    "dimsum": 1,
     "eats": 10
    }
   },
@@ -78,6 +84,7 @@
    "borough": "Bronx",
    "slug": "concourse-concourse-village",
    "totals": {
+    "pizza": 2,
     "eats": 42
    }
   },
@@ -87,6 +94,7 @@
    "borough": "Bronx",
    "slug": "crotona-park-east",
    "totals": {
+    "pizza": 1,
     "eats": 9
    }
   },
@@ -96,6 +104,7 @@
    "borough": "Bronx",
    "slug": "eastchester-edenwald-baychester",
    "totals": {
+    "pizza": 2,
     "eats": 20
    }
   },
@@ -106,6 +115,7 @@
    "slug": "fordham-heights",
    "totals": {
     "roster": 1,
+    "pizza": 3,
     "eats": 25
    }
   },
@@ -124,6 +134,7 @@
    "borough": "Bronx",
    "slug": "hunts-point",
    "totals": {
+    "pizza": 2,
     "eats": 19
    }
   },
@@ -142,6 +153,7 @@
    "borough": "Bronx",
    "slug": "kingsbridge-marble-hill",
    "totals": {
+    "pizza": 4,
     "eats": 34
    }
   },
@@ -152,6 +164,7 @@
    "slug": "longwood",
    "totals": {
     "roster": 1,
+    "pizza": 2,
     "eats": 28
    }
   },
@@ -162,6 +175,7 @@
    "slug": "melrose",
    "totals": {
     "roster": 1,
+    "pizza": 4,
     "eats": 31
    }
   },
@@ -173,6 +187,7 @@
    "totals": {
     "roster": 1,
     "italian": 3,
+    "pizza": 7,
     "eats": 32
    }
   },
@@ -192,6 +207,7 @@
    "slug": "mott-haven-port-morris",
    "totals": {
     "roster": 2,
+    "pizza": 7,
     "eats": 42
    }
   },
@@ -201,6 +217,7 @@
    "borough": "Bronx",
    "slug": "mount-eden-claremont-west",
    "totals": {
+    "pizza": 1,
     "eats": 12
    }
   },
@@ -210,6 +227,7 @@
    "borough": "Bronx",
    "slug": "mount-hope",
    "totals": {
+    "pizza": 2,
     "eats": 14
    }
   },
@@ -219,6 +237,7 @@
    "borough": "Bronx",
    "slug": "norwood",
    "totals": {
+    "pizza": 6,
     "eats": 29
    }
   },
@@ -229,6 +248,7 @@
    "slug": "parkchester",
    "totals": {
     "roster": 1,
+    "pizza": 2,
     "eats": 15
    }
   },
@@ -239,6 +259,7 @@
    "slug": "pelham-bay-country-club-city-island",
    "totals": {
     "italian": 1,
+    "pizza": 9,
     "eats": 48
    }
   },
@@ -250,6 +271,8 @@
    "totals": {
     "roster": 1,
     "italian": 1,
+    "pizza": 5,
+    "ramen": 1,
     "eats": 16
    }
   },
@@ -260,6 +283,7 @@
    "slug": "pelham-parkway-van-nest",
    "totals": {
     "roster": 1,
+    "pizza": 3,
     "eats": 26
    }
   },
@@ -271,6 +295,7 @@
    "totals": {
     "roster": 1,
     "italian": 1,
+    "pizza": 6,
     "eats": 35
    }
   },
@@ -280,6 +305,7 @@
    "borough": "Bronx",
    "slug": "soundview-bruckner-bronx-river",
    "totals": {
+    "pizza": 6,
     "eats": 32
    }
   },
@@ -289,6 +315,7 @@
    "borough": "Bronx",
    "slug": "soundview-clason-point",
    "totals": {
+    "pizza": 1,
     "eats": 13
    }
   },
@@ -299,6 +326,7 @@
    "slug": "throgs-neck-schuylerville",
    "totals": {
     "italian": 1,
+    "pizza": 9,
     "eats": 43
    }
   },
@@ -308,6 +336,7 @@
    "borough": "Bronx",
    "slug": "tremont",
    "totals": {
+    "pizza": 2,
     "eats": 18
    }
   },
@@ -317,6 +346,7 @@
    "borough": "Bronx",
    "slug": "university-heights-north-fordham",
    "totals": {
+    "pizza": 2,
     "eats": 12
    }
   },
@@ -326,6 +356,7 @@
    "borough": "Bronx",
    "slug": "university-heights-south-morris-heights",
    "totals": {
+    "pizza": 2,
     "eats": 20
    }
   },
@@ -335,6 +366,7 @@
    "borough": "Bronx",
    "slug": "wakefield-woodlawn",
    "totals": {
+    "pizza": 3,
     "eats": 26
    }
   },
@@ -344,6 +376,7 @@
    "borough": "Bronx",
    "slug": "west-farms",
    "totals": {
+    "pizza": 1,
     "eats": 3
    }
   },
@@ -353,6 +386,7 @@
    "borough": "Bronx",
    "slug": "westchester-square",
    "totals": {
+    "pizza": 2,
     "eats": 24
    }
   },
@@ -363,6 +397,7 @@
    "slug": "williamsbridge-olinville",
    "totals": {
     "roster": 1,
+    "pizza": 1,
     "eats": 14
    }
   },
@@ -390,6 +425,8 @@
    "borough": "Brooklyn",
    "slug": "bath-beach",
    "totals": {
+    "pizza": 4,
+    "ramen": 1,
     "eats": 21
    }
   },
@@ -402,6 +439,8 @@
     "roster": 5,
     "omakase": 1,
     "italian": 4,
+    "pizza": 17,
+    "ramen": 1,
     "eats": 141
    }
   },
@@ -412,6 +451,9 @@
    "slug": "bedford-stuyvesant-east",
    "totals": {
     "italian": 1,
+    "pizza": 7,
+    "ramen": 1,
+    "bagels": 1,
     "eats": 65
    }
   },
@@ -422,6 +464,9 @@
    "slug": "bedford-stuyvesant-west",
    "totals": {
     "roster": 8,
+    "pizza": 6,
+    "ramen": 1,
+    "bagels": 1,
     "eats": 87
    }
   },
@@ -433,6 +478,8 @@
    "totals": {
     "roster": 1,
     "italian": 3,
+    "pizza": 15,
+    "dimsum": 1,
     "eats": 72
    }
   },
@@ -442,6 +489,8 @@
    "borough": "Brooklyn",
    "slug": "borough-park",
    "totals": {
+    "pizza": 9,
+    "bagels": 3,
     "eats": 44
    }
   },
@@ -452,6 +501,8 @@
    "slug": "brighton-beach",
    "totals": {
     "roster": 1,
+    "pizza": 2,
+    "bagels": 1,
     "eats": 36
    }
   },
@@ -463,6 +514,7 @@
    "totals": {
     "roster": 6,
     "italian": 2,
+    "pizza": 6,
     "eats": 48
    }
   },
@@ -473,6 +525,7 @@
    "slug": "brooklyn-navy-yard",
    "totals": {
     "roster": 1,
+    "pizza": 1,
     "eats": 2
    }
   },
@@ -482,6 +535,7 @@
    "borough": "Brooklyn",
    "slug": "brownsville",
    "totals": {
+    "pizza": 2,
     "eats": 12
    }
   },
@@ -491,6 +545,7 @@
    "borough": "Brooklyn",
    "slug": "bushwick-east",
    "totals": {
+    "pizza": 6,
     "eats": 32
    }
   },
@@ -501,6 +556,8 @@
    "slug": "bushwick-west",
    "totals": {
     "roster": 3,
+    "pizza": 8,
+    "ramen": 2,
     "eats": 110
    }
   },
@@ -510,6 +567,7 @@
    "borough": "Brooklyn",
    "slug": "canarsie",
    "totals": {
+    "pizza": 2,
     "eats": 15
    }
   },
@@ -521,6 +579,8 @@
    "totals": {
     "roster": 21,
     "italian": 9,
+    "pizza": 10,
+    "ramen": 1,
     "eats": 114
    }
   },
@@ -533,6 +593,9 @@
     "roster": 7,
     "omakase": 1,
     "italian": 1,
+    "pizza": 7,
+    "ramen": 1,
+    "dimsum": 1,
     "eats": 44
    }
   },
@@ -544,6 +607,7 @@
    "totals": {
     "roster": 3,
     "italian": 1,
+    "pizza": 3,
     "eats": 18
    }
   },
@@ -556,6 +620,7 @@
     "roster": 4,
     "omakase": 1,
     "italian": 1,
+    "pizza": 2,
     "eats": 66
    }
   },
@@ -566,6 +631,8 @@
    "slug": "crown-heights-south",
    "totals": {
     "roster": 1,
+    "pizza": 3,
+    "bagels": 2,
     "eats": 30
    }
   },
@@ -575,6 +642,7 @@
    "borough": "Brooklyn",
    "slug": "cypress-hills",
    "totals": {
+    "pizza": 4,
     "eats": 23
    }
   },
@@ -587,6 +655,9 @@
     "roster": 12,
     "omakase": 2,
     "italian": 4,
+    "pizza": 8,
+    "ramen": 3,
+    "dimsum": 1,
     "eats": 120
    }
   },
@@ -597,6 +668,8 @@
    "slug": "dyker-heights",
    "totals": {
     "roster": 1,
+    "pizza": 3,
+    "bagels": 2,
     "eats": 36
    }
   },
@@ -606,6 +679,7 @@
    "borough": "Brooklyn",
    "slug": "east-flatbush-erasmus",
    "totals": {
+    "pizza": 1,
     "eats": 18
    }
   },
@@ -624,6 +698,7 @@
    "borough": "Brooklyn",
    "slug": "east-flatbush-remsen-village",
    "totals": {
+    "pizza": 2,
     "eats": 6
    }
   },
@@ -642,6 +717,7 @@
    "borough": "Brooklyn",
    "slug": "east-new-york-north",
    "totals": {
+    "pizza": 1,
     "eats": 8
    }
   },
@@ -651,6 +727,7 @@
    "borough": "Brooklyn",
    "slug": "east-new-york-city-line",
    "totals": {
+    "pizza": 3,
     "eats": 13
    }
   },
@@ -660,6 +737,7 @@
    "borough": "Brooklyn",
    "slug": "east-new-york-new-lots",
    "totals": {
+    "pizza": 1,
     "eats": 17
    }
   },
@@ -672,6 +750,9 @@
     "roster": 8,
     "omakase": 1,
     "italian": 1,
+    "pizza": 13,
+    "ramen": 2,
+    "dimsum": 1,
     "eats": 111
    }
   },
@@ -681,6 +762,7 @@
    "borough": "Brooklyn",
    "slug": "flatbush",
    "totals": {
+    "pizza": 6,
     "eats": 45
    }
   },
@@ -690,6 +772,8 @@
    "borough": "Brooklyn",
    "slug": "flatbush-west-ditmas-park-parkville",
    "totals": {
+    "pizza": 4,
+    "bagels": 1,
     "eats": 51
    }
   },
@@ -699,6 +783,7 @@
    "borough": "Brooklyn",
    "slug": "flatlands",
    "totals": {
+    "pizza": 3,
     "eats": 25
    }
   },
@@ -711,6 +796,8 @@
     "roster": 10,
     "omakase": 1,
     "italian": 1,
+    "pizza": 3,
+    "ramen": 1,
     "eats": 52
    }
   },
@@ -720,6 +807,8 @@
    "borough": "Brooklyn",
    "slug": "gravesend-east-homecrest",
    "totals": {
+    "pizza": 6,
+    "bagels": 1,
     "eats": 70
    }
   },
@@ -729,6 +818,7 @@
    "borough": "Brooklyn",
    "slug": "gravesend-south",
    "totals": {
+    "pizza": 2,
     "eats": 6
    }
   },
@@ -739,6 +829,7 @@
    "slug": "gravesend-west",
    "totals": {
     "italian": 1,
+    "pizza": 8,
     "eats": 40
    }
   },
@@ -750,6 +841,9 @@
    "totals": {
     "roster": 11,
     "omakase": 1,
+    "pizza": 10,
+    "ramen": 1,
+    "dimsum": 2,
     "eats": 101
    }
   },
@@ -759,6 +853,8 @@
    "borough": "Brooklyn",
    "slug": "kensington",
    "totals": {
+    "pizza": 4,
+    "bagels": 1,
     "eats": 24
    }
   },
@@ -769,6 +865,7 @@
    "slug": "madison",
    "totals": {
     "italian": 1,
+    "pizza": 6,
     "eats": 36
    }
   },
@@ -787,6 +884,9 @@
    "borough": "Brooklyn",
    "slug": "marine-park-mill-basin-bergen-beach",
    "totals": {
+    "pizza": 9,
+    "ramen": 1,
+    "bagels": 1,
     "eats": 28
    }
   },
@@ -799,6 +899,8 @@
     "roster": 1,
     "omakase": 1,
     "italian": 1,
+    "pizza": 6,
+    "bagels": 2,
     "eats": 43
    }
   },
@@ -821,6 +923,9 @@
     "roster": 13,
     "omakase": 7,
     "italian": 1,
+    "pizza": 18,
+    "ramen": 5,
+    "dimsum": 2,
     "eats": 144
    }
   },
@@ -832,6 +937,8 @@
    "totals": {
     "roster": 5,
     "omakase": 1,
+    "pizza": 1,
+    "ramen": 1,
     "eats": 49
    }
   },
@@ -842,6 +949,7 @@
    "slug": "prospect-lefferts-gardens-wingate",
    "totals": {
     "roster": 2,
+    "pizza": 2,
     "eats": 25
    }
   },
@@ -863,6 +971,8 @@
     "roster": 1,
     "omakase": 2,
     "italian": 1,
+    "pizza": 8,
+    "bagels": 1,
     "eats": 73
    }
   },
@@ -872,6 +982,7 @@
    "borough": "Brooklyn",
    "slug": "south-williamsburg",
    "totals": {
+    "pizza": 3,
     "eats": 11
    }
   },
@@ -881,6 +992,7 @@
    "borough": "Brooklyn",
    "slug": "spring-creek-starrett-city",
    "totals": {
+    "pizza": 1,
     "eats": 6
    }
   },
@@ -892,6 +1004,8 @@
    "totals": {
     "roster": 1,
     "omakase": 1,
+    "pizza": 2,
+    "dimsum": 1,
     "eats": 37
    }
   },
@@ -901,6 +1015,7 @@
    "borough": "Brooklyn",
    "slug": "sunset-park-east-borough-park-west",
    "totals": {
+    "pizza": 4,
     "eats": 22
    }
   },
@@ -912,6 +1027,9 @@
    "totals": {
     "roster": 1,
     "omakase": 1,
+    "pizza": 10,
+    "ramen": 2,
+    "bagels": 1,
     "eats": 66
    }
   },
@@ -924,6 +1042,9 @@
     "roster": 34,
     "omakase": 8,
     "italian": 7,
+    "pizza": 14,
+    "ramen": 1,
+    "dimsum": 1,
     "eats": 213
    }
   },
@@ -934,6 +1055,8 @@
    "slug": "windsor-terrace-south-slope",
    "totals": {
     "roster": 1,
+    "pizza": 3,
+    "bagels": 1,
     "eats": 35
    }
   },
@@ -956,6 +1079,10 @@
     "roster": 45,
     "omakase": 3,
     "italian": 2,
+    "pizza": 14,
+    "ramen": 4,
+    "bagels": 2,
+    "dimsum": 3,
     "eats": 219
    }
   },
@@ -968,6 +1095,9 @@
     "roster": 25,
     "omakase": 5,
     "italian": 1,
+    "pizza": 7,
+    "ramen": 3,
+    "dimsum": 7,
     "eats": 115
    }
   },
@@ -979,6 +1109,7 @@
    "totals": {
     "roster": 2,
     "italian": 2,
+    "pizza": 9,
     "eats": 66
    }
   },
@@ -989,6 +1120,9 @@
    "slug": "east-harlem-south",
    "totals": {
     "roster": 2,
+    "pizza": 4,
+    "ramen": 1,
+    "dimsum": 1,
     "eats": 29
    }
   },
@@ -1001,6 +1135,9 @@
     "roster": 45,
     "omakase": 5,
     "italian": 1,
+    "pizza": 9,
+    "ramen": 5,
+    "dimsum": 3,
     "eats": 202
    }
   },
@@ -1013,6 +1150,9 @@
     "roster": 65,
     "omakase": 16,
     "italian": 4,
+    "pizza": 18,
+    "ramen": 7,
+    "dimsum": 3,
     "eats": 262
    }
   },
@@ -1025,6 +1165,9 @@
     "roster": 32,
     "omakase": 1,
     "italian": 1,
+    "pizza": 10,
+    "ramen": 2,
+    "dimsum": 5,
     "eats": 161
    }
   },
@@ -1037,6 +1180,7 @@
     "roster": 23,
     "omakase": 2,
     "italian": 2,
+    "pizza": 7,
     "eats": 75
    }
   },
@@ -1049,6 +1193,9 @@
     "roster": 33,
     "omakase": 7,
     "italian": 8,
+    "pizza": 4,
+    "ramen": 2,
+    "dimsum": 4,
     "eats": 157
    }
   },
@@ -1059,6 +1206,8 @@
    "slug": "hamilton-heights-sugar-hill",
    "totals": {
     "roster": 4,
+    "pizza": 2,
+    "ramen": 1,
     "eats": 40
    }
   },
@@ -1069,6 +1218,7 @@
    "slug": "harlem-north",
    "totals": {
     "roster": 2,
+    "pizza": 3,
     "eats": 38
    }
   },
@@ -1080,6 +1230,7 @@
    "totals": {
     "roster": 7,
     "italian": 1,
+    "pizza": 3,
     "eats": 58
    }
   },
@@ -1092,6 +1243,10 @@
     "roster": 49,
     "omakase": 7,
     "italian": 1,
+    "pizza": 16,
+    "ramen": 6,
+    "bagels": 2,
+    "dimsum": 1,
     "eats": 228
    }
   },
@@ -1101,6 +1256,7 @@
    "borough": "Manhattan",
    "slug": "inwood",
    "totals": {
+    "pizza": 4,
     "eats": 57
    }
   },
@@ -1113,6 +1269,9 @@
     "roster": 32,
     "omakase": 10,
     "italian": 2,
+    "pizza": 13,
+    "ramen": 5,
+    "dimsum": 1,
     "eats": 137
    }
   },
@@ -1123,6 +1282,8 @@
    "slug": "manhattanville-west-harlem",
    "totals": {
     "roster": 1,
+    "pizza": 2,
+    "ramen": 1,
     "eats": 11
    }
   },
@@ -1135,6 +1296,10 @@
     "roster": 91,
     "omakase": 7,
     "italian": 3,
+    "pizza": 9,
+    "ramen": 6,
+    "bagels": 1,
+    "dimsum": 9,
     "eats": 321
    }
   },
@@ -1147,6 +1312,10 @@
     "roster": 154,
     "omakase": 12,
     "italian": 5,
+    "pizza": 39,
+    "ramen": 9,
+    "bagels": 6,
+    "dimsum": 10,
     "eats": 489
    }
   },
@@ -1157,6 +1326,8 @@
    "slug": "morningside-heights",
    "totals": {
     "roster": 2,
+    "pizza": 3,
+    "ramen": 1,
     "eats": 38
    }
   },
@@ -1168,6 +1339,10 @@
    "totals": {
     "roster": 16,
     "omakase": 4,
+    "pizza": 12,
+    "ramen": 4,
+    "bagels": 1,
+    "dimsum": 2,
     "eats": 110
    }
   },
@@ -1180,6 +1355,10 @@
     "roster": 40,
     "omakase": 9,
     "italian": 9,
+    "pizza": 13,
+    "ramen": 2,
+    "bagels": 1,
+    "dimsum": 4,
     "eats": 212
    }
   },
@@ -1190,6 +1369,7 @@
    "slug": "stuyvesant-town-peter-cooper-village",
    "totals": {
     "roster": 1,
+    "bagels": 1,
     "eats": 3
    }
   },
@@ -1202,6 +1382,8 @@
     "roster": 33,
     "omakase": 3,
     "italian": 1,
+    "pizza": 7,
+    "dimsum": 1,
     "eats": 105
    }
   },
@@ -1214,6 +1396,10 @@
     "roster": 25,
     "omakase": 5,
     "italian": 1,
+    "pizza": 11,
+    "ramen": 2,
+    "bagels": 1,
+    "dimsum": 1,
     "eats": 129
    }
   },
@@ -1225,6 +1411,9 @@
    "totals": {
     "roster": 17,
     "omakase": 6,
+    "pizza": 9,
+    "ramen": 2,
+    "dimsum": 1,
     "eats": 132
    }
   },
@@ -1237,6 +1426,8 @@
     "roster": 10,
     "omakase": 2,
     "italian": 3,
+    "pizza": 5,
+    "ramen": 2,
     "eats": 64
    }
   },
@@ -1249,6 +1440,10 @@
     "roster": 33,
     "omakase": 1,
     "italian": 2,
+    "pizza": 12,
+    "ramen": 2,
+    "bagels": 2,
+    "dimsum": 6,
     "eats": 153
    }
   },
@@ -1261,6 +1456,9 @@
     "roster": 13,
     "omakase": 5,
     "italian": 3,
+    "pizza": 6,
+    "ramen": 2,
+    "bagels": 1,
     "eats": 84
    }
   },
@@ -1271,6 +1469,9 @@
    "slug": "upper-west-side-manhattan-valley",
    "totals": {
     "roster": 2,
+    "pizza": 3,
+    "ramen": 3,
+    "dimsum": 1,
     "eats": 66
    }
   },
@@ -1281,6 +1482,8 @@
    "slug": "washington-heights-north",
    "totals": {
     "roster": 2,
+    "pizza": 3,
+    "ramen": 1,
     "eats": 59
    }
   },
@@ -1290,6 +1493,8 @@
    "borough": "Manhattan",
    "slug": "washington-heights-south",
    "totals": {
+    "pizza": 3,
+    "ramen": 1,
     "eats": 21
    }
   },
@@ -1302,6 +1507,9 @@
     "roster": 55,
     "omakase": 10,
     "italian": 12,
+    "pizza": 13,
+    "ramen": 3,
+    "dimsum": 1,
     "eats": 210
    }
   },
@@ -1322,6 +1530,9 @@
    "totals": {
     "roster": 4,
     "italian": 7,
+    "pizza": 11,
+    "ramen": 2,
+    "bagels": 1,
     "eats": 124
    }
   },
@@ -1332,6 +1543,10 @@
    "slug": "astoria-east-woodside-north",
    "totals": {
     "roster": 4,
+    "pizza": 9,
+    "ramen": 1,
+    "bagels": 2,
+    "dimsum": 1,
     "eats": 94
    }
   },
@@ -1343,6 +1558,8 @@
    "totals": {
     "roster": 3,
     "italian": 3,
+    "pizza": 8,
+    "ramen": 1,
     "eats": 57
    }
   },
@@ -1352,6 +1569,7 @@
    "borough": "Queens",
    "slug": "auburndale",
    "totals": {
+    "pizza": 3,
     "eats": 25
    }
   },
@@ -1362,6 +1580,7 @@
    "slug": "baisley-park",
    "totals": {
     "roster": 1,
+    "pizza": 1,
     "eats": 14
    }
   },
@@ -1373,6 +1592,9 @@
    "totals": {
     "roster": 2,
     "italian": 1,
+    "pizza": 4,
+    "bagels": 1,
+    "dimsum": 1,
     "eats": 20
    }
   },
@@ -1383,6 +1605,8 @@
    "slug": "bayside",
    "totals": {
     "roster": 2,
+    "pizza": 1,
+    "ramen": 2,
     "eats": 43
    }
   },
@@ -1392,6 +1616,7 @@
    "borough": "Queens",
    "slug": "bellerose",
    "totals": {
+    "pizza": 2,
     "eats": 19
    }
   },
@@ -1401,6 +1626,7 @@
    "borough": "Queens",
    "slug": "breezy-point-belle-harbor-rockaway-park-broad-channel",
    "totals": {
+    "pizza": 2,
     "eats": 17
    }
   },
@@ -1410,6 +1636,7 @@
    "borough": "Queens",
    "slug": "cambria-heights",
    "totals": {
+    "pizza": 1,
     "eats": 8
    }
   },
@@ -1419,6 +1646,8 @@
    "borough": "Queens",
    "slug": "college-point",
    "totals": {
+    "pizza": 3,
+    "dimsum": 1,
     "eats": 27
    }
   },
@@ -1429,6 +1658,8 @@
    "slug": "corona",
    "totals": {
     "italian": 1,
+    "pizza": 3,
+    "ramen": 1,
     "eats": 44
    }
   },
@@ -1440,6 +1671,8 @@
    "totals": {
     "roster": 1,
     "italian": 1,
+    "pizza": 5,
+    "ramen": 1,
     "eats": 31
    }
   },
@@ -1449,6 +1682,7 @@
    "borough": "Queens",
    "slug": "east-elmhurst",
    "totals": {
+    "pizza": 1,
     "eats": 21
    }
   },
@@ -1459,6 +1693,7 @@
    "slug": "east-flushing",
    "totals": {
     "roster": 1,
+    "ramen": 1,
     "eats": 16
    }
   },
@@ -1470,6 +1705,9 @@
    "totals": {
     "roster": 6,
     "omakase": 1,
+    "pizza": 4,
+    "ramen": 1,
+    "dimsum": 1,
     "eats": 108
    }
   },
@@ -1479,6 +1717,7 @@
    "borough": "Queens",
    "slug": "far-rockaway-bayswater",
    "totals": {
+    "pizza": 1,
     "eats": 7
    }
   },
@@ -1499,6 +1738,9 @@
    "totals": {
     "roster": 6,
     "omakase": 6,
+    "pizza": 3,
+    "ramen": 3,
+    "dimsum": 7,
     "eats": 111
    }
   },
@@ -1510,6 +1752,9 @@
    "totals": {
     "roster": 3,
     "italian": 1,
+    "pizza": 12,
+    "ramen": 2,
+    "bagels": 1,
     "eats": 87
    }
   },
@@ -1519,6 +1764,7 @@
    "borough": "Queens",
    "slug": "fresh-meadows-utopia",
    "totals": {
+    "pizza": 3,
     "eats": 17
    }
   },
@@ -1529,6 +1775,7 @@
    "slug": "glen-oaks-floral-park-new-hyde-park",
    "totals": {
     "roster": 1,
+    "pizza": 1,
     "eats": 20
    }
   },
@@ -1538,6 +1785,8 @@
    "borough": "Queens",
    "slug": "glendale",
    "totals": {
+    "pizza": 3,
+    "bagels": 1,
     "eats": 24
    }
   },
@@ -1557,6 +1806,7 @@
    "slug": "howard-beach-lindenwood",
    "totals": {
     "italian": 4,
+    "pizza": 4,
     "eats": 23
    }
   },
@@ -1567,6 +1817,7 @@
    "slug": "jackson-heights",
    "totals": {
     "roster": 7,
+    "pizza": 7,
     "eats": 123
    }
   },
@@ -1576,6 +1827,7 @@
    "borough": "Queens",
    "slug": "jamaica",
    "totals": {
+    "pizza": 6,
     "eats": 52
    }
   },
@@ -1585,6 +1837,7 @@
    "borough": "Queens",
    "slug": "jamaica-estates-holliswood",
    "totals": {
+    "pizza": 2,
     "eats": 8
    }
   },
@@ -1594,6 +1847,7 @@
    "borough": "Queens",
    "slug": "jamaica-hills-briarwood",
    "totals": {
+    "pizza": 2,
     "eats": 16
    }
   },
@@ -1612,6 +1866,8 @@
    "borough": "Queens",
    "slug": "kew-gardens",
    "totals": {
+    "pizza": 4,
+    "bagels": 1,
     "eats": 17
    }
   },
@@ -1621,6 +1877,9 @@
    "borough": "Queens",
    "slug": "kew-gardens-hills",
    "totals": {
+    "pizza": 7,
+    "ramen": 1,
+    "bagels": 1,
     "eats": 26
    }
   },
@@ -1642,6 +1901,9 @@
     "roster": 13,
     "omakase": 6,
     "italian": 2,
+    "pizza": 6,
+    "ramen": 3,
+    "dimsum": 2,
     "eats": 98
    }
   },
@@ -1652,6 +1914,8 @@
    "slug": "maspeth",
    "totals": {
     "roster": 1,
+    "pizza": 5,
+    "bagels": 1,
     "eats": 47
    }
   },
@@ -1662,6 +1926,7 @@
    "slug": "middle-village",
    "totals": {
     "italian": 1,
+    "pizza": 4,
     "eats": 22
    }
   },
@@ -1672,6 +1937,7 @@
    "slug": "murray-hill-broadway-flushing",
    "totals": {
     "roster": 2,
+    "pizza": 5,
     "eats": 72
    }
   },
@@ -1682,6 +1948,7 @@
    "slug": "north-corona",
    "totals": {
     "roster": 1,
+    "pizza": 2,
     "eats": 33
    }
   },
@@ -1691,6 +1958,7 @@
    "borough": "Queens",
    "slug": "oakland-gardens-hollis-hills",
    "totals": {
+    "pizza": 2,
     "eats": 18
    }
   },
@@ -1702,6 +1970,7 @@
    "totals": {
     "roster": 1,
     "italian": 1,
+    "pizza": 4,
     "eats": 19
    }
   },
@@ -1711,6 +1980,7 @@
    "borough": "Queens",
    "slug": "ozone-park",
    "totals": {
+    "pizza": 4,
     "eats": 14
    }
   },
@@ -1720,6 +1990,7 @@
    "borough": "Queens",
    "slug": "ozone-park-north",
    "totals": {
+    "pizza": 2,
     "eats": 18
    }
   },
@@ -1729,6 +2000,7 @@
    "borough": "Queens",
    "slug": "pomonok-electchester-hillcrest",
    "totals": {
+    "pizza": 4,
     "eats": 13
    }
   },
@@ -1738,6 +2010,7 @@
    "borough": "Queens",
    "slug": "queens-village",
    "totals": {
+    "pizza": 1,
     "eats": 17
    }
   },
@@ -1747,6 +2020,7 @@
    "borough": "Queens",
    "slug": "queensboro-hill",
    "totals": {
+    "pizza": 1,
     "eats": 10
    }
   },
@@ -1757,6 +2031,8 @@
    "slug": "queensbridge-ravenswood-dutch-kills",
    "totals": {
     "roster": 1,
+    "pizza": 2,
+    "ramen": 1,
     "eats": 31
    }
   },
@@ -1766,6 +2042,9 @@
    "borough": "Queens",
    "slug": "rego-park",
    "totals": {
+    "pizza": 4,
+    "ramen": 1,
+    "bagels": 2,
     "eats": 29
    }
   },
@@ -1776,6 +2055,7 @@
    "slug": "richmond-hill",
    "totals": {
     "roster": 1,
+    "pizza": 2,
     "eats": 29
    }
   },
@@ -1786,6 +2066,8 @@
    "slug": "ridgewood",
    "totals": {
     "roster": 4,
+    "pizza": 18,
+    "ramen": 1,
     "eats": 100
    }
   },
@@ -1795,6 +2077,8 @@
    "borough": "Queens",
    "slug": "rockaway-beach-arverne-edgemere",
    "totals": {
+    "pizza": 2,
+    "ramen": 1,
     "eats": 17
    }
   },
@@ -1813,6 +2097,7 @@
    "borough": "Queens",
    "slug": "south-jamaica",
    "totals": {
+    "pizza": 1,
     "eats": 8
    }
   },
@@ -1824,6 +2109,7 @@
    "totals": {
     "roster": 1,
     "italian": 1,
+    "pizza": 4,
     "eats": 47
    }
   },
@@ -1833,6 +2119,7 @@
    "borough": "Queens",
    "slug": "south-richmond-hill",
    "totals": {
+    "pizza": 1,
     "eats": 17
    }
   },
@@ -1851,6 +2138,7 @@
    "borough": "Queens",
    "slug": "springfield-gardens-south-brookville",
    "totals": {
+    "pizza": 1,
     "eats": 3
    }
   },
@@ -1860,6 +2148,7 @@
    "borough": "Queens",
    "slug": "st-albans",
    "totals": {
+    "pizza": 2,
     "eats": 20
    }
   },
@@ -1871,6 +2160,8 @@
    "totals": {
     "roster": 2,
     "omakase": 1,
+    "pizza": 6,
+    "ramen": 1,
     "eats": 62
    }
   },
@@ -1880,6 +2171,7 @@
    "borough": "Queens",
    "slug": "sunnyside-yards-north",
    "totals": {
+    "pizza": 1,
     "eats": 8
    }
   },
@@ -1898,6 +2190,7 @@
    "borough": "Queens",
    "slug": "whitestone-beechhurst",
    "totals": {
+    "pizza": 4,
     "eats": 27
    }
   },
@@ -1908,6 +2201,7 @@
    "slug": "woodhaven",
    "totals": {
     "roster": 1,
+    "pizza": 1,
     "eats": 14
    }
   },
@@ -1918,6 +2212,8 @@
    "slug": "woodside",
    "totals": {
     "roster": 2,
+    "pizza": 3,
+    "ramen": 1,
     "eats": 59
    }
   },
