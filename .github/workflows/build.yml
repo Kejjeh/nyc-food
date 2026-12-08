@@ -1,0 +1,35 @@
+name: daily build
+
+# Every morning: read what each family site has published on GitHub Pages (free, no key,
+# no Google call), regroup it by neighborhood, and commit docs/ only if a page changed.
+on:
+  schedule:
+    - cron: "30 13 * * *"   # 08:30 New York (09:30 in summer), after the sites' own Monday/monthly runs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Build the hub
+        run: python -m hub build
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Daily build $(date -u +%F)"
+          git push
