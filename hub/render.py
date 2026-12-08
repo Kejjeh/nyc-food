@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 from .build import ORIGIN
 
-ASSET_V = "1"   # bump on any change to hub.css / hub.js / family.js
+ASSET_V = "2"   # bump on any change to hub.css / hub.js / family.js
 BOROUGHS = ["Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island"]
 TITLES = {"deal": "Set-menu deals", "roster": "Award winners", "eats": "Best rated on NYC Eats"}
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; "
