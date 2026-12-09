@@ -8,9 +8,9 @@
     {"name": "Restaurant Week", "url": "https://kejjeh.github.io/nyc-restaurants/restaurant-week.html",
      "blurb": "The prix-fixe value dashboard for each Restaurant Week season."},
     {"name": "Cuisine rankings", "url": "https://kejjeh.github.io/omakase/",
-     "blurb": "Omakase, Italian and more, ranked on Google, Yelp and the Infatuation together, with a value score."},
+     "blurb": "Six NYC lists, omakase, Italian, pizza, ramen, bagels and dim sum, each ranked from its ratings with a value score."},
     {"name": "NYC Deals", "url": "https://kejjeh.github.io/nyc-deals/",
-     "blurb": "Fixed-price menus cheap enough to count as deals, each linked to the restaurant's own menu."},
+     "blurb": "Fixed-price menus cheap enough to count as deals, and happy hours by their cheapest price, each linked to the restaurant's own menu."},
     {"name": "Health grades", "url": "https://kejjeh.github.io/nyc-health-grades/", "needs": "grade",
      "blurb": "The city's restaurant inspection grades, matched to the places on every other site."}
   ]
