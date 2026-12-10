@@ -63,6 +63,10 @@ def test_the_cli_writes_pages_then_refuses_a_shrink(tmp_path, monkeypatch, capsy
     monkeypatch.setattr(cli, "DOCS", out / "docs")
     assert cli.main(["build", "--local", str(root)]) == 0
     assert (out / "docs/n/west-village/index.html").is_file()
+    assert (out / "docs/p/index.html").is_file() and (out / "docs/search.json").is_file()
+    from hub import profiles as hp
+    shard = json.loads((out / f"docs/p/d/{hp.shard(fx.PID_A)}.json").read_text())
+    assert shard[fx.PID_A]["name"] == "Ay" and len(list((out / "docs/p/d").iterdir())) == hp.SHARDS
     assert "files changed: 0" in (cli.main(["build", "--local", str(root)]) == 0 and capsys.readouterr().out)
 
     # The place index collapses (a source published nearly nothing): refuse, unless told it is real.

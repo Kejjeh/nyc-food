@@ -1,7 +1,7 @@
 # NYC Food
 
-The front door to the owner's NYC food sites: one page per neighborhood, showing what every
-site of the family says about it, side by side. Live at <https://kejjeh.github.io/nyc-food/>.
+The front door to the owner's NYC food sites: one search box across all of them, one page per
+restaurant (everything every site knows about it), and one page per neighborhood, side by side. Live at <https://kejjeh.github.io/nyc-food/>.
 
 - [NYC Eats](https://kejjeh.github.io/nyc-eats/): the wide guide
 - [Award roster](https://kejjeh.github.io/nyc-restaurants/) and [Restaurant Week](https://kejjeh.github.io/nyc-restaurants/restaurant-week.html)

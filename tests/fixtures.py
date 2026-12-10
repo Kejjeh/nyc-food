@@ -28,9 +28,12 @@ def inputs(**over):
             {"id": PID_A, "name": "Ay", "lat": WV[0], "lng": WV[1], "score": 4.5, "neighborhood": "West Village",
              "grade": None, "cuisine": "Japanese", "address": "1 A St"},
         ]},
-        "roster": {"generated_at": "2026-12-06T00:00:00+00:00", "venues": [
+        "roster": {"generated_at": "2026-12-06T00:00:00+00:00", "season_label": "Summer 2026",
+                   "program_end": "2026-09-06", "venues": [
             {"name": "Ay", "place_id": PID_A, "lat": WV[0], "lng": WV[1], "status": "open", "prestige": 84,
-             "top_honor_label": "One Michelin star"},
+             "top_honor_label": "One Michelin star", "rw": {"price_tiers": ["$60"], "meal_periods": ["dinner"]},
+             "recognition": [{"source": "michelin", "level": "1 star", "year": 2024},
+                             {"source": "michelin", "level": "1 star", "year": 2025}]},
             {"name": "Gone", "place_id": None, "lat": WV[0], "lng": WV[1], "status": "closed", "prestige": 99,
              "top_honor_label": "Three Michelin stars"},
             {"name": "Nowhere", "place_id": None, "lat": None, "lng": None, "status": "open", "prestige": 50,
@@ -38,7 +41,11 @@ def inputs(**over):
         ]},
         "deals": {"generated_at": "2026-12-06T00:00:00+00:00", "deals": [
             {"restaurant": "Cee", "place_id": PID_C, "neighborhood": "Greenpoint", "meal": "lunch",
-             "deal_price": 30, "address": "1 C St"},
+             "deal_price": 30, "address": "1 C St", "proof_url": "https://cee.example/menu"},
+        ], "happy_hours": [
+            {"restaurant": "Bee Bar", "place_id": PID_B, "lat": GP[0], "lng": GP[1], "days": ["mon", "tue"],
+             "end": "19:00", "cheapest": 5, "offers": [{"item": "Beer", "price": 5, "kind": "drink"}],
+             "proof_url": "https://bee.example/hh", "checked_on": "2026-12-07"},
         ]},
         "cuisines": {"omakase": {"name": "Omakase list", "rows": [
             {"name": "Top", "composite_rating": 4.9, "closed": True, "google_trusted": True, "place_id": None,

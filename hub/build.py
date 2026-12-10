@@ -112,6 +112,7 @@ def build(inputs: dict) -> dict:
     hoods: dict[str, Hood] = {}
     report: Counter = Counter()
     placed: dict[str, str] = {}    # place_id -> NTA code
+    unkeyed: list[dict] = []       # placed rows with no place_id: searchable, but no restaurant page
 
     def put(key: str, area, item: dict) -> None:
         if area is None:
@@ -121,6 +122,9 @@ def build(inputs: dict) -> dict:
         pid = item.get("place_id")
         if pid:
             placed.setdefault(pid, area.code)
+        else:
+            unkeyed.append({"name": item["name"], "key": key, "code": area.code, "url": item.get("url"),
+                            "cuisine": item.get("cuisine")})
         item["badges"] = badges(pid, key)
         h.add(key, item)
         report[f"{key}: placed"] += 1
@@ -150,6 +154,15 @@ def build(inputs: dict) -> dict:
         put("deal", area_for(pid, name=d.get("neighborhood")),
             {"name": d.get("restaurant") or "?", "address": d.get("address"), "label": label or "Deal",
              "url": _site_url(sites, "deal", pid), "place_id": pid})
+
+    # Happy hours: every one, in nyc-deals' own order (cheapest first).
+    for hh in deals.get("happy_hours") or []:
+        pid = clean_pid(hh.get("place_id"))
+        cheapest = hh.get("cheapest")
+        put("happy_hour", area_for(pid, hh.get("lat"), hh.get("lng"), name=hh.get("neighborhood")),
+            {"name": hh.get("restaurant") or "?", "address": hh.get("address"),
+             "label": f"from ${cheapest:g}" if isinstance(cheapest, (int, float)) else "Happy hour",
+             "url": _site_url(sites, "happy_hour", pid), "place_id": pid})
 
     # Award roster: open or unverified venues, by the roster's own standing.
     for v in sorted(roster["venues"], key=lambda v: -(v.get("prestige") or 0)):
@@ -208,12 +221,14 @@ def build(inputs: dict) -> dict:
     place_index = {pid: {"label": f"More in {by_code_hood[code].name}", "hood": by_code_hood[code].slug}
                    for pid, code in sorted(placed.items())}
 
-    order = ["deal", "roster", *inputs["cuisines"].keys(), "eats"]
+    order = ["deal", "happy_hour", "roster", *inputs["cuisines"].keys(), "eats"]
     return {
         "hoods": sorted(hoods.values(), key=lambda h: (h.borough, h.name)),
         "order": order,
         "sites": sites,
         "places": place_index,
+        "placed": placed,
+        "unkeyed": unkeyed,
         "report": dict(sorted(report.items())),
         "as_of": {
             "NYC Eats": (eats.get("meta") or {}).get("generated_at"),

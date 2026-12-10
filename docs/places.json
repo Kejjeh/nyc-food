@@ -3091,6 +3091,10 @@
 "label": "More in Borough Park",
 "hood": "borough-park"
 },
+"ChIJ3blcJRRawokRex4mbeb9Ix4": {
+"label": "More in Financial District-Battery Park City",
+"hood": "financial-district-battery-park-city"
+},
 "ChIJ3bmAHghZwokRRXYO57yLuss": {
 "label": "More in Murray Hill-Kips Bay",
 "hood": "murray-hill-kips-bay"
@@ -27171,6 +27175,10 @@
 "label": "More in Harlem (South)",
 "hood": "harlem-south"
 },
+"ChIJgTMBOPtbwokR1Y0sSidhvqI": {
+"label": "More in Financial District-Battery Park City",
+"hood": "financial-district-battery-park-city"
+},
 "ChIJgTag9tf1wokRDlxuwjL-xew": {
 "label": "More in Concourse-Concourse Village",
 "hood": "concourse-concourse-village"
@@ -36350,6 +36358,10 @@
 "ChIJvRTPoHdFwokRETY7AhBaLck": {
 "label": "More in Brighton Beach",
 "hood": "brighton-beach"
+},
+"ChIJvRXKoD70wokRgXaViMBas0Q": {
+"label": "More in Mount Eden-Claremont (West)",
+"hood": "mount-eden-claremont-west"
 },
 "ChIJvS0NW6ZYwokR7NpQSoJVJMg": {
 "label": "More in East Harlem (South)",
