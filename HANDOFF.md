@@ -1,5 +1,10 @@
 # Handoff
 
+2026-12-10: one search box (every page's header, big on the front page) and one page per restaurant
+(`p/?id=<place_id>`), ADR 0002. ~10,000 restaurant pages from 256 shards; happy hours added to the
+neighborhood pages. Possible next: point family.js `#place=` links at the restaurant page (needs a
+change in all six copies), "near me", saved favorites.
+
 2026-12-08: first build. 197 neighborhood pages, 9,735 places in the index.
 
 Next:

@@ -29,6 +29,9 @@ CUISINE_URL = re.compile(r"^https://kejjeh\.github\.io/omakase/([a-z0-9-]+)/")
 # Optional: an index shaped {site: {name, url}, places: {place_id: {label, ...}}} that family.js
 # also merges (its EXTRA list). Missing today is fine; it adds badges once it is published.
 EXTRAS = {"grade": "/nyc-health-grades/grades.json"}
+# Optional detail for the restaurant pages: the health-grades site's own page data (grade date,
+# last inspection, a closure). Missing is fine; the page then shows the badge label only.
+HEALTH = "/nyc-health-grades/data/places.json"
 
 
 class SourceError(RuntimeError):
@@ -86,6 +89,7 @@ def load_all(fetcher: Fetcher) -> dict:
     _expect(isinstance(roster, dict) and isinstance(roster.get("venues"), list), f"{ROSTER}: no venues")
     deals = fetcher.required(DEALS)
     _expect(isinstance(deals, dict) and isinstance(deals.get("deals"), list), f"{DEALS}: no deals")
+    _expect(isinstance(deals.get("happy_hours", []), list), f"{DEALS}: happy_hours is not a list")
 
     cuisines = {}
     for key, site in links["sites"].items():
@@ -104,5 +108,10 @@ def load_all(fetcher: Fetcher) -> dict:
             extras[key] = data
         else:
             fetcher.log.append(f"skipped {path} (not the index shape)")
+    health = fetcher.optional(HEALTH)
+    if not (isinstance(health, dict) and isinstance(health.get("places"), list)):
+        if health is not None:
+            fetcher.log.append(f"skipped {HEALTH} (no places list)")
+        health = None
     return {"links": links, "eats": eats, "roster": roster, "deals": deals,
-            "cuisines": cuisines, "extras": extras}
+            "cuisines": cuisines, "extras": extras, "health": health}

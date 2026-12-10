@@ -153,6 +153,7 @@
    "borough": "Bronx",
    "slug": "kingsbridge-marble-hill",
    "totals": {
+    "happy_hour": 6,
     "pizza": 4,
     "eats": 34
    }
@@ -206,6 +207,7 @@
    "borough": "Bronx",
    "slug": "mott-haven-port-morris",
    "totals": {
+    "happy_hour": 2,
     "roster": 2,
     "pizza": 7,
     "eats": 42
@@ -217,6 +219,7 @@
    "borough": "Bronx",
    "slug": "mount-eden-claremont-west",
    "totals": {
+    "happy_hour": 1,
     "pizza": 1,
     "eats": 12
    }
@@ -258,6 +261,7 @@
    "borough": "Bronx",
    "slug": "pelham-bay-country-club-city-island",
    "totals": {
+    "happy_hour": 1,
     "italian": 1,
     "pizza": 9,
     "eats": 48
@@ -293,6 +297,7 @@
    "borough": "Bronx",
    "slug": "riverdale-spuyten-duyvil",
    "totals": {
+    "happy_hour": 3,
     "roster": 1,
     "italian": 1,
     "pizza": 6,
@@ -325,6 +330,7 @@
    "borough": "Bronx",
    "slug": "throgs-neck-schuylerville",
    "totals": {
+    "happy_hour": 1,
     "italian": 1,
     "pizza": 9,
     "eats": 43
@@ -366,6 +372,7 @@
    "borough": "Bronx",
    "slug": "wakefield-woodlawn",
    "totals": {
+    "happy_hour": 2,
     "pizza": 3,
     "eats": 26
    }
@@ -512,6 +519,7 @@
    "borough": "Brooklyn",
    "slug": "brooklyn-heights",
    "totals": {
+    "happy_hour": 2,
     "roster": 6,
     "italian": 2,
     "pizza": 6,
@@ -535,6 +543,7 @@
    "borough": "Brooklyn",
    "slug": "brownsville",
    "totals": {
+    "happy_hour": 1,
     "pizza": 2,
     "eats": 12
    }
@@ -555,6 +564,7 @@
    "borough": "Brooklyn",
    "slug": "bushwick-west",
    "totals": {
+    "happy_hour": 1,
     "roster": 3,
     "pizza": 8,
     "ramen": 2,
@@ -577,6 +587,7 @@
    "borough": "Brooklyn",
    "slug": "carroll-gardens-cobble-hill-gowanus-red-hook",
    "totals": {
+    "happy_hour": 2,
     "roster": 21,
     "italian": 9,
     "pizza": 10,
@@ -590,6 +601,7 @@
    "borough": "Brooklyn",
    "slug": "clinton-hill",
    "totals": {
+    "happy_hour": 1,
     "roster": 7,
     "omakase": 1,
     "italian": 1,
@@ -617,6 +629,7 @@
    "borough": "Brooklyn",
    "slug": "crown-heights-north",
    "totals": {
+    "happy_hour": 3,
     "roster": 4,
     "omakase": 1,
     "italian": 1,
@@ -652,6 +665,7 @@
    "borough": "Brooklyn",
    "slug": "downtown-brooklyn-dumbo-boerum-hill",
    "totals": {
+    "happy_hour": 5,
     "roster": 12,
     "omakase": 2,
     "italian": 4,
@@ -793,6 +807,7 @@
    "borough": "Brooklyn",
    "slug": "fort-greene",
    "totals": {
+    "happy_hour": 2,
     "roster": 10,
     "omakase": 1,
     "italian": 1,
@@ -935,6 +950,7 @@
    "borough": "Brooklyn",
    "slug": "prospect-heights",
    "totals": {
+    "happy_hour": 1,
     "roster": 5,
     "omakase": 1,
     "pizza": 1,
@@ -1076,6 +1092,7 @@
    "borough": "Manhattan",
    "slug": "chelsea-hudson-yards",
    "totals": {
+    "happy_hour": 5,
     "roster": 45,
     "omakase": 3,
     "italian": 2,
@@ -1132,6 +1149,7 @@
    "borough": "Manhattan",
    "slug": "east-midtown-turtle-bay",
    "totals": {
+    "happy_hour": 4,
     "roster": 45,
     "omakase": 5,
     "italian": 1,
@@ -1147,6 +1165,7 @@
    "borough": "Manhattan",
    "slug": "east-village",
    "totals": {
+    "happy_hour": 5,
     "roster": 65,
     "omakase": 16,
     "italian": 4,
@@ -1162,6 +1181,7 @@
    "borough": "Manhattan",
    "slug": "financial-district-battery-park-city",
    "totals": {
+    "happy_hour": 22,
     "roster": 32,
     "omakase": 1,
     "italian": 1,
@@ -1190,6 +1210,7 @@
    "borough": "Manhattan",
    "slug": "greenwich-village",
    "totals": {
+    "happy_hour": 3,
     "roster": 33,
     "omakase": 7,
     "italian": 8,
@@ -1205,6 +1226,7 @@
    "borough": "Manhattan",
    "slug": "hamilton-heights-sugar-hill",
    "totals": {
+    "happy_hour": 1,
     "roster": 4,
     "pizza": 2,
     "ramen": 1,
@@ -1217,6 +1239,7 @@
    "borough": "Manhattan",
    "slug": "harlem-north",
    "totals": {
+    "happy_hour": 2,
     "roster": 2,
     "pizza": 3,
     "eats": 38
@@ -1240,6 +1263,7 @@
    "borough": "Manhattan",
    "slug": "hell-s-kitchen",
    "totals": {
+    "happy_hour": 2,
     "roster": 49,
     "omakase": 7,
     "italian": 1,
@@ -1256,6 +1280,7 @@
    "borough": "Manhattan",
    "slug": "inwood",
    "totals": {
+    "happy_hour": 3,
     "pizza": 4,
     "eats": 57
    }
@@ -1266,6 +1291,7 @@
    "borough": "Manhattan",
    "slug": "lower-east-side",
    "totals": {
+    "happy_hour": 1,
     "roster": 32,
     "omakase": 10,
     "italian": 2,
@@ -1293,6 +1319,7 @@
    "borough": "Manhattan",
    "slug": "midtown-south-flatiron-union-square",
    "totals": {
+    "happy_hour": 7,
     "roster": 91,
     "omakase": 7,
     "italian": 3,
@@ -1309,6 +1336,7 @@
    "borough": "Manhattan",
    "slug": "midtown-times-square",
    "totals": {
+    "happy_hour": 14,
     "roster": 154,
     "omakase": 12,
     "italian": 5,
@@ -1325,6 +1353,7 @@
    "borough": "Manhattan",
    "slug": "morningside-heights",
    "totals": {
+    "happy_hour": 4,
     "roster": 2,
     "pizza": 3,
     "ramen": 1,
@@ -1337,6 +1366,7 @@
    "borough": "Manhattan",
    "slug": "murray-hill-kips-bay",
    "totals": {
+    "happy_hour": 2,
     "roster": 16,
     "omakase": 4,
     "pizza": 12,
@@ -1352,6 +1382,7 @@
    "borough": "Manhattan",
    "slug": "soho-little-italy-hudson-square",
    "totals": {
+    "happy_hour": 6,
     "roster": 40,
     "omakase": 9,
     "italian": 9,
@@ -1379,6 +1410,7 @@
    "borough": "Manhattan",
    "slug": "tribeca-civic-center",
    "totals": {
+    "happy_hour": 3,
     "roster": 33,
     "omakase": 3,
     "italian": 1,
@@ -1393,6 +1425,7 @@
    "borough": "Manhattan",
    "slug": "upper-east-side-carnegie-hill",
    "totals": {
+    "happy_hour": 2,
     "roster": 25,
     "omakase": 5,
     "italian": 1,
@@ -1423,6 +1456,7 @@
    "borough": "Manhattan",
    "slug": "upper-east-side-yorkville",
    "totals": {
+    "happy_hour": 1,
     "roster": 10,
     "omakase": 2,
     "italian": 3,
@@ -1437,6 +1471,7 @@
    "borough": "Manhattan",
    "slug": "upper-west-side-central",
    "totals": {
+    "happy_hour": 8,
     "roster": 33,
     "omakase": 1,
     "italian": 2,
@@ -1453,6 +1488,7 @@
    "borough": "Manhattan",
    "slug": "upper-west-side-lincoln-square",
    "totals": {
+    "happy_hour": 3,
     "roster": 13,
     "omakase": 5,
     "italian": 3,
@@ -1468,6 +1504,7 @@
    "borough": "Manhattan",
    "slug": "upper-west-side-manhattan-valley",
    "totals": {
+    "happy_hour": 1,
     "roster": 2,
     "pizza": 3,
     "ramen": 3,
@@ -1481,6 +1518,7 @@
    "borough": "Manhattan",
    "slug": "washington-heights-north",
    "totals": {
+    "happy_hour": 1,
     "roster": 2,
     "pizza": 3,
     "ramen": 1,
@@ -1504,6 +1542,7 @@
    "borough": "Manhattan",
    "slug": "west-village",
    "totals": {
+    "happy_hour": 14,
     "roster": 55,
     "omakase": 10,
     "italian": 12,

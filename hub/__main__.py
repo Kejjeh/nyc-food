@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as hb
+from . import profiles as hp
 from . import render
 from .sources import Fetcher, SourceError, load_all
 
@@ -37,6 +38,9 @@ def cmd_build(args) -> int:
     result = hb.build(inputs)
     print("placed:", json.dumps(result["report"], indent=1))
     print(f"neighborhoods: {len(result['hoods'])}, places in the index: {len(result['places'])}")
+    profiles, search = hp.build_profiles(inputs, result)
+    print(f"restaurant pages: {len(profiles)}, search rows: {len(search['rows'])}"
+          f" ({sum(1 for r in search['rows'] if r[1] is None)} with no place_id link to their own site)")
 
     prev_file = DOCS / "places.json"
     if prev_file.is_file() and not args.allow_shrink:
@@ -78,6 +82,11 @@ def cmd_build(args) -> int:
                            "totals": h.totals} for h in result["hoods"]],
     }
     changed += _write(DOCS / "neighborhoods.json", json.dumps(hoods, indent=1, ensure_ascii=False) + "\n")
+    changed += _write(DOCS / "search.json", json.dumps(search, ensure_ascii=False, separators=(",", ":")) + "\n")
+    changed += _write(DOCS / "p" / "index.html", render.place_page(result["as_of"]))
+    for name, chunk in hp.shards(profiles).items():
+        changed += _write(DOCS / "p" / "d" / f"{name}.json",
+                          json.dumps(chunk, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n")
     print(f"files changed: {changed}")
     return 0
 

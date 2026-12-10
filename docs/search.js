@@ -1,0 +1,154 @@
+// search.js: one search box across every family site (ADR 0002).
+// The index (search.json) is fetched on first use: one row per restaurant on any site,
+// [name, place_id|null, neighborhood index|-1, cuisine, tags, url-when-no-place_id].
+// A row with a place_id opens its restaurant page (p/?id=...); one without opens its own site.
+// Pure parts are on window.HubSearch and tested under node (tests/test_js.py).
+(function (root) {
+  'use strict';
+  const PLACE_ID = /^[A-Za-z0-9_-]{10,300}$/;
+
+  function fold(s) {
+    return String(s == null ? '' : s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+      .replace(/&/g, ' and ').replace(/['’`.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+
+  function prepare(idx) {
+    const hoods = (idx.hoods || []).map((h) => ({ name: h[0], borough: h[1], slug: h[2], f: fold(h[0]) }));
+    const rows = (idx.rows || []).map((r) => {
+      const hood = hoods[r[2]] || null;
+      const f = fold(r[0]);
+      return {
+        name: r[0], pid: r[1] || null, hood, cuisine: r[3] || '', tags: r[4] || [], url: r[5] || null,
+        f, words: f.split(' '), ctx: fold(`${r[3] || ''} ${hood ? hood.name + ' ' + hood.borough : ''}`),
+      };
+    });
+    return { hoods, rows };
+  }
+
+  // Lower is better; -1 = no match. Name matches always beat cuisine/neighborhood matches.
+  function scoreRow(row, qf, qt) {
+    if (row.f === qf) return 0;
+    if (row.f.startsWith(qf)) return 1;
+    const prefixAll = (words) => qt.every((t) => words.some((w) => w.startsWith(t)));
+    if (prefixAll(row.words)) return 2;
+    if (row.f.includes(qf)) return 3;
+    if (prefixAll(row.words.concat(row.ctx.split(' ')))) return 5;
+    return -1;
+  }
+
+  function search(prep, q, limit) {
+    const qf = fold(q);
+    if (!qf) return { hoods: [], rows: [], total: 0 };
+    const qt = qf.split(' ');
+    const hoods = prep.hoods.filter((h) => qt.every((t) => h.f.split(' ').some((w) => w.startsWith(t))))
+      .slice(0, 4);
+    const hits = [];
+    prep.rows.forEach((r, i) => {
+      const s = scoreRow(r, qf, qt);
+      if (s >= 0) hits.push([s, i, r]);
+    });
+    // Ties keep the index's order: the place more of the family lists first (hub/profiles.py).
+    hits.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    return { hoods, rows: hits.slice(0, limit || 20).map((h) => h[2]), total: hits.length };
+  }
+
+  function placeUrl(base, pid) {
+    return PLACE_ID.test(pid || '') ? `${base}p/?id=${encodeURIComponent(pid)}` : null;
+  }
+
+  function rowUrl(base, row) {
+    if (row.pid) return placeUrl(base, row.pid);
+    return /^https:\/\/kejjeh\.github\.io\//.test(row.url || '') ? row.url : null;
+  }
+
+  const api = { fold, prepare, search, scoreRow, placeUrl, rowUrl };
+  root.HubSearch = api;
+  if (typeof module !== 'undefined') module.exports = api;
+  if (typeof document === 'undefined') return;
+
+  // ---- the box ----
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function start() {
+    const box = document.querySelector('.search[data-root]');
+    if (!box) return;
+    const base = box.dataset.root || '';
+    const input = box.querySelector('input');
+    const out = box.querySelector('.qres');
+    box.hidden = false;
+    let prep = null;
+    let loading = null;
+
+    function load() {
+      if (!loading) {
+        loading = fetch(`${base}search.json`, { cache: 'no-cache' })
+          .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
+          .then((idx) => { prep = prepare(idx); })
+          .catch(() => { out.hidden = false; out.replaceChildren(el('p', 'hint', 'Search is not available right now.')); });
+      }
+      return loading;
+    }
+
+    function render() {
+      const q = input.value;
+      if (!fold(q)) { out.hidden = true; out.replaceChildren(); return; }
+      if (!prep) { load().then(render); return; }
+      const res = search(prep, q, 20);
+      const ul = el('ul');
+      for (const h of res.hoods) {
+        const li = el('li', 'qhood');
+        const a = el('a', null, h.name);
+        a.href = `${base}n/${encodeURIComponent(h.slug)}/`;
+        li.append(a, el('span', 'qmeta', `Neighborhood · ${h.borough}`));
+        ul.append(li);
+      }
+      for (const r of res.rows) {
+        const url = rowUrl(base, r);
+        const li = el('li');
+        const a = el(url ? 'a' : 'span', 'qname', r.name);
+        if (url) a.href = url;
+        const where = [r.hood && r.hood.name, r.cuisine].filter(Boolean).join(' · ');
+        li.append(a);
+        if (where) li.append(el('span', 'qmeta', where));
+        if (r.tags.length) {
+          const t = el('span', 'qtags');
+          for (const tag of r.tags.slice(0, 4)) t.append(el('span', 'tag', tag));
+          li.append(t);
+        }
+        ul.append(li);
+      }
+      const n = res.hoods.length + res.rows.length;
+      const note = n ? (res.total > res.rows.length ? `Top ${res.rows.length} of ${res.total.toLocaleString()} restaurants` : '')
+        : 'Nothing by that name on any of the sites.';
+      out.replaceChildren(...(note ? [el('p', 'hint', note)] : []), ul);
+      out.hidden = false;
+    }
+
+    let timer = 0;
+    input.addEventListener('focus', load, { once: true });
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(render, 60); });
+    input.addEventListener('keydown', (e) => {
+      const links = [...out.querySelectorAll('a')];
+      if (e.key === 'Enter' && links[0]) { e.preventDefault(); location.href = links[0].href; }
+      if (e.key === 'ArrowDown' && links[0]) { e.preventDefault(); links[0].focus(); }
+      if (e.key === 'Escape') { input.value = ''; render(); }
+    });
+    out.addEventListener('keydown', (e) => {
+      const links = [...out.querySelectorAll('a')];
+      const i = links.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' && i < links.length - 1) { e.preventDefault(); links[i + 1].focus(); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); (i > 0 ? links[i - 1] : input).focus(); }
+      if (e.key === 'Escape') input.focus();
+    });
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) { input.value = q; render(); }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})(typeof window !== 'undefined' ? window : globalThis);
