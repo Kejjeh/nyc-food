@@ -12,6 +12,15 @@
       .replace(/&/g, ' and ').replace(/['’`.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   }
 
+  // What the tags add to a search: "michelin", "happy hour", "restaurant week". Not the ratings, ranks and
+  // prices in them, and not the health grade, which is on most rows.
+  function tagWords(tags) {
+    return tags.filter((t) => !/^Grade /.test(t)).join(' ').replace(/[$#]?\d[\d.,]*★?/g, ' ');
+  }
+
+  // Words that only join the others in "thai in queens".
+  const JOINERS = new Set(['a', 'at', 'for', 'in', 'near', 'of', 'on', 'the', 'with']);
+
   function prepare(idx) {
     const hoods = (idx.hoods || []).map((h) => ({ name: h[0], borough: h[1], slug: h[2], f: fold(h[0]) }));
     const rows = (idx.rows || []).map((r) => {
@@ -19,20 +28,26 @@
       const f = fold(r[0]);
       return {
         name: r[0], pid: r[1] || null, hood, cuisine: r[3] || '', tags: r[4] || [], url: r[5] || null,
-        f, words: f.split(' '), ctx: fold(`${r[3] || ''} ${hood ? hood.name + ' ' + hood.borough : ''}`),
+        f, words: f.split(' '), run: f.replace(/ /g, ''),
+        ctx: fold(`${r[3] || ''} ${hood ? hood.name + ' ' + hood.borough : ''} ${tagWords(r[4] || [])}`),
       };
     });
     return { hoods, rows };
   }
 
-  // Lower is better; -1 = no match. Name matches always beat cuisine/neighborhood matches.
+  // Lower is better; -1 = no match. Name matches always beat the ones that need a cuisine, neighborhood or tag.
   function scoreRow(row, qf, qt) {
     if (row.f === qf) return 0;
     if (row.f.startsWith(qf)) return 1;
-    const prefixAll = (words) => qt.every((t) => words.some((w) => w.startsWith(t)));
-    if (prefixAll(row.words)) return 2;
+    const prefixAll = (words, ts) => ts.every((t) => words.some((w) => w.startsWith(t)));
+    if (prefixAll(row.words, qt)) return 2;
     if (row.f.includes(qf)) return 3;
-    if (prefixAll(row.words.concat(row.ctx.split(' ')))) return 5;
+    // Spaced differently: "difara" for Di Fara, "l artusi" for L'Artusi, "steak house" for Steakhouse.
+    const run = qf.replace(/ /g, '');
+    if (run.length >= 5 && row.run.startsWith(run)) return 4;
+    const said = qt.filter((t) => !JOINERS.has(t));
+    if (said.length && prefixAll(row.words.concat(row.ctx.split(' ')), said)) return 5;
+    if (run.length >= 5 && row.run.includes(run)) return 6;
     return -1;
   }
 

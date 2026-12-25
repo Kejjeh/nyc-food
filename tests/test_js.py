@@ -45,6 +45,27 @@ def test_search_ranks_a_name_match_above_a_cuisine_or_neighborhood_match():
     assert got["off"] is None and got["own"] == "https://kejjeh.github.io/omakase/omakase/"
 
 
+def test_search_reads_how_people_ask():
+    """"thai in queens" found 2 places because "in" had to match something, "michelin" and "happy hour" found
+    none though the results show those tags, and a name spaced another way ("difara") found none."""
+    idx = {"hoods": [["Elmhurst", "Queens", "elmhurst"], ["West Village", "Manhattan", "west-village"]],
+           "rows": [["Khao Kang", "ChIJaaaaaaaaaaaaaaaaaaaa", 0, "Thai", ["Grade B", "4.5★", "Bib Gourmand"]],
+                    ["L'Artusi", "ChIJbbbbbbbbbbbbbbbbbbbb", 1, "Italian", ["Grade A", "4.6★", "Happy hour from $9"]],
+                    ["Di Fara Pizza", "ChIJcccccccccccccccccccc", 1, "Pizza", ["Pizza #45"]],
+                    ["Empire Steakhouse", "ChIJdddddddddddddddddddd", 1, "Steak", ["One Michelin star"]],
+                    ["Old Steak House", "ChIJeeeeeeeeeeeeeeeeeeee", 1, "Steak", []]]}
+    qs = ["thai in queens", "bib gourmand in elmhurst", "happy hour", "difara", "l artusi", "steak house", "michelin",
+          "45", "grade a", "in"]
+    got = run(f"const S=require({json.dumps(str(DOCS / 'search.js'))});const p=S.prepare({json.dumps(idx)});"
+              f"console.log(JSON.stringify({json.dumps(qs)}.map(q=>S.search(p,q,10).rows.map(r=>r.name))))")
+    assert dict(zip(qs, got)) == {
+        "thai in queens": ["Khao Kang"], "bib gourmand in elmhurst": ["Khao Kang"], "happy hour": ["L'Artusi"],
+        "difara": ["Di Fara Pizza"], "l artusi": ["L'Artusi"],
+        "steak house": ["Old Steak House", "Empire Steakhouse"],     # the name as typed first
+        "michelin": ["Empire Steakhouse"],
+        "45": [], "grade a": [], "in": []}                           # ratings, ranks and grades are not words to find
+
+
 def test_place_page_wording():
     js = (f"const P=require({json.dumps(str(DOCS / 'place.js'))});console.log(JSON.stringify(["
           "P.days(['mon','tue','wed','thu','fri']),P.days(['sat','sun']),P.days(['mon','tue','wed','thu','fri','sat','sun']),"
