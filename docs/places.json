@@ -2,9 +2,9 @@
 "_doc": "place_id -> its neighborhood page on the NYC Food hub. Built by `python -m hub build`; do not hand-edit. Same shape as every extra index family.js merges (site + places[pid].label).",
 "as_of": {
 "NYC Eats": "2026-12-08T04:06:32Z",
-"Award roster": "2026-12-06T04:14:03+00:00",
-"NYC Deals": "2026-12-25T05:29:35+00:00",
-"Place index": "2026-12-25T05:29:35+00:00"
+"Award roster": "2026-12-25T06:59:40+00:00",
+"NYC Deals": "2026-12-25T06:02:08+00:00",
+"Place index": "2026-12-25T06:02:08+00:00"
 },
 "site": {
 "name": "NYC Food by neighborhood",
@@ -3094,10 +3094,6 @@
 "ChIJ3_W_vh1cwokRLsYOX4qAx3Y": {
 "label": "More in Bushwick (West)",
 "hood": "bushwick-west"
-},
-"ChIJ3_aKBdlbwokRB4MzhiifcfE": {
-"label": "More in Williamsburg",
-"hood": "williamsburg"
 },
 "ChIJ3_iXoR1fwokRZgdc7Y9jsaQ": {
 "label": "More in Woodside",
@@ -9011,10 +9007,6 @@
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
 },
-"ChIJD-dxXwBZwokR2-Mm23N51WA": {
-"label": "More in Midtown South-Flatiron-Union Square",
-"hood": "midtown-south-flatiron-union-square"
-},
 "ChIJD046gqRYwokRQW8WiNhETrQ": {
 "label": "More in Upper East Side-Carnegie Hill",
 "hood": "upper-east-side-carnegie-hill"
@@ -11602,10 +11594,6 @@
 "ChIJHZigegBZwokRWh80A__yZaA": {
 "label": "More in Midtown South-Flatiron-Union Square",
 "hood": "midtown-south-flatiron-union-square"
-},
-"ChIJH_-tMGlZwokRqIqHR22D-zU": {
-"label": "More in Greenpoint",
-"hood": "greenpoint"
 },
 "ChIJH_1I1hxfwokRhNhqzOc-Vdc": {
 "label": "More in Woodside",
@@ -15055,10 +15043,6 @@
 "label": "More in Far Rockaway-Bayswater",
 "hood": "far-rockaway-bayswater"
 },
-"ChIJN4jAggZZwokRQ38qpXSjGGQ": {
-"label": "More in Murray Hill-Kips Bay",
-"hood": "murray-hill-kips-bay"
-},
 "ChIJN4tvpzP3wokRqlJUd-QUHXk": {
 "label": "More in East Harlem (South)",
 "hood": "east-harlem-south"
@@ -16379,10 +16363,6 @@
 "label": "More in Greenpoint",
 "hood": "greenpoint"
 },
-"ChIJPSVfkF1ZwokRAg317OWxQq8": {
-"label": "More in Williamsburg",
-"hood": "williamsburg"
-},
 "ChIJPSWvoZNZwokR4W1QrECFXSQ": {
 "label": "More in West Village",
 "hood": "west-village"
@@ -17266,10 +17246,6 @@
 "ChIJQyFr6-FZwokRr23JK7BC7_g": {
 "label": "More in SoHo-Little Italy-Hudson Square",
 "hood": "soho-little-italy-hudson-square"
-},
-"ChIJQyOpP2RbwokRjD2SrwniWS4": {
-"label": "More in Prospect Heights",
-"hood": "prospect-heights"
 },
 "ChIJQyOums2MwokRoU4BxlPc0xs": {
 "label": "More in Eastchester-Edenwald-Baychester",
@@ -18228,8 +18204,8 @@
 "hood": "financial-district-battery-park-city"
 },
 "ChIJSTTBZoJbwokRAqhtyjmoq_s": {
-"label": "More in Chelsea-Hudson Yards",
-"hood": "chelsea-hudson-yards"
+"label": "More in Sunset Park (West)",
+"hood": "sunset-park-west"
 },
 "ChIJST_wp-JawokR7YI20ZNc08g": {
 "label": "More in Park Slope",
@@ -19630,10 +19606,6 @@
 "ChIJUa619ZD3wokRkg5D55la7U8": {
 "label": "More in East Harlem (South)",
 "hood": "east-harlem-south"
-},
-"ChIJUaAuMl1ZwokRt0-S_ynnRtc": {
-"label": "More in Williamsburg",
-"hood": "williamsburg"
 },
 "ChIJUaDyP15cwokRl98wNuWpG7M": {
 "label": "More in Brownsville",
@@ -22275,10 +22247,6 @@
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
 "hood": "upper-east-side-lenox-hill-roosevelt-island"
 },
-"ChIJYwKGx6lZwokR05rPsphAWVE": {
-"label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
-"hood": "upper-east-side-lenox-hill-roosevelt-island"
-},
 "ChIJYwO4jc9ZwokRK7FBwHfsTYI": {
 "label": "More in Midtown-Times Square",
 "hood": "midtown-times-square"
@@ -23730,10 +23698,6 @@
 "ChIJa1dYp8JYwokRX2NCKS9MxvE": {
 "label": "More in Upper East Side-Lenox Hill-Roosevelt Island",
 "hood": "upper-east-side-lenox-hill-roosevelt-island"
-},
-"ChIJa1m8dZhZwokRV_dmWc8FS_s": {
-"label": "More in Midtown South-Flatiron-Union Square",
-"hood": "midtown-south-flatiron-union-square"
 },
 "ChIJa1nQ3RpZwokRVfXEWiUopRc": {
 "label": "More in East Midtown-Turtle Bay",
@@ -26122,6 +26086,10 @@
 "ChIJe9hBFABZwokRG8nxnZx8qkk": {
 "label": "More in Greenwich Village",
 "hood": "greenwich-village"
+},
+"ChIJeQGhCyJZwokRprIs5CrWkKo": {
+"label": "More in West Village",
+"hood": "west-village"
 },
 "ChIJeQK9-WfzwokRsoChWyPydS8": {
 "label": "More in Wakefield-Woodlawn",
@@ -30355,10 +30323,6 @@
 "label": "More in Chelsea-Hudson Yards",
 "hood": "chelsea-hudson-yards"
 },
-"ChIJl5YxH-5ZwokRsCiFUdJez-o": {
-"label": "More in Chelsea-Hudson Yards",
-"hood": "chelsea-hudson-yards"
-},
 "ChIJl5_OCABZwokRkvjEfEkyuZo": {
 "label": "More in SoHo-Little Italy-Hudson Square",
 "hood": "soho-little-italy-hudson-square"
@@ -32750,10 +32714,6 @@
 "ChIJp0HSlM5fwokRv7ua2TjQ0j0": {
 "label": "More in North Corona",
 "hood": "north-corona"
-},
-"ChIJp0ha1dFZwokRK9WxgN9HVuY": {
-"label": "More in East Village",
-"hood": "east-village"
 },
 "ChIJp1-F1xtfwokRlXVAPeZ1BmM": {
 "label": "More in Woodside",

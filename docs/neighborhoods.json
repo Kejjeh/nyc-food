@@ -2,9 +2,9 @@
  "_doc": "Every neighborhood page: NTA 2020 code, name, borough, slug and per-site totals. Generated.",
  "as_of": {
   "NYC Eats": "2026-12-08T04:06:32Z",
-  "Award roster": "2026-12-06T04:14:03+00:00",
-  "NYC Deals": "2026-12-25T05:29:35+00:00",
-  "Place index": "2026-12-25T05:29:35+00:00"
+  "Award roster": "2026-12-25T06:59:40+00:00",
+  "NYC Deals": "2026-12-25T06:02:08+00:00",
+  "Place index": "2026-12-25T06:02:08+00:00"
  },
  "neighborhoods": [
   {
@@ -875,7 +875,7 @@
    "borough": "Brooklyn",
    "slug": "greenpoint",
    "totals": {
-    "roster": 11,
+    "roster": 10,
     "omakase": 1,
     "pizza": 10,
     "ramen": 1,
@@ -975,7 +975,7 @@
    "slug": "prospect-heights",
    "totals": {
     "happy_hour": 1,
-    "roster": 5,
+    "roster": 4,
     "omakase": 1,
     "pizza": 1,
     "ramen": 1,
@@ -1067,7 +1067,7 @@
    "borough": "Brooklyn",
    "slug": "sunset-park-west",
    "totals": {
-    "roster": 1,
+    "roster": 2,
     "omakase": 1,
     "pizza": 10,
     "ramen": 2,
@@ -1081,7 +1081,7 @@
    "borough": "Brooklyn",
    "slug": "williamsburg",
    "totals": {
-    "roster": 34,
+    "roster": 31,
     "omakase": 8,
     "italian": 7,
     "pizza": 14,
@@ -1120,7 +1120,7 @@
    "slug": "chelsea-hudson-yards",
    "totals": {
     "happy_hour": 5,
-    "roster": 45,
+    "roster": 43,
     "omakase": 3,
     "italian": 2,
     "pizza": 14,
@@ -1195,7 +1195,7 @@
    "slug": "east-village",
    "totals": {
     "happy_hour": 5,
-    "roster": 65,
+    "roster": 64,
     "omakase": 16,
     "italian": 4,
     "pizza": 18,
@@ -1212,7 +1212,7 @@
    "slug": "financial-district-battery-park-city",
    "totals": {
     "happy_hour": 22,
-    "roster": 32,
+    "roster": 31,
     "omakase": 1,
     "italian": 1,
     "pizza": 10,
@@ -1355,7 +1355,7 @@
    "slug": "midtown-south-flatiron-union-square",
    "totals": {
     "happy_hour": 7,
-    "roster": 91,
+    "roster": 89,
     "omakase": 7,
     "italian": 3,
     "pizza": 9,
@@ -1402,7 +1402,7 @@
    "slug": "murray-hill-kips-bay",
    "totals": {
     "happy_hour": 2,
-    "roster": 16,
+    "roster": 15,
     "omakase": 4,
     "pizza": 12,
     "ramen": 4,
@@ -1446,7 +1446,7 @@
    "slug": "tribeca-civic-center",
    "totals": {
     "happy_hour": 3,
-    "roster": 33,
+    "roster": 32,
     "omakase": 3,
     "italian": 1,
     "pizza": 7,
@@ -1461,7 +1461,7 @@
    "slug": "upper-east-side-carnegie-hill",
    "totals": {
     "happy_hour": 2,
-    "roster": 25,
+    "roster": 26,
     "omakase": 5,
     "italian": 1,
     "pizza": 11,
@@ -1477,7 +1477,7 @@
    "borough": "Manhattan",
    "slug": "upper-east-side-lenox-hill-roosevelt-island",
    "totals": {
-    "roster": 17,
+    "roster": 16,
     "omakase": 6,
     "pizza": 9,
     "ramen": 2,
@@ -2053,7 +2053,6 @@
    "borough": "Queens",
    "slug": "old-astoria-hallets-point",
    "totals": {
-    "roster": 1,
     "italian": 1,
     "pizza": 4,
     "eats": 19
