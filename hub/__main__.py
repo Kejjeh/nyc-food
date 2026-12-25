@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from . import build as hb
+from . import family_index
 from . import profiles as hp
 from . import render
 from .sources import Fetcher, SourceError, load_all
@@ -75,6 +76,14 @@ def cmd_build(args) -> int:
         "places": result["places"],
     }
     changed += _write(DOCS / "places.json", json.dumps(places, indent=0, sort_keys=False, ensure_ascii=False) + "\n")
+    sites, known = hb.merged_index(inputs["links"], {**inputs["extras"], "hood": places})
+    family, odd = family_index.pack(sites, known)
+    family = {"_doc": "Every badge the family's sites show, packed for docs/family.js. Built by "
+                      "`python -m hub build` (hub/family_index.py); do not hand-edit.",
+              "as_of": result["as_of"], **family}
+    changed += _write(DOCS / "family.json", json.dumps(family, ensure_ascii=False, separators=(",", ":")) + "\n")
+    print(f"badges for {len(known) - odd} places in family.json"
+          + (f"; {odd} left out for an unusual place_id" if odd else ""))
     hoods = {
         "_doc": "Every neighborhood page: NTA 2020 code, name, borough, slug and per-site totals. Generated.",
         "as_of": result["as_of"],
