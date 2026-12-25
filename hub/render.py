@@ -148,9 +148,11 @@ def _summary(h) -> str:
     t = h.totals
     if t.get("deal"):
         parts.append(f'{t["deal"]} deal{"s" if t["deal"] != 1 else ""}')
+    if t.get("happy_hour"):
+        parts.append(f'{t["happy_hour"]} happy hour{"s" if t["happy_hour"] != 1 else ""}')
     if t.get("roster"):
         parts.append(f'{t["roster"]} award{"s" if t["roster"] != 1 else ""}')
-    ranked = sum(v for k, v in t.items() if k not in ("deal", "roster", "eats"))
+    ranked = sum(v for k, v in t.items() if k not in ("deal", "happy_hour", "roster", "eats"))
     if ranked:
         parts.append(f"{ranked} ranked")
     if t.get("eats"):

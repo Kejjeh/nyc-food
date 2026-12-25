@@ -27,6 +27,16 @@ def test_the_landing_page_lists_every_neighborhood_by_borough():
     assert "javascript:" not in page
 
 
+def test_a_neighborhoods_happy_hours_are_not_counted_as_ranked():
+    """The front page once added happy hours to "ranked": 4 ranked pizzerias and 6 happy hours read "10 ranked"."""
+    i = fx.inputs()
+    i["cuisines"]["omakase"]["rows"].append(
+        {"name": "Gee", "composite_rating": 4.2, "google_trusted": False, "place_id": None, "nta_code": "BK0101"})
+    hoods = {h.name: h for h in hb.build(i)["hoods"]}
+    assert render._summary(hoods["Greenpoint"]) == "1 deal, 1 happy hour, 1 ranked, 1 on NYC Eats"
+    assert render._summary(hoods["West Village"]) == "1 award, 2 ranked, 1 on NYC Eats"
+
+
 def _tree(tmp_path, data):
     """Lay the fixture out as local checkouts: <root>/<repo>/docs/<path>."""
     files = {"nyc-deals/docs/links.json": data["links"], "nyc-eats/docs/data/restaurants.json": data["eats"],
