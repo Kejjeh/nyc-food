@@ -8,15 +8,19 @@ new score (nyc-deals' owner rule of 2026-11-22) and nothing calls Google (ADR 00
 
 The pages are rendered in the browser from small JSON shards (`docs/p/d/<xx>.json`), because ten
 thousand static pages would be rebuilt and recommitted every day for a changed score. The shard of
-a place_id is FNV-1a 32-bit of its ASCII bytes, mod SHARDS, as two hex digits; `docs/place.js`
-computes the same number.
+a place_id is FNV-1a 32-bit of its key's ASCII bytes, mod SHARDS, as two hex digits; `docs/place.js`
+computes the same number. The key is the 8 characters before a place_id's last (family_index.short),
+so that a search result can name a restaurant page in 8 characters.
 
 The search index (`docs/search.json`) has one row per restaurant: the place_ids above, plus the
 rows a site lists with no place_id (an untrusted Google match, a roster venue sharing one), which
-link to their own site instead of a restaurant page.
+link to their own site instead of a restaurant page. `pack_search` writes it by column.
 """
 from __future__ import annotations
 
+from collections import Counter
+
+from . import family_index
 from .build import ORIGIN, PLACE_ID, _site_url
 
 SHARDS = 256
@@ -25,7 +29,7 @@ HUB_PATH = "/nyc-food/"
 
 def shard(pid: str) -> str:
     h = 0x811C9DC5
-    for b in pid.encode("ascii", "replace"):
+    for b in family_index.short(pid).encode("ascii", "replace"):
         h ^= b
         h = (h * 0x01000193) & 0xFFFFFFFF
     return f"{h % SHARDS:02x}"
@@ -261,7 +265,7 @@ def build_profiles(inputs: dict, result: dict) -> tuple[dict, dict]:
     for pid, p in sorted(places.items(), key=notability):
         code = placed.get(pid)
         rows.append([p.names[0] if p.names else "?", pid, hood_pos.get(code, -1), p.cuisine or "",
-                     (["Closed"] if _is_closed(p.blocks) else []) + p.tags[:6]])
+                     (["Closed"] if _is_closed(p.blocks) else []) + list(dict.fromkeys(p.tags))[:6]])
     seen = set()
     for u in result.get("unkeyed", []):
         k = (u["name"].lower(), u["code"], u["key"])
@@ -272,8 +276,8 @@ def build_profiles(inputs: dict, result: dict) -> tuple[dict, dict]:
         rows.append([u["name"], None, hood_pos.get(u["code"], -1), u.get("cuisine") or "",
                      [str(s.get("name") or u["key"])], _family(u.get("url"))])
     search = {
-        "_doc": "One row per restaurant on any family site: [name, place_id|null, neighborhood index|-1, "
-                "cuisine, tags, (url when there is no place_id)]. Built by `python -m hub build`; do not hand-edit.",
+        "_doc": "One column per field, one entry per restaurant on any family site; docs/search.js unpacks it. "
+                "Built by `python -m hub build` (hub/profiles.py pack_search); do not hand-edit.",
         "as_of": result["as_of"],
         "hoods": [[h.name, h.borough, h.slug] for h in hoods],
         "rows": rows,
@@ -286,3 +290,26 @@ def shards(profiles: dict) -> dict[str, dict]:
     for pid, prof in profiles.items():
         out[shard(pid)][pid] = prof
     return out
+
+
+def pack_search(search: dict) -> dict:
+    """The published search index: `rows` turned into columns, each repeated text written once.
+
+    `rows` is [name, place_id|null, neighborhood index|-1, cuisine, tags, (url)]. Published:
+    `names`; `ids`, 8 characters per row (spaces for a row with no place_id, whose address is in
+    `urls` by row number); `hood`; and `cuisine` and `tags` as numbers into `cuisines` and `tag_names`.
+    Whole place_ids were half of the download and do not compress.
+    """
+    rows = search["rows"]
+    keys = [family_index.short(r[1]) if r[1] else " " * 8 for r in rows]
+    shared = [k for k, n in Counter(keys).items() if n > 1 and k.strip()]
+    if shared or any(len(k) != 8 for k in keys):
+        raise ValueError(f"place_ids that cannot be told apart by their key: {shared[:3]}")
+    cuisines = [c for c, _ in Counter(r[3] for r in rows).most_common()]
+    tags = [t for t, _ in Counter(t for r in rows for t in r[4]).most_common()]
+    at_c, at_t = {c: i for i, c in enumerate(cuisines)}, {t: i for i, t in enumerate(tags)}
+    return {**{k: v for k, v in search.items() if k != "rows"},
+            "cuisines": cuisines, "tag_names": tags,
+            "names": [r[0] for r in rows], "ids": "".join(keys), "hood": [r[2] for r in rows],
+            "cuisine": [at_c[r[3]] for r in rows], "tags": [[at_t[t] for t in r[4]] for r in rows],
+            "urls": {str(i): r[5] for i, r in enumerate(rows) if len(r) > 5 and r[5]}}

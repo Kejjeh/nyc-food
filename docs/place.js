@@ -1,5 +1,5 @@
-// place.js: the one restaurant page (p/?id=<place_id>, ADR 0002).
-// Reads the place's shard p/d/<xx>.json (FNV-1a of the place_id, as hub/profiles.py computes it)
+// place.js: the one restaurant page (p/?id=<place_id>, ADR 0002; from the search box, p/?k=<key>).
+// Reads the place's shard p/d/<xx>.json (FNV-1a of the place_id's key, as hub/profiles.py computes it)
 // and draws one block per site, each with that site's own figures and a link back. Nothing is
 // combined into a new score. Text goes in with textContent; only https links are made.
 // Pure parts are on window.HubPlace and tested under node (tests/test_js.py).
@@ -10,10 +10,13 @@
   const DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
   const DAY_NAME = { mon: 'Mon', tue: 'Tue', wed: 'Wed', thu: 'Thu', fri: 'Fri', sat: 'Sat', sun: 'Sun' };
 
-  function shard(pid) {
+  // The 8 characters before a place_id's last: what the search index names a place by.
+  function keyOf(pid) { return pid.slice(-9, -1); }
+
+  function shard(key) {
     let h = 0x811c9dc5;
-    for (let i = 0; i < pid.length; i++) {
-      h ^= pid.charCodeAt(i) & 0xff;
+    for (let i = 0; i < key.length; i++) {
+      h ^= key.charCodeAt(i) & 0xff;
       h = Math.imul(h, 0x01000193) >>> 0;
     }
     return (h % SHARDS).toString(16).padStart(2, '0');
@@ -24,6 +27,14 @@
     const m = /^#place=([A-Za-z0-9_-]+)$/.exec(hash || '');
     const pid = q || (m && m[1]) || '';
     return PLACE_ID.test(pid) ? pid : null;
+  }
+
+  // The key of the place asked for: `?k=` as it is, or the place_id's.
+  function keyFrom(search, hash) {
+    const k = new URLSearchParams(search || '').get('k');
+    if (/^[A-Za-z0-9_-]{8}$/.test(k || '')) return k;
+    const pid = idFrom(search, hash);
+    return pid && keyOf(pid);
   }
 
   function isHttps(u) { return typeof u === 'string' && /^https:\/\//.test(u); }
@@ -80,7 +91,7 @@
     return [src, level, x.award, x.year].filter(Boolean).join(' · ');
   }
 
-  const api = { shard, idFrom, days, clock, hours, money, rwLine, recognition, longDate };
+  const api = { shard, keyOf, idFrom, keyFrom, days, clock, hours, money, rwLine, recognition, longDate };
   root.HubPlace = api;
   if (typeof module !== 'undefined') module.exports = api;
   if (typeof document === 'undefined') return;
@@ -242,13 +253,17 @@
 
   async function startPage() {
     const msg = document.getElementById('pmsg');
-    const pid = idFrom(location.search, location.hash);
-    if (!pid) { msg.textContent = 'No restaurant chosen. Search above, or pick a neighborhood.'; return; }
+    const key = keyFrom(location.search, location.hash);
+    if (!key) { msg.textContent = 'No restaurant chosen. Search above, or pick a neighborhood.'; return; }
     try {
-      const res = await fetch(`d/${shard(pid)}.json`, { cache: 'no-cache' });
+      const res = await fetch(`d/${shard(key)}.json`, { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
-      const p = (await res.json())[pid];
+      const places = await res.json();
+      const pid = idFrom(location.search, location.hash) || Object.keys(places).find((id) => keyOf(id) === key);
+      const p = places[pid];
       if (!p) { msg.textContent = 'None of the sites lists this restaurant (any more). Search above for it by name.'; return; }
+      // One address per restaurant, the one that says which: `?k=` only gets here.
+      history.replaceState(null, '', `?id=${encodeURIComponent(pid)}`);
       draw(p, pid);
     } catch (e) {
       msg.textContent = 'This restaurant could not be loaded right now.';

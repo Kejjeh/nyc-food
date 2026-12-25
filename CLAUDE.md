@@ -13,7 +13,7 @@ library (`hub/`). It reads only what the other sites already publish (nyc-deals 
 
 ```bash
 pip install -r requirements.txt          # pytest only
-python -m pytest -q                      # ~0.2s, offline. Expect: 44 passed
+python -m pytest -q                      # ~0.2s, offline. Expect: 45 passed
 python -m hub build                      # network, free: kejjeh.github.io -> docs/
 python -m hub build --local ..           # offline: reads ../<repo>/docs/... (repo-named checkouts)
 python -m hub build --check              # build and print the report, write nothing
@@ -56,6 +56,6 @@ python -m http.server -d docs 8000       # view; file:// can't fetch places.json
 
 ## Before you finish any task
 
-1. `python -m pytest -q` -> `44 passed` (more if you added tests).
+1. `python -m pytest -q` -> `45 passed` (more if you added tests).
 2. `python -m hub build --check` (or `--local ..`) exits 0; read the report.
 3. `git diff --stat` -> only intended files plus generated `docs/`.
