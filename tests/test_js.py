@@ -14,7 +14,7 @@ pytestmark = pytest.mark.skipif(not NODE, reason="node not installed")
 
 
 def run(js: str):
-    out = subprocess.run([NODE, "-e", js], capture_output=True, text=True, check=True)
+    out = subprocess.run([NODE, "-e", js], capture_output=True, text=True, check=True, timeout=20)
     return json.loads(out.stdout)
 
 
@@ -55,3 +55,40 @@ def test_place_page_wording():
     assert run(js) == ["Mon–Fri", "Sat, Sun", "Every day", "until 7 PM", "4 PM–6:30 PM", "$9", "$7.50",
                        "Took part in Summer 2026 Restaurant Week ($60 dinner). That season ended Sep 6, 2026.",
                        "Not part of Summer 2026 Restaurant Week.", "ChIJaaaaaaaaaa", "ChIJbbbbbbbbbb", None]
+
+
+# Just enough of a page for search.js to start its box: `input.type(text)` types and waits out the debounce.
+FAKE_PAGE = """
+const node = () => ({ hidden: true, value: '', textContent: '', kids: [], on: {}, dataset: { root: '' },
+  addEventListener(type, fn) { this.on[type] = fn; }, append(...k) { this.kids.push(...k); },
+  replaceChildren(...k) { this.kids = k; } });
+const text = (n) => (n.textContent || '') + (n.kids || []).map(text).join('|');
+const input = node(), out = node(), box = node();
+box.querySelector = (s) => (s === 'input' ? input : out);
+input.type = async (v) => { input.value = v; input.on.input(); await new Promise((r) => setTimeout(r, 120)); };
+globalThis.document = { readyState: 'complete', querySelector: () => box, createElement: node };
+globalThis.location = { search: '' };
+"""
+
+
+def test_a_search_index_that_fails_to_load_says_so_and_is_tried_again():
+    """A failed fetch once made render() and load() call each other forever: the first letter typed froze the tab."""
+    idx = {"hoods": [], "rows": [["Joe's Pizza", "ChIJaaaaaaaaaaaaaaaaaaaa", -1, "Pizza", []]]}
+    got = run(FAKE_PAGE + f"""
+let calls = 0;
+globalThis.fetch = async () => {{
+  calls += 1;
+  if (calls === 1) throw new TypeError('offline');
+  if (calls === 2) return {{ ok: false, status: 503 }};
+  return {{ ok: true, json: async () => ({json.dumps(idx)}) }};
+}};
+require({json.dumps(str(DOCS / 'search.js'))});
+(async () => {{
+  const seen = [];
+  for (const q of ['p', 'pi', 'piz', 'pizz']) {{ await input.type(q); seen.push([calls, out.hidden, text(out)]); }}
+  console.log(JSON.stringify(seen));
+}})();""")
+    down = "Search is not available right now."
+    assert got[0] == [1, False, down] and got[1] == [2, False, down]     # says so, and each new letter tries again
+    assert got[2][0] == 3 and "Joe's Pizza" in got[2][2] and down not in got[2][2]
+    assert got[3][0] == 3                                                # loaded once, not fetched again

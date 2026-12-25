@@ -84,12 +84,18 @@
     let prep = null;
     let loading = null;
 
+    // Resolves to whether the index is ready. A failure is not kept, so the next letter typed tries again.
     function load() {
       if (!loading) {
         loading = fetch(`${base}search.json`, { cache: 'no-cache' })
           .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
-          .then((idx) => { prep = prepare(idx); })
-          .catch(() => { out.hidden = false; out.replaceChildren(el('p', 'hint', 'Search is not available right now.')); });
+          .then((idx) => { prep = prepare(idx); return true; })
+          .catch(() => {
+            loading = null;
+            out.hidden = false;
+            out.replaceChildren(el('p', 'hint', 'Search is not available right now.'));
+            return false;
+          });
       }
       return loading;
     }
@@ -97,7 +103,7 @@
     function render() {
       const q = input.value;
       if (!fold(q)) { out.hidden = true; out.replaceChildren(); return; }
-      if (!prep) { load().then(render); return; }
+      if (!prep) { load().then((ready) => { if (ready) render(); }); return; }
       const res = search(prep, q, 20);
       const ul = el('ul');
       for (const h of res.hoods) {
