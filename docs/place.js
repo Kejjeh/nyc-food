@@ -139,6 +139,7 @@
     // At a glance: each site's headline figure, side by side, never added up.
     const chips = el('ul', 'chips');
     const chip = (label, url) => chips.append(el('li', null, link(label, url)));
+    if (p.closed) chip('Closed');
     if (p.grade && p.grade.label) chip(p.grade.label, p.grade.url);
     if (p.eats && p.eats.rating != null) chip(`Google ${p.eats.rating.toFixed(1)}★`, p.eats.url);
     for (const r of p.rankings || []) if (!r.closed) chip(`#${r.rank} of ${r.of} · ${r.list}`, r.url);

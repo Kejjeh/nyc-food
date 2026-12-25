@@ -54,6 +54,19 @@ def _drop_empty(d: dict) -> dict:
     return {k: v for k, v in d.items() if v not in (None, "", [], {})}
 
 
+def _is_closed(blocks: dict) -> bool:
+    """Some site marks the restaurant closed and no site lists it as open.
+
+    NYC Eats leaves closed places out, so a place it lists is open there; a happy hour or a deal is
+    checked on the restaurant's own page. When the sites disagree the place is not marked: its page
+    shows what each one says."""
+    ranked = [bool(r.get("closed")) for r in blocks.get("rankings", [])]
+    roster = (blocks.get("roster") or {}).get("status")
+    if "eats" in blocks or "deals" in blocks or "happy_hours" in blocks or roster == "open" or False in ranked:
+        return False
+    return roster == "closed" or True in ranked
+
+
 class _Place:
     __slots__ = ("pid", "names", "address", "borough", "lat", "lng", "blocks", "tags", "cuisine")
 
@@ -231,7 +244,7 @@ def build_profiles(inputs: dict, result: dict) -> tuple[dict, dict]:
             "name": p.names[0] if p.names else "?", "also": p.names[1:4], "address": p.address,
             "borough": (h.borough if h else None) or p.borough, "cuisine": p.cuisine,
             "hood": {"name": h.name, "slug": h.slug} if h else None,
-            "lat": p.lat, "lng": p.lng, **p.blocks,
+            "lat": p.lat, "lng": p.lng, "closed": True if _is_closed(p.blocks) else None, **p.blocks,
         })
 
     # The search index: compact rows, neighborhoods by position.
@@ -239,14 +252,16 @@ def build_profiles(inputs: dict, result: dict) -> tuple[dict, dict]:
     hood_pos = {h.code: i for i, h in enumerate(hoods)}
     rows = []
     def notability(kv):
-        # Search ties go to the place more of the family lists, then NYC Eats' own order, then A-Z.
+        # Search ties go to open places, then to the place more of the family lists, then NYC Eats' own
+        # order, then A-Z.
         p = kv[1]
         n = sum(len(v) if isinstance(v, list) else 1 for k, v in p.blocks.items() if k != "rw")
-        return (-n, -((p.blocks.get("eats") or {}).get("score") or 0), (p.names[0] if p.names else "").lower())
+        return (_is_closed(p.blocks), -n, -((p.blocks.get("eats") or {}).get("score") or 0), (p.names[0] if p.names else "").lower())
 
     for pid, p in sorted(places.items(), key=notability):
         code = placed.get(pid)
-        rows.append([p.names[0] if p.names else "?", pid, hood_pos.get(code, -1), p.cuisine or "", p.tags[:6]])
+        rows.append([p.names[0] if p.names else "?", pid, hood_pos.get(code, -1), p.cuisine or "",
+                     (["Closed"] if _is_closed(p.blocks) else []) + p.tags[:6]])
     seen = set()
     for u in result.get("unkeyed", []):
         k = (u["name"].lower(), u["code"], u["key"])
