@@ -12,8 +12,8 @@ visit up to six sites. Every site already publishes the Google place_id, so the 
 
 - **Search** (`docs/search.json`, `docs/search.js`): one row per restaurant on any site, with its
   neighborhood, cuisine and a few short tags from each site's own figures. It is fetched on first use
-  (about 0.9 MB, 0.3 MB gzipped) and searched in the browser: name matches first, then cuisine and
-  neighborhood words; ties go to the place more of the family lists. Rows with no place_id (an
+  (about 0.9 MB, 0.3 MB gzipped) and searched in the browser: name matches first, then cuisine,
+  neighborhood and tag words ("michelin queens"; not ratings, ranks or health grades); ties go to the place more of the family lists. Rows with no place_id (an
   untrusted Google match, a roster venue sharing one) link to their own site instead of a page.
 - **Restaurant page** (`docs/p/?id=<place_id>`, `docs/place.js`): one block per site, each with that
   site's own numbers and a link back to it, plus a map pin (Leaflet vendored identically from nyc-deals,
