@@ -3,8 +3,8 @@
  "as_of": {
   "NYC Eats": "2026-12-08T04:06:32Z",
   "Award roster": "2026-12-06T04:14:03+00:00",
-  "NYC Deals": "2026-12-21T21:54:26+00:00",
-  "Place index": "2026-12-21T21:54:26+00:00"
+  "NYC Deals": "2026-12-25T05:29:35+00:00",
+  "Place index": "2026-12-25T05:29:35+00:00"
  },
  "neighborhoods": [
   {
@@ -14,6 +14,7 @@
    "slug": "allerton",
    "totals": {
     "pizza": 6,
+    "bagels": 1,
     "eats": 19
    }
   },
@@ -36,6 +37,7 @@
     "roster": 4,
     "italian": 10,
     "pizza": 9,
+    "bagels": 1,
     "eats": 61
    }
   },
@@ -74,6 +76,7 @@
    "slug": "co-op-city",
    "totals": {
     "pizza": 1,
+    "bagels": 1,
     "dimsum": 1,
     "eats": 10
    }
@@ -136,6 +139,15 @@
    "totals": {
     "pizza": 2,
     "eats": 19
+   }
+  },
+  {
+   "code": "BX1161",
+   "name": "Hutchinson Metro Center",
+   "borough": "Bronx",
+   "slug": "hutchinson-metro-center",
+   "totals": {
+    "bagels": 1
    }
   },
   {
@@ -264,6 +276,7 @@
     "happy_hour": 1,
     "italian": 1,
     "pizza": 9,
+    "bagels": 1,
     "eats": 48
    }
   },
@@ -301,6 +314,7 @@
     "roster": 1,
     "italian": 1,
     "pizza": 6,
+    "bagels": 3,
     "eats": 35
    }
   },
@@ -448,6 +462,7 @@
     "italian": 4,
     "pizza": 17,
     "ramen": 1,
+    "bagels": 5,
     "eats": 141
    }
   },
@@ -497,7 +512,7 @@
    "slug": "borough-park",
    "totals": {
     "pizza": 9,
-    "bagels": 3,
+    "bagels": 4,
     "eats": 44
    }
   },
@@ -568,6 +583,7 @@
     "roster": 3,
     "pizza": 8,
     "ramen": 2,
+    "bagels": 1,
     "eats": 110
    }
   },
@@ -592,6 +608,7 @@
     "italian": 9,
     "pizza": 10,
     "ramen": 1,
+    "bagels": 1,
     "eats": 114
    }
   },
@@ -634,6 +651,7 @@
     "omakase": 1,
     "italian": 1,
     "pizza": 2,
+    "bagels": 1,
     "eats": 66
    }
   },
@@ -671,6 +689,7 @@
     "italian": 4,
     "pizza": 8,
     "ramen": 3,
+    "bagels": 2,
     "dimsum": 1,
     "eats": 120
    }
@@ -766,6 +785,7 @@
     "italian": 1,
     "pizza": 13,
     "ramen": 2,
+    "bagels": 3,
     "dimsum": 1,
     "eats": 111
    }
@@ -823,7 +843,7 @@
    "slug": "gravesend-east-homecrest",
    "totals": {
     "pizza": 6,
-    "bagels": 1,
+    "bagels": 2,
     "eats": 70
    }
   },
@@ -834,6 +854,7 @@
    "slug": "gravesend-south",
    "totals": {
     "pizza": 2,
+    "bagels": 1,
     "eats": 6
    }
   },
@@ -858,6 +879,7 @@
     "omakase": 1,
     "pizza": 10,
     "ramen": 1,
+    "bagels": 1,
     "dimsum": 2,
     "eats": 101
    }
@@ -881,6 +903,7 @@
    "totals": {
     "italian": 1,
     "pizza": 6,
+    "bagels": 2,
     "eats": 36
    }
   },
@@ -901,7 +924,7 @@
    "totals": {
     "pizza": 9,
     "ramen": 1,
-    "bagels": 1,
+    "bagels": 2,
     "eats": 28
    }
   },
@@ -940,6 +963,7 @@
     "italian": 1,
     "pizza": 18,
     "ramen": 5,
+    "bagels": 2,
     "dimsum": 2,
     "eats": 144
    }
@@ -999,6 +1023,7 @@
    "slug": "south-williamsburg",
    "totals": {
     "pizza": 3,
+    "bagels": 3,
     "eats": 11
    }
   },
@@ -1009,6 +1034,7 @@
    "slug": "spring-creek-starrett-city",
    "totals": {
     "pizza": 1,
+    "bagels": 1,
     "eats": 6
    }
   },
@@ -1060,6 +1086,7 @@
     "italian": 7,
     "pizza": 14,
     "ramen": 1,
+    "bagels": 1,
     "dimsum": 1,
     "eats": 213
    }
@@ -1098,7 +1125,7 @@
     "italian": 2,
     "pizza": 14,
     "ramen": 4,
-    "bagels": 2,
+    "bagels": 3,
     "dimsum": 3,
     "eats": 219
    }
@@ -1114,6 +1141,7 @@
     "italian": 1,
     "pizza": 7,
     "ramen": 3,
+    "bagels": 1,
     "dimsum": 7,
     "eats": 115
    }
@@ -1155,6 +1183,7 @@
     "italian": 1,
     "pizza": 9,
     "ramen": 5,
+    "bagels": 2,
     "dimsum": 3,
     "eats": 202
    }
@@ -1171,6 +1200,7 @@
     "italian": 4,
     "pizza": 18,
     "ramen": 7,
+    "bagels": 1,
     "dimsum": 3,
     "eats": 262
    }
@@ -1187,6 +1217,7 @@
     "italian": 1,
     "pizza": 10,
     "ramen": 2,
+    "bagels": 3,
     "dimsum": 5,
     "eats": 161
    }
@@ -1201,6 +1232,7 @@
     "omakase": 2,
     "italian": 2,
     "pizza": 7,
+    "bagels": 2,
     "eats": 75
    }
   },
@@ -1216,6 +1248,7 @@
     "italian": 8,
     "pizza": 4,
     "ramen": 2,
+    "bagels": 4,
     "dimsum": 4,
     "eats": 157
    }
@@ -1254,6 +1287,7 @@
     "roster": 7,
     "italian": 1,
     "pizza": 3,
+    "bagels": 1,
     "eats": 58
    }
   },
@@ -1269,7 +1303,7 @@
     "italian": 1,
     "pizza": 16,
     "ramen": 6,
-    "bagels": 2,
+    "bagels": 4,
     "dimsum": 1,
     "eats": 228
    }
@@ -1297,6 +1331,7 @@
     "italian": 2,
     "pizza": 13,
     "ramen": 5,
+    "bagels": 1,
     "dimsum": 1,
     "eats": 137
    }
@@ -1325,7 +1360,7 @@
     "italian": 3,
     "pizza": 9,
     "ramen": 6,
-    "bagels": 1,
+    "bagels": 4,
     "dimsum": 9,
     "eats": 321
    }
@@ -1342,7 +1377,7 @@
     "italian": 5,
     "pizza": 39,
     "ramen": 9,
-    "bagels": 6,
+    "bagels": 11,
     "dimsum": 10,
     "eats": 489
    }
@@ -1371,7 +1406,7 @@
     "omakase": 4,
     "pizza": 12,
     "ramen": 4,
-    "bagels": 1,
+    "bagels": 6,
     "dimsum": 2,
     "eats": 110
    }
@@ -1388,7 +1423,7 @@
     "italian": 9,
     "pizza": 13,
     "ramen": 2,
-    "bagels": 1,
+    "bagels": 2,
     "dimsum": 4,
     "eats": 212
    }
@@ -1431,7 +1466,7 @@
     "italian": 1,
     "pizza": 11,
     "ramen": 2,
-    "bagels": 1,
+    "bagels": 2,
     "dimsum": 1,
     "eats": 129
    }
@@ -1446,6 +1481,7 @@
     "omakase": 6,
     "pizza": 9,
     "ramen": 2,
+    "bagels": 4,
     "dimsum": 1,
     "eats": 132
    }
@@ -1462,6 +1498,7 @@
     "italian": 3,
     "pizza": 5,
     "ramen": 2,
+    "bagels": 1,
     "eats": 64
    }
   },
@@ -1477,7 +1514,7 @@
     "italian": 2,
     "pizza": 12,
     "ramen": 2,
-    "bagels": 2,
+    "bagels": 3,
     "dimsum": 6,
     "eats": 153
    }
@@ -1508,6 +1545,7 @@
     "roster": 2,
     "pizza": 3,
     "ramen": 3,
+    "bagels": 1,
     "dimsum": 1,
     "eats": 66
    }
@@ -1571,7 +1609,7 @@
     "italian": 7,
     "pizza": 11,
     "ramen": 2,
-    "bagels": 1,
+    "bagels": 4,
     "eats": 124
    }
   },
@@ -1584,7 +1622,7 @@
     "roster": 4,
     "pizza": 9,
     "ramen": 1,
-    "bagels": 2,
+    "bagels": 3,
     "dimsum": 1,
     "eats": 94
    }
@@ -1599,6 +1637,7 @@
     "italian": 3,
     "pizza": 8,
     "ramen": 1,
+    "bagels": 1,
     "eats": 57
    }
   },
@@ -1609,6 +1648,7 @@
    "slug": "auburndale",
    "totals": {
     "pizza": 3,
+    "bagels": 1,
     "eats": 25
    }
   },
@@ -1666,6 +1706,7 @@
    "slug": "breezy-point-belle-harbor-rockaway-park-broad-channel",
    "totals": {
     "pizza": 2,
+    "bagels": 1,
     "eats": 17
    }
   },
@@ -1746,6 +1787,7 @@
     "omakase": 1,
     "pizza": 4,
     "ramen": 1,
+    "bagels": 1,
     "dimsum": 1,
     "eats": 108
    }
@@ -1779,6 +1821,7 @@
     "omakase": 6,
     "pizza": 3,
     "ramen": 3,
+    "bagels": 1,
     "dimsum": 7,
     "eats": 111
    }
@@ -1793,7 +1836,7 @@
     "italian": 1,
     "pizza": 12,
     "ramen": 2,
-    "bagels": 1,
+    "bagels": 4,
     "eats": 87
    }
   },
@@ -1804,6 +1847,7 @@
    "slug": "fresh-meadows-utopia",
    "totals": {
     "pizza": 3,
+    "bagels": 1,
     "eats": 17
    }
   },
@@ -1877,6 +1921,7 @@
    "slug": "jamaica-estates-holliswood",
    "totals": {
     "pizza": 2,
+    "bagels": 1,
     "eats": 8
    }
   },
@@ -1918,7 +1963,7 @@
    "totals": {
     "pizza": 7,
     "ramen": 1,
-    "bagels": 1,
+    "bagels": 2,
     "eats": 26
    }
   },
@@ -1998,6 +2043,7 @@
    "slug": "oakland-gardens-hollis-hills",
    "totals": {
     "pizza": 2,
+    "bagels": 2,
     "eats": 18
    }
   },
@@ -2072,6 +2118,7 @@
     "roster": 1,
     "pizza": 2,
     "ramen": 1,
+    "bagels": 2,
     "eats": 31
    }
   },
@@ -2083,7 +2130,7 @@
    "totals": {
     "pizza": 4,
     "ramen": 1,
-    "bagels": 2,
+    "bagels": 3,
     "eats": 29
    }
   },
@@ -2107,6 +2154,7 @@
     "roster": 4,
     "pizza": 18,
     "ramen": 1,
+    "bagels": 1,
     "eats": 100
    }
   },
@@ -2230,6 +2278,7 @@
    "slug": "whitestone-beechhurst",
    "totals": {
     "pizza": 4,
+    "bagels": 2,
     "eats": 27
    }
   },
