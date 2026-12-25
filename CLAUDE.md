@@ -53,6 +53,18 @@ python -m http.server -d docs 8000       # view; file:// can't fetch places.json
 
 ## Before you finish any task
 
+Run the `verify` skill first (`node .claude/skills/verify/verify.mjs`, ~3 s, offline): it runs the real
+build on made-up sites, then opens the real pages and uses them. Expect `VERIFY PASSED`. What to build, how
+it should look and what is worth protecting: `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`.
+
 1. `python -m pytest -q` -> `39 passed` (more if you added tests).
 2. `python -m hub build --check` (or `--local ..`) exits 0; read the report.
 3. `git diff --stat` -> only intended files plus generated `docs/`.
+
+## Lessons from past mistakes
+
+When a review finds a mistake that could happen again, the fix PR adds a test for it. If a test can't catch it, the PR adds one line here instead. Keep this list short, and drop a line once a test covers it.
+
+- A load that fails must say it failed. A swallowed error here made two functions call each other without end and froze the tab (#6).
+- When a new kind of section is added, check every count that sums "all sections except". Happy hours were counted as ranked (#7).
+- This hub reads other sites' files. When one changes shape, teach the hub both shapes and merge that first (#10).
