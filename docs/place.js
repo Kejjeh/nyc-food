@@ -67,6 +67,9 @@
 
   function money(n) { return typeof n === 'number' ? `$${Number.isInteger(n) ? n : n.toFixed(2)}` : ''; }
 
+  // New York's date: UTC is already tomorrow there every evening, which ended a season hours early.
+  function nycDate(now) { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(now); }
+
   function longDate(iso) {
     const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || '');
     if (!m) return '';
@@ -91,7 +94,7 @@
     return [src, level, x.award, x.year].filter(Boolean).join(' · ');
   }
 
-  const api = { shard, keyOf, idFrom, keyFrom, days, clock, hours, money, rwLine, recognition, longDate };
+  const api = { shard, keyOf, idFrom, keyFrom, days, clock, hours, money, rwLine, recognition, longDate, nycDate };
   root.HubPlace = api;
   if (typeof module !== 'undefined') module.exports = api;
   if (typeof document === 'undefined') return;
@@ -122,7 +125,7 @@
   }
 
   function draw(p, pid) {
-    const today = new Date().toISOString().slice(0, 10);
+    const today = nycDate(new Date());
     document.title = `${p.name} · NYC Food`;
     document.getElementById('pname').textContent = p.name;
     document.getElementById('crumb').textContent = p.borough || 'Restaurant';

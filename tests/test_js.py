@@ -87,11 +87,13 @@ def test_place_page_wording():
           "P.rwLine({season:'Summer 2026',ends:'2026-09-06',in:true,prices:['$60'],meals:['dinner']},'2026-12-10'),"
           "P.rwLine({season:'Summer 2026',ends:'2026-09-06',in:false},'2026-12-10'),"
           "P.idFrom('?id=ChIJaaaaaaaaaa',''),P.idFrom('','#place=ChIJbbbbbbbbbb'),P.idFrom('?id=<script>',''),"
-          "P.keyFrom('?id=ChIJ0Zb6HANZwokRnGIntPyqjLQ',''),P.keyFrom('?k=IntPyqjL',''),P.keyFrom('?k=<b>','')]))")
+          "P.keyFrom('?id=ChIJ0Zb6HANZwokRnGIntPyqjLQ',''),P.keyFrom('?k=IntPyqjL',''),P.keyFrom('?k=<b>',''),"
+          "P.nycDate(new Date('2026-09-07T01:00:00Z'))]))")
     assert run(js) == ["Mon–Fri", "Sat, Sun", "Every day", "until 7 PM", "4 PM–6:30 PM", "$9", "$7.50",
                        "Took part in Summer 2026 Restaurant Week ($60 dinner). That season ended Sep 6, 2026.",
                        "Not part of Summer 2026 Restaurant Week.", "ChIJaaaaaaaaaa", "ChIJbbbbbbbbbb", None,
-                       "IntPyqjL", "IntPyqjL", None]
+                       "IntPyqjL", "IntPyqjL", None,
+                       "2026-09-06"]      # 9 PM on the season's last evening
 
 
 # Just enough of a page for search.js to start its box: `input.type(text)` types and waits out the debounce.
