@@ -1,11 +1,11 @@
 // search.js: one search box across every family site (ADR 0002).
-// The index (search.json) is fetched on first use: one row per restaurant on any site,
-// [name, place_id|null, neighborhood index|-1, cuisine, tags, url-when-no-place_id].
-// A row with a place_id opens its restaurant page (p/?id=...); one without opens its own site.
+// The index (search.json) is fetched on first use: one entry per restaurant on any site, stored
+// by column (hub/profiles.py pack_search), with 8 characters of the place_id as its key.
+// A row with a key opens its restaurant page (p/?k=...); one without opens its own site.
 // Pure parts are on window.HubSearch and tested under node (tests/test_js.py).
 (function (root) {
   'use strict';
-  const PLACE_ID = /^[A-Za-z0-9_-]{10,300}$/;
+  const KEY = /^[A-Za-z0-9_-]{8}$/;
 
   function fold(s) {
     return String(s == null ? '' : s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -21,13 +21,24 @@
   // Words that only join the others in "thai in queens".
   const JOINERS = new Set(['a', 'at', 'for', 'in', 'near', 'of', 'on', 'the', 'with']);
 
+  // The published columns as rows: [name, key|null, neighborhood index|-1, cuisine, tags, url-when-no-key].
+  function unpack(idx) {
+    const n = idx.names.length;
+    if (idx.ids.length !== n * 8 || [idx.hood, idx.cuisine, idx.tags].some((c) => c.length !== n)) throw new Error('search.json');
+    return idx.names.map((name, i) => {
+      const key = idx.ids.slice(i * 8, i * 8 + 8);
+      return [name, KEY.test(key) ? key : null, idx.hood[i], idx.cuisines[idx.cuisine[i]],
+        idx.tags[i].map((t) => idx.tag_names[t]), idx.urls[i]];
+    });
+  }
+
   function prepare(idx) {
     const hoods = (idx.hoods || []).map((h) => ({ name: h[0], borough: h[1], slug: h[2], f: fold(h[0]) }));
-    const rows = (idx.rows || []).map((r) => {
+    const rows = unpack(idx).map((r) => {
       const hood = hoods[r[2]] || null;
       const f = fold(r[0]);
       return {
-        name: r[0], pid: r[1] || null, hood, cuisine: r[3] || '', tags: r[4] || [], url: r[5] || null,
+        name: r[0], key: r[1], hood, cuisine: r[3] || '', tags: r[4] || [], url: r[5] || null,
         f, words: f.split(' '), run: f.replace(/ /g, ''),
         ctx: fold(`${r[3] || ''} ${hood ? hood.name + ' ' + hood.borough : ''} ${tagWords(r[4] || [])}`),
       };
@@ -67,16 +78,12 @@
     return { hoods, rows: hits.slice(0, limit || 20).map((h) => h[2]), total: hits.length };
   }
 
-  function placeUrl(base, pid) {
-    return PLACE_ID.test(pid || '') ? `${base}p/?id=${encodeURIComponent(pid)}` : null;
-  }
-
   function rowUrl(base, row) {
-    if (row.pid) return placeUrl(base, row.pid);
+    if (row.key) return `${base}p/?k=${row.key}`;
     return /^https:\/\/kejjeh\.github\.io\//.test(row.url || '') ? row.url : null;
   }
 
-  const api = { fold, prepare, search, scoreRow, placeUrl, rowUrl };
+  const api = { fold, prepare, search, scoreRow, unpack, rowUrl };
   root.HubSearch = api;
   if (typeof module !== 'undefined') module.exports = api;
   if (typeof document === 'undefined') return;

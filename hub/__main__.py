@@ -91,7 +91,7 @@ def cmd_build(args) -> int:
                            "totals": h.totals} for h in result["hoods"]],
     }
     changed += _write(DOCS / "neighborhoods.json", json.dumps(hoods, indent=1, ensure_ascii=False) + "\n")
-    changed += _write(DOCS / "search.json", json.dumps(search, ensure_ascii=False, separators=(",", ":")) + "\n")
+    changed += _write(DOCS / "search.json", json.dumps(hp.pack_search(search), ensure_ascii=False, separators=(",", ":")) + "\n")
     changed += _write(DOCS / "p" / "index.html", render.place_page(result["as_of"]))
     for name, chunk in hp.shards(profiles).items():
         changed += _write(DOCS / "p" / "d" / f"{name}.json",
