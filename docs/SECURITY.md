@@ -14,7 +14,8 @@ This is a public page made of public files. There is no login, no key, no billed
 |---|---|---|
 | About ten thousand pages staying right | `docs/`, rebuilt daily | A required source that fails stops the build. So does losing more than 20% of places |
 | The daily job's right to write | `.github/workflows/build.yml` | It commits `docs/` straight to the main branch. Nothing it reads may be run |
-| `docs/places.json` | This site | Every other site in the family reads it for its "More in ..." badge |
+| `docs/family.json` | This site, rebuilt daily | Every page of all six sites reads it for every badge. The build stops if two places would share a key |
+| `docs/places.json` | This site | The "More in ..." badges. `family.js` falls back to it, with the two other index files, when `family.json` can't be read |
 
 ## What does not need protecting
 
@@ -33,7 +34,7 @@ Don't add warnings or checks for these.
 ## Check when a change touches
 
 - **`hub/render.py`:** is every new value inside `esc()`, and every link through `safe_url()`?
-- **`docs/place.js`, `docs/search.js`:** is outside text still set as text? Is a place_id still tested before it becomes part of an address?
+- **`docs/place.js`, `docs/search.js`:** is outside text still set as text? Is a place_id, or the short key in a search link, still tested before it becomes part of an address?
 - **`hub/sources.py`:** is the new source something a site publishes on purpose? Required or optional?
 - **The Content-Security-Policy:** only the restaurant page may load map tiles. Nothing may load a script from elsewhere.
 - **`.github/workflows/`:** does it need more than it has? Could a pull request reach the job that writes?

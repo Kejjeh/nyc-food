@@ -5,7 +5,7 @@
 //   node .claude/skills/verify/verify.mjs
 //
 // Offline and free. There is no layout engine here, so it cannot see CSS; SKILL.md
-// step 3 covers that. Exit 0 all passed, 1 a check failed, 2 a tool is missing.
+// step 4 covers that. Exit 0 all passed, 1 a check failed, 2 a tool is missing.
 import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -101,7 +101,7 @@ async function frontPage() {
   page.set('#q', 'bram');
   await b.until('an apostrophe does not get in the way', () => results(page).join() === "Bram's & Co");
   page.key('#q', 'Enter');
-  check('Enter opens the first result', page.wentTo === `${BASE}p/?id=${ID.bram}`, page.wentTo);
+  check('Enter opens the first result', page.wentTo === `${BASE}p/?k=${ID.bram.slice(-9, -1)}`, page.wentTo);
   b.quiet('front page');
 
   page = await b.open(`${BASE}#place=${ID.ardent}`);
@@ -179,15 +179,15 @@ async function committedPages() {
   page = await b.open(hoods[Math.floor(hoods.length / 2)].href);
   check('a neighborhood page has restaurants on it', page.$$('section.site li').length > 0);
   b.quiet('neighborhood');
-  const { rows } = JSON.parse(readFileSync(join(docs, 'search.json'), 'utf8'));
-  const keyed = rows.filter((r) => r[1]);
+  const { names, ids } = JSON.parse(readFileSync(join(docs, 'search.json'), 'utf8'));
+  const keyed = names.map((name, i) => [name, ids.slice(i * 8, i * 8 + 8)]).filter((r) => r[1].trim());
   const sample = Array.from({ length: 7 }, (_, i) => keyed[Math.floor((i * (keyed.length - 1)) / 6)]);
   // One from a file whose name starts with 0: the page and the build must spell it the same way.
-  const early = Object.keys(JSON.parse(readFileSync(join(docs, 'p', 'd', '07.json'), 'utf8')));
+  const early = Object.keys(JSON.parse(readFileSync(join(docs, 'p', 'd', '07.json'), 'utf8'))).map((id) => id.slice(-9, -1));
   sample.push(keyed.find((r) => early.includes(r[1])));
   let good = 0;
-  for (const [name, id] of sample) {
-    page = await b.open(`${BASE}p/?id=${id}`);
+  for (const [name, key] of sample) {
+    page = await b.open(`${BASE}p/?k=${key}`);
     for (let i = 0; i < 200 && page.text('#pname') === 'Restaurant'; i += 1) await new Promise((r) => setTimeout(r, 10));
     const bad = b.bad();
     if (page.$('#pname').textContent === name && page.$$('.block').length && !bad.length) good += 1;
