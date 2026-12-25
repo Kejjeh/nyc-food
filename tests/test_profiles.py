@@ -79,6 +79,38 @@ def test_search_rows_point_at_neighborhoods_and_the_more_listed_place_comes_firs
     assert search["rows"][0][1] == fx.PID_A      # on four sites: first among equal matches
 
 
+def closed_case(roster="closed", ranked_closed=None, **eats):
+    """The roster's status for PID_C, plus a cuisine list and NYC Eats when asked for."""
+    i = fx.inputs()
+    i["deals"]["deals"] = []
+    i["roster"]["venues"].append({"name": "Cee", "place_id": fx.PID_C, "lat": fx.GP[0], "lng": fx.GP[1],
+                                  "status": roster, "top_honor_label": "Bib Gourmand"})
+    if ranked_closed is not None:
+        i["cuisines"]["omakase"]["rows"].append({"name": "Cee", "composite_rating": 3.0, "google_trusted": True,
+                                                 "place_id": fx.PID_C, "closed": ranked_closed})
+    if eats:
+        i["eats"]["restaurants"].append({"id": fx.PID_C, "name": "Cee", "lat": fx.GP[0], "lng": fx.GP[1], **eats})
+    profiles, search = hp.build_profiles(i, hb.build(i))
+    return profiles[fx.PID_C], next(r for r in search["rows"] if r[1] == fx.PID_C), search["rows"]
+
+
+def test_a_closed_restaurant_says_so_in_search_and_on_its_page():
+    """121 closed roster places, Shuko and ATLA among them, came up in search looking open (December 2026)."""
+    profile, row, rows = closed_case()
+    assert profile["closed"] is True and row[4][0] == "Closed"
+    keyed = [r for r in rows if r[1]]
+    assert keyed[-1] == row      # among equal matches, open places come first
+    assert closed_case(roster="unknown", ranked_closed=True)[1][4][0] == "Closed"
+
+
+def test_a_place_any_site_lists_as_open_is_not_marked_closed():
+    for case in (closed_case(score=4.4), closed_case(ranked_closed=False), closed_case(roster="open", ranked_closed=True),
+                 closed_case(roster="unknown")):
+        assert "closed" not in case[0] and "Closed" not in case[1][4]
+    # Its page still shows what the roster says.
+    assert closed_case(score=4.4)[0]["roster"]["status"] == "closed"
+
+
 def test_shards_are_stable_and_cover_every_place():
     assert hp.shard("ChIJV7QQ6kdZwokRax4615zpSGU") == hp.shard("ChIJV7QQ6kdZwokRax4615zpSGU")
     _, _, profiles, _ = built()
