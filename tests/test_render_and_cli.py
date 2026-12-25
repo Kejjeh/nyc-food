@@ -56,6 +56,28 @@ def test_sources_read_local_checkouts_and_skip_a_missing_optional_index(tmp_path
     assert any("skipped /nyc-health-grades/grades.json" in line for line in f.log)
 
 
+ROWS = [{"place_id": fx.PID_A, "grade": "A", "closed_on": None}, {"place_id": fx.PID_B, "grade": None, "closed_on": "2026-12-01"}]
+COLUMNS = {"place_id": [fx.PID_A, fx.PID_B], "grade": {"values": ["A", None], "at": [0, 1]}, "closed_on": [None, "2026-12-01"]}
+
+
+@pytest.mark.parametrize("places, want", [
+    (ROWS, ROWS),
+    (COLUMNS, ROWS),
+    ({**COLUMNS, "grade": ["A"]}, None),                          # a short column would shift every grade after it
+    ({**COLUMNS, "grade": {"values": ["A"], "at": [0, 1]}}, None),
+    ({}, None), ("rows", None), (None, None),
+])
+def test_health_rows_are_read_as_rows_or_as_columns_and_a_broken_file_is_skipped(tmp_path, places, want):
+    """nyc-health-grades packs its page data by column to halve the download; the hub reads the same file."""
+    root = _tree(tmp_path, fx.inputs())
+    p = root / "nyc-health-grades/docs/data/places.json"
+    p.parent.mkdir(parents=True)
+    p.write_text(json.dumps({"meta": {}, "places": places}))
+    f = Fetcher(local_root=root)
+    assert load_all(f)["health"] == (None if want is None else {"places": want})
+    assert any("skipped /nyc-health-grades/data/places.json" in line for line in f.log) == (want is None)
+
+
 def test_a_missing_required_source_stops_the_build(tmp_path):
     root = _tree(tmp_path, fx.inputs())
     (root / "nyc-eats/docs/data/restaurants.json").unlink()

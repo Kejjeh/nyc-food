@@ -78,6 +78,30 @@ def _expect(cond: bool, what: str) -> None:
         raise SourceError(what)
 
 
+def unpack_columns(places) -> list[dict] | None:
+    """The health-grades rows from either shape its places.json has had: a list of rows, or
+    one column per field, `{field: [value per row]}`, where a column of few distinct values is
+    `{"values": [...], "at": [index per row]}`. None when it is neither, or columns disagree in length."""
+    if isinstance(places, list):
+        return places
+    if not isinstance(places, dict) or not places:
+        return None
+    columns = {}
+    for name, col in places.items():
+        if isinstance(col, dict):
+            values, at = col.get("values"), col.get("at")
+            if not (isinstance(values, list) and isinstance(at, list)
+                    and all(isinstance(i, int) and 0 <= i < len(values) for i in at)):
+                return None
+            col = [values[i] for i in at]
+        if not isinstance(col, list):
+            return None
+        columns[name] = col
+    if len({len(c) for c in columns.values()}) != 1:
+        return None
+    return [dict(zip(columns, row)) for row in zip(*columns.values())]
+
+
 def load_all(fetcher: Fetcher) -> dict:
     """Every input, checked for shape. Raises SourceError when a required one is wrong."""
     links = fetcher.required(LINKS)
@@ -109,9 +133,10 @@ def load_all(fetcher: Fetcher) -> dict:
         else:
             fetcher.log.append(f"skipped {path} (not the index shape)")
     health = fetcher.optional(HEALTH)
-    if not (isinstance(health, dict) and isinstance(health.get("places"), list)):
-        if health is not None:
-            fetcher.log.append(f"skipped {HEALTH} (no places list)")
-        health = None
+    if health is not None:
+        rows = unpack_columns(health.get("places")) if isinstance(health, dict) else None
+        if rows is None:
+            fetcher.log.append(f"skipped {HEALTH} (not a shape the hub knows)")
+        health = None if rows is None else {"places": rows}
     return {"links": links, "eats": eats, "roster": roster, "deals": deals,
             "cuisines": cuisines, "extras": extras, "health": health}
