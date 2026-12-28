@@ -1,7 +1,7 @@
 {
 "_doc": "place_id -> its neighborhood page on the NYC Food hub. Built by `python -m hub build`; do not hand-edit. Same shape as every extra index family.js merges (site + places[pid].label).",
 "as_of": {
-"NYC Eats": "2026-12-08T04:06:32Z",
+"NYC Eats": "2026-12-28T21:04:27Z",
 "Award roster": "2026-12-25T06:59:40+00:00",
 "NYC Deals": "2026-12-25T06:02:08+00:00",
 "Place index": "2026-12-25T06:02:08+00:00"

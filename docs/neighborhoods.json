@@ -1,7 +1,7 @@
 {
  "_doc": "Every neighborhood page: NTA 2020 code, name, borough, slug and per-site totals. Generated.",
  "as_of": {
-  "NYC Eats": "2026-12-08T04:06:32Z",
+  "NYC Eats": "2026-12-28T21:04:27Z",
   "Award roster": "2026-12-25T06:59:40+00:00",
   "NYC Deals": "2026-12-25T06:02:08+00:00",
   "Place index": "2026-12-25T06:02:08+00:00"
@@ -419,7 +419,7 @@
    "totals": {
     "roster": 1,
     "pizza": 1,
-    "eats": 14
+    "eats": 15
    }
   },
   {
@@ -1088,7 +1088,7 @@
     "ramen": 1,
     "bagels": 1,
     "dimsum": 1,
-    "eats": 213
+    "eats": 214
    }
   },
   {
@@ -1168,7 +1168,7 @@
     "pizza": 4,
     "ramen": 1,
     "dimsum": 1,
-    "eats": 29
+    "eats": 30
    }
   },
   {
@@ -1305,7 +1305,7 @@
     "ramen": 6,
     "bagels": 4,
     "dimsum": 1,
-    "eats": 228
+    "eats": 229
    }
   },
   {
@@ -1362,7 +1362,7 @@
     "ramen": 6,
     "bagels": 4,
     "dimsum": 9,
-    "eats": 321
+    "eats": 322
    }
   },
   {
@@ -1901,7 +1901,7 @@
    "totals": {
     "roster": 7,
     "pizza": 7,
-    "eats": 123
+    "eats": 124
    }
   },
   {
